@@ -358,19 +358,27 @@ class Reader:
                 elif m := re.fullmatch(r"ref r(\d+)( printed)?", f["field"]):
                     k = int(m[1]) - 1
                     hits = [p for p in r["paras"] if (E.para_refs(p)[k:k + 1] or [["", ""]])[0][0 if m[2] else 1] == f["old"]]
-                    if len(hits) != 1:
+                    if len(hits) != 1 and not (hits and f.get("all")):                   # "all": the same wrong address in several paragraphs
                         raise SystemExit(f"source-fixes.json: {i}: {f['field']} is not {f['old']!r} in data/source")
                     if m[2]:
                         got = E.para_refs({**hits[0], "html": whole_refs(hits[0]["html"])})[k][0]
                         if got != f["new"]:
                             raise SystemExit(f"source-fixes.json: {i}: {f['field']}: the build reads {got!r}, not {f['new']!r}")
                         continue
-                    n = itertools.count()
-                    hits[0]["html"] = re.sub(r'(<a class="dsrc" data-sref=")([^"]*)', lambda x, n=n, k=k, f=f: x[1] + (
-                        html.escape(f["new"]) if next(n) == k else x[2]), hits[0]["html"])
+                    for p in hits:
+                        n = itertools.count()
+                        p["html"] = re.sub(r'(<a class="dsrc" data-sref=")([^"]*)', lambda x, n=n, k=k, f=f: x[1] + (
+                            html.escape(f["new"]) if next(n) == k else x[2]), p["html"])
         def lead() -> None:
             for i, f in ((i, f) for i, x in self.fixes.items() for f in x if f["field"] == "to"):       # the entry of a "see" word
                 hits = [x for x in self.recs[self.place[i]]["xref"] if f["old"] in (x["to"] or [x["q"]]) or f["old"] == x["q"]]
+                if hits and not f["new"]:                                       # not a "see" word: the link goes out
+                    r = self.recs[self.place[i]]
+                    r["xref"] = [x for x in r["xref"] if x not in hits]
+                    for p in r["paras"]:
+                        for x in hits:
+                            p["html"] = re.sub(rf'<a class="dref" data-q="{re.escape(x["q"])}"[^>]*>(.*?)</a>', r"\1", p["html"])
+                    continue
                 if not hits or f["new"] not in self.place:
                     raise SystemExit(f"source-fixes.json: {i}: no \"see\" word that leads to {f['old']!r}, or no entry {f['new']!r}")
                 for x in hits:

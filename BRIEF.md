@@ -158,3 +158,13 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - The addenda of the print run from p. 594 to p. 615.
 - Before a source fix for the first or the last entry of a piece, look at the source fixes of the neighbouring piece.
 - `scripts/build_site.py` has no help text: it always builds. Translators and reviewers do not run it.
+- When a link holds only the verse ("c. 2, 29" with the 29 linked), write the chapter by hand: `2:{rN:s}`.
+- Enlarge every final mem in a Greek or Latin word: a cut lower right corner is samekh. Blurred zayin has its head on both sides of the stem, vav only on the left. One dot under a bold resh is a flaw of the type.
+- An empty `py -c`, `py -` or `python -` is forbidden also as a test; `cat` with no file hangs too.
+- Compare the END of every entry with the scan: a whole note of Löw in small type can be missing in the digital text (n5593).
+- `{rN:s}` prints the corrected number only for Mishnah and Bavli. For Rabbah and Tosefta it repeats the number of the print: write `{rN}` alone. To hide "(Lieberman)", write the name of the work, then `{rN:s}`.
+- The headword of an addendum (pp. 594-615) can itself be the correction (another spelling): compare it with the headword of the entry.
+- One wrong address that stands in several paragraphs of an entry: one source fix with `"all": true`.
+- An "[i]" in a transcription is an italic tag in the digital text, and `{t}` then fails: write the transcription by hand (n5918).
+- Syriac type: the small triangle of yudh is easily read as semkath, teth as gamal, he as yudh or alaph, and the head of the lamadh-alaph ligature as seyame; beth is about 1.5 times as wide as kaph. Check against the alphabetical range of the cited column.
+- A Yerushalmi proposal marked "weak" can stand in a neighbouring chapter; Targum verse numbers can differ by one or more: search the tractate or the book.

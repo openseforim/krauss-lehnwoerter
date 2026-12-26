@@ -11,7 +11,7 @@ A line: {"id": "n2799", "field", "old", "new", "why"}. The fields:
                   of the addendum that begins with these German words
   target          the word to which a "see" entry leads       ref r4      the address of the 4th reference of a paragraph
                   ("plain:p. 145": a false link goes out, the English prints "p. 145")
-  to              the entry of a "see" word: "old" the entry (n1372) or the word itself (as corrected), "new" the right entry (n4091)
+  to              the entry of a "see" word: "old" the entry (n1372) or the word itself (as corrected), "new" the right entry (n4091); "new": "" takes a false link out
   ref r4 printed  the printed numbers of that reference: only a check that the build reads them so
   paragraph       ⏎ is a paragraph break: "new" has it: put one in; "old" has it: take it out
                   ("new": "new paragraph before: <words>" is read as "⏎ <words>")
