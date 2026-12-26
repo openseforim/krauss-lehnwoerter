@@ -181,6 +181,28 @@
  {"para": 8, "from": "S. auch לברנטי u. לבורנקי", "to": "S. auch לבורנקי u. לברנטי", "why": "read on the scan"},
  {"para": 30, "from": "Agg. גלונדק", "to": "Agg. גלוגדק", "why": "read on the scan"}
 ],
+"lamed-02": [
+ {"para": 1, "from": "nach Anderen לגרקס", "to": "nach Anderen לגדקס", "why": "read on the scan"},
+ {"para": 1, "from": "לגרקס fehlt", "to": "לגדקס fehlt", "why": "read on the scan"},
+ {"para": 1, "from": "aus Kilaim ניברקוס", "to": "aus Kilaim ניבדקוס", "why": "read on the scan"},
+ {"para": 3, "from": "אמבטים ist", "to": "אמבטיס ist", "why": "read on the scan"},
+ {"para": 3, "from": "in אמבטים", "to": "in אמבטיס", "why": "read on the scan"},
+ {"para": 4, "from": "ܠܘܩܘܢܝܐ, ܠܘܩܐܘܢܝܐ", "to": "ܠܘܩܢܝܐ, ܠܘܩܘܢܝܐ", "why": "read on the scan"},
+ {"para": 9, "from": "הליגסטים", "to": "הליגסטיס", "why": "read on the scan"},
+ {"para": 10, "from": "<i>lanistae</i>, Impresarii", "to": "<i>lanistae</i> [[?]], Impresarii", "why": "read on the scan"},
+ {"para": 10, "from": "{r6} לולין,", "to": "{r6} לוליון,", "why": "read on the scan"},
+ {"para": 11, "from": "ܠܘܕܪܐ", "to": "ܠܘܕܐ", "why": "read on the scan"},
+ {"para": 32, "from": "ܢܘܡܝܐ", "to": "ܢܘܡܝܢ", "why": "read on the scan"},
+ {"para": 32, "from": "ܠܘܡܝܐ", "to": "ܠܘܡܐ", "why": "read on the scan"},
+ {"para": 33, "from": "כליניים בליניה l. בליניה", "to": "כלינייה כליניים l. בלינייה", "why": "read on the scan"},
+ {"para": 33, "from": "פרגמטים", "to": "פרגמטיס", "why": "read on the scan"},
+ {"para": 36, "from": "ܠܘܢܟܝܬܐ", "to": "ܠܘܟܝܬܐ", "why": "read on the scan"},
+ {"para": 43, "from": "Rutilus der Rufili.", "to": "Rutilus der Rufili. [[?]]", "why": "read on the scan"},
+ {"para": 46, "from": "z. St. לפרין, l.", "to": "z. St. לפדין, l.", "why": "read on the scan"},
+ {"para": 49, "from": "גיים לוקם", "to": "גייס לוקס", "why": "read on the scan"},
+ {"para": 54, "from": "מִלַאטֶומְיָה", "to": "מִלַּאטֶומְיָה", "why": "read on the scan"},
+ {"para": 55, "from": "ܠܛܘܡܝܐ", "to": "ܠܐܛܘܡܐ", "why": "read on the scan"}
+],
 "tet-01": [
  {"para": 2, "from": "(Varr. טנים, טגים", "to": "(Varr. טניס, טגיס", "why": "by the sense"},
  {"para": 3, "from": "ܛܐܪܓܢ Hex. ܛܐܪܓܘܣ ܛܐܪܓܣ", "to": "ܛܐܢܝܢ Hex. ܛܐܢܝܣ ܛܢܐܘܣ", "why": "read on the scan"},

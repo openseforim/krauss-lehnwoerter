@@ -86,6 +86,8 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - Lamentations Rabbah on disk is `Midrash Rabbah\Eikhah Rabbah.json`, Song of Songs Rabbah `Shir HaShirim Rabbah.json`.
 - The last addendum of a page can hold the addenda of other entries (n3950 had 91). Cut it with paragraph breaks (each with its "en") and send each part to its
   entry, also on another page: `{"id": "n3950", "field": "addendum", "old": "n3950", "new": "n3981", "begins": "<first words of the part>"}`.
+- Check the target of every shortened "s. X׳" entry (data\source, `xref`, `to`): the automatic choice is often wrong. Correct it with the field `to`.
+- "PJ¹ R¹" and the like (P, J¹, R¹, A, B, C …) are Löw's signs for the witnesses of Genesis Rabbah.
 - "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
 - "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
 - In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.
