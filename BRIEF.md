@@ -78,6 +78,12 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 
 ## Wording
 
+- A volume of a modern work: "Levy, vol. I, p. 527b", "Kohut, vol. III, p. 283a", never "Levy I, 527b".
+- Witnesses in one bracket are divided by semicolons: "(*Arukh*; Kaufmann manuscript ...; editions ...)".
+- "sachlich unmöglich" = impossible on factual grounds. "nach" before an authority = "according to" or "following", not "after".
+- A second headword of the same entry (זוסטא, זוסטה): the build prints both, the English does not repeat it at its start.
+- "j" before a verse can be the Fragment Targum: check the words in both Targums, and translate what the print says.
+- Syriac: look at a final yudh against semkath on the enlarged scan, as with ס and ם.
 - "Palestine" for *Palästina* and for ארץ ישראל in Krauss's prose; plain modern names of the other peoples and lands.
 - The sense of a headword is plain text (wall, rampart); quotation marks only for a literal rendering ("handing over").
 - Long lists of references: one English sentence for each German one, in the same order. No bullet lists.

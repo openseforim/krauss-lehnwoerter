@@ -19,7 +19,7 @@ RABBAH = {"Bereshit": "Genesis", "Shemot": "Exodus", "Vayikra": "Leviticus", "Ba
           "Shir HaShirim": "Song of Songs", "Ruth": "Ruth", "Eikhah": "Lamentations", "Eichah": "Lamentations", "Kohelet": "Ecclesiastes", "Esther": "Esther"}
 BOOK = {"Gen": "Genesis", "Genes": "Genesis", "Ex": "Exodus", "Exod": "Exodus", "Lev": "Leviticus", "Num": "Numbers", "Dt": "Deuteronomy",
         "Deut": "Deuteronomy", "Jos": "Joshua", "Jud": "Judges", "Judd": "Judges", "Ri": "Judges", "Sam": "Samuel", "Reg": "Kings", "Jes": "Isaiah",
-        "Jer": "Jeremiah", "Ez": "Ezekiel", "Ezech": "Ezekiel", "Hos": "Hosea", "Joel": "Joel", "Am": "Amos", "Amos": "Amos", "Ob": "Obadiah",
+        "Jer": "Jeremiah", "Jerem": "Jeremiah", "Ez": "Ezekiel", "Ezech": "Ezekiel", "Hos": "Hosea", "Joel": "Joel", "Am": "Amos", "Amos": "Amos", "Ob": "Obadiah",
         "Jona": "Jonah", "Mi": "Micah", "Micha": "Micah", "Nah": "Nahum", "Hab": "Habakkuk", "Habak": "Habakkuk", "Zeph": "Zephaniah",
         "Zach": "Zechariah", "Mal": "Malachi", "ψ": "Psalms", "Ps": "Psalms", "Prov": "Proverbs", "Hiob": "Job", "Job": "Job", "Cant": "Song of Songs",
         "Ruth": "Ruth", "Thr": "Lamentations", "Koh": "Ecclesiastes", "Kohel": "Ecclesiastes", "Esth": "Esther", "Dan": "Daniel",

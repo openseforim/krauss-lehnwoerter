@@ -1,7 +1,7 @@
-"""The preview page docs/sample.html from data/sample/sample.json (German beside English). For the layout only; the real pages will
+"""The preview page data/sample/sample.html from data/sample/sample.json (German beside English). For the layout only; the real pages will
 come from a build script of the same rules (DESIGN.md).
 
-  py -3.13 scripts/build_sample.py      # writes docs/sample.html (and the scans of its pages, if they are missing) and checks it
+  py -3.13 scripts/build_sample.py      # writes data/sample/sample.html (and the scans of its pages, if they are missing) and checks it
   look at it: py -3.13 ..\\openseforim-site\\tools\\serve_reader.py krauss docs 8791 -> http://127.0.0.1:8791/krauss/sample.html"""
 import html
 import json
@@ -213,7 +213,7 @@ def main() -> None:
 </html>
 """
     (C.ROOT / "docs").mkdir(exist_ok=True)
-    (C.ROOT / "docs/sample.html").write_text(page, encoding="utf-8", newline="\n")
+    (C.ROOT / "data/sample/sample.html").write_text(page, encoding="utf-8", newline="\n")
     scans()
     c = Check()
     c.feed(page)
@@ -222,7 +222,7 @@ def main() -> None:
     he, en = len(re.findall(r'<p class="he src"', page)), len(re.findall(r'<p class="en"', page))
     want = sum(len(recs[e["id"]]["paras"]) for e in sample)
     left = re.findall(r"\{[a-z]\w*[:}]|\[\[|\]\]", page)
-    print(f"docs/sample.html: {len(sample)} entries ({n_see} 'see'), {n} rows, {he} German and {en} English cells, {len(calls)} notes, {len(greek)} Greek words")
+    print(f"data/sample/sample.html: {len(sample)} entries ({n_see} 'see'), {n} rows, {he} German and {en} English cells, {len(calls)} notes, {len(greek)} Greek words")
     print(f"tags left open {c.open}, wrong order {c.bad}, ids twice {twice}, links with no target {lost}, marks left {left}")
     if c.open or c.bad or twice or lost or left or not he == en == n == want:
         raise SystemExit("the page is not right")

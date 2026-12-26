@@ -1,6 +1,6 @@
 # Design of the reader
 
-Preview: `docs\sample.html` (local). Start `py -3.13 ..\openseforim-site\tools\serve_reader.py krauss docs 8847` in this folder and open
+Preview: `data\sample\sample.html` (local). Start `py -3.13 ..\openseforim-site\tools\serve_reader.py krauss docs 8847` in this folder and open
 `http://127.0.0.1:8847/krauss/sample.html`.
 
 ## Entry page

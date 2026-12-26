@@ -1,7 +1,7 @@
 # Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum*
 
 German text and English translation of part II, the dictionary (Berlin, 1899), with the notes of Immanuel Löw. For
-[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: data and plan are ready; a sample is translated.
+[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: the letter ז is translated and reviewed (2 of 85 pages).
 
 ## Source
 
@@ -20,15 +20,34 @@ German text and English translation of part II, the dictionary (Berlin, 1899), w
 | `scripts\plan.py` | `data\plan.json` and the table below |
 | `scripts\english.py` | references and transcriptions of the English; a test over the whole work |
 | `scripts\pieces.py` | the pieces for the agents (needs `oskit.pieces`) |
-| `scripts\build_sample.py` | `docs\sample.html` |
-| `tests\test_align.py` | test of the page alignment |
+| `scripts\build_sample.py` | `data\sample\sample.html` |
+| `scripts\source_fixes.py` | `data\source-fixes.json`: corrections of Itkin's data (headwords, pages, breaks, links), read by the build |
+| `scripts\build_site.py` | the reader in `docs\`, from `data\entries\` (see "Build and publish") |
+| `tests\test_align.py`, `tests\test_build.py` | tests of the page alignment and of the build |
 
 The rules are in `BRIEF.md`, the plan of the site in `DESIGN.md`.
+
+## Build and publish
+
+```
+py -3.13 scripts\pieces.py merge zayin-01 zayin-02       # finished pieces -> data\entries\<key>\de.json, en.json
+py -3.13 scripts\source_fixes.py zayin-01 zayin-02       # data\pieces\<key>.source-fixes.json -> data\source-fixes.json (in git)
+py -3.13 tests\test_build.py
+py -3.13 scripts\build_site.py                           # every page that has data\entries\<key>\
+py -3.13 -m oskit.check krauss-lehnwoerter docs --strict all
+```
+
+A push to `main` builds and publishes the reader (`.github\workflows\build.yml`); the built pages are not in git, the page images are.
+Page images of a new letter (offset 413, because the images in the zip begin with number 0000), then a line for them in `.gitignore`:
+
+```
+py -3.13 -m oskit.scans <scans>\griechischeundla01krau_jp2.zip docs\scans --pages 239-249 --offset 413 --name "p{page:03}.jpg"
+```
 
 ## Pages
 
 5,268 entries are recognised on their printed page by their own words, 874 by the entries before and after them; 217 stand at the edge of a page
-(that page or the one beside it); 19 belong to pp. 334–335, which are missing in the scan. Checked by eye on 26-Dec-2026: the page
+(that page or the one beside it); 19 belong to pp. 334–335, which are missing in this scan (the Google copy on archive.org has them). Checked by eye on 26-Dec-2026: the page
 numbers of all images, and 34 entries over the whole alphabet (6 of them "at the edge"): all right. Misprint: p. 559 has the number 459.
 
 ## Parts

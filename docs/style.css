@@ -32,12 +32,36 @@ p.title-he.src{direction:ltr!important;text-align:left!important;font-size:1rem!
 .tn-list{list-style:none;padding:0;font-size:.92rem;line-height:1.58}
 .tn-list li{padding:.32em 0;scroll-margin-top:6rem}
 .tn-lbl,.warn-lbl{font:600 .8rem system-ui,sans-serif;color:var(--accent,#8a3b12);margin-right:.35em}
-main sup.tn{line-height:0}
-main sup.tn a,main a.warn{font:600 .74rem/1 system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;vertical-align:super;margin-left:2px}
+main a.warn{font:600 .74rem/1 system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;vertical-align:super;margin-left:2px}
+/* the call of a translator's note: the badge of the Flora and Zunz readers */
+main sup.tn{line-height:0;vertical-align:.45em;font-size:1em;scroll-margin-top:6rem}
+main sup.tn a{font:600 .82rem/1 system-ui,sans-serif!important;font-style:normal!important;color:var(--os-accent,#7a4b12)!important;background:color-mix(in srgb,var(--os-accent,#7a4b12) 13%,transparent);border-radius:.35em;padding:.12em .32em;margin:0 .1em;text-decoration:none!important}
+main sup.tn a:hover,main sup.tn a:focus-visible{background:color-mix(in srgb,var(--os-accent,#7a4b12) 28%,transparent)}
+.tn-list li:target{border-inline-start:3px solid var(--os-accent,#7a4b12);padding-inline-start:.65em}
+a.fnback{text-decoration:none}
+/* references in a sentence of the English */
+main.krauss .cit{color:var(--os-muted,var(--muted,#6b665d));font-size:.86em}
 main bdi[lang^="syr"]{font-family:"Noto Sans Syriac",serif}
 main bdi[lang^="ar"]{font-family:"Noto Naskh Arabic",serif}
 @media (max-width:720px){
 main.krauss .row{grid-template-columns:1fr;gap:.3rem}
 main.krauss .row p.he.src{order:-1}
 main.krauss .row.sub{padding-top:.6rem}
-main.krauss .beside{margin-left:0;padding-left:0}}
+main.krauss .beside{margin-left:0;padding-left:0}
+/* a clear space between the German and its English */
+main.krauss .row>p.en{margin-top:.6em!important}
+main.krauss .row>p.he.src{margin-bottom:0!important}
+main.krauss .row.xref>p.en{margin-top:.1em!important}}
+/* contents: a page that is not translated yet is a plain line */
+html:not(#os) .os-toc ol.ch .todo{display:flex;align-items:baseline;gap:12px;padding:5px 0;color:var(--os-muted,var(--muted,#6b665d))}
+html:not(#os) .os-toc ol.ch .todo .t{color:inherit;text-decoration:none}
+.os-toc .cnt{display:inline-block;margin-left:.6em;font:.8rem system-ui,sans-serif;color:var(--os-muted,var(--muted,#6b665d))}
+/* headwords, abbreviations */
+.hw-find input{font:inherit;padding:.4rem .6rem;width:min(100%,20rem);border:1px solid var(--rule,#d8d2c4);border-radius:6px;background:transparent;color:inherit}
+.hw-list{list-style:none;padding:0;columns:20rem auto;column-gap:2.5rem}
+.hw-list li{padding:.2rem 0;break-inside:avoid}
+.hw-list li>a bdi{font-size:1.1em;font-weight:600}
+table.abbr{width:100%;border-collapse:collapse;font-size:.92rem}
+table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5rem;border-bottom:1px solid var(--rule,#e4e0d6)}
+table.abbr td:first-child{font-weight:600}
+table.abbr td:last-child,table.abbr th:last-child{text-align:right}
