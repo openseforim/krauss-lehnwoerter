@@ -206,3 +206,15 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - In a `to` fix, "old" is the word as in data\source, not as corrected in doubts.json; only a `target` fix of the same entry goes before it (n6190).
 - Hebrew or Arabic words separated only by a comma, a dash or "=" are often in reversed order in the digital text: read them on the scan.
 - Compare the order of the headwords of a "see" entry with the print; the `heads` fix takes the whole list in the right order.
+- Compare dalath and resh on the scan too, not only samekh and final mem.
+- Sefaria's Tosefta Avodah Zarah and Parah can also be one chapter higher than Krauss.
+- A "comma" after a Syriac word that ends in waw can be its final nun.
+- In the addenda compare gimel and nun at 9x: nun has a flat, full foot, gimel a split one.
+- When a "see" word has homonyms, link to the entry that cites the form.
+- "B. Josef" is the *Beit Yosef*.
+- A "j" tractate can be a misprint: search the word in all tractates that have this leaf.
+- Enlarge every קולים / קוליים: it is mostly קוליס / קולייס.
+- Do not swap two linked words with a `text` fix: it breaks both links. Correct only the letters.
+- Compare a Syriac gloss with the cited column: ʿe is sometimes printed as lamadh. For a missing Yalkut section read the one before it.
+- The transliterations stand only in the English, never in the German original (the build does it).
+- After a `target` fix the build looks the new word up again: add no `to` fix when that already gives the right entry (the `to` fix then stops the build).

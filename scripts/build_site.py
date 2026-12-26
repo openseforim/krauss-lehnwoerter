@@ -194,19 +194,7 @@ def loew_brackets(t: str) -> str:
     return "".join(out)
 
 
-ONE_WORD = re.compile(rf"(?:</?i>|[\[\]()]|[{GREEK}])+")
-
-
-def join_greek(t: str) -> str:
-    """[ἀ]<i>παί</i>[<i>δευ</i>]<i>τ</i>[<i>ος</i>]: the print has the brackets upright and the letters in italics. For the transliteration it
-    is one word, so it stands in one <i>."""
-    def one(m) -> str:
-        w, tags = re.sub(r"</?i>", "", m[0]), re.findall(r"</?i>", m[0])
-        if len(tags) < 2 or not (k := re.search(translit._GREEK_WORD, w)) or not re.search(r"[\[(]", k[0]):
-            return m[0]
-        before, after = "" if tags[0] == "<i>" else "</i>", "<i>" if tags[-1] == "<i>" else ""      # italics around the word stay open or closed
-        return f"{before}{w[:k.start()]}<i>{k[0]}</i>{w[k.end():]}{after}"
-    return ONE_WORD.sub(one, t)
+TRANSLITERATED = re.compile(r'<span class="nl"[^>]*>(.*?)</span>', re.S)
 
 
 def german(t: str, r: dict, link) -> str:
@@ -220,7 +208,8 @@ def german(t: str, r: dict, link) -> str:
     t = re.sub(r'<abbr class="gab" data-t="([^"]*)">', r'<abbr title="\1">', t)
     t = t.replace("<b>", '<b class="hw">').replace('<b class="hw">Nachtrag', "<b>Nachtrag")
     t = MARKS.sub(lambda m: S.scan_mark(ord(m.group(0)) - PAGE_MARK) + " ", t)
-    return loew_brackets(greek_letters(translit.mark_html(S.hebrew(join_greek(t)))))
+    # the original has no transliteration (owner, 26-Dec-2026): only the kit's marks of script and direction stay
+    return loew_brackets(TRANSLITERATED.sub(r"\1", translit.mark_html(S.hebrew(t))))
 
 
 # ---- the English ----
