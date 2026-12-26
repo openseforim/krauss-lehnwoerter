@@ -206,6 +206,7 @@ def german(t: str, r: dict, link) -> str:
                f'<a class="ref sef" href="{html.escape(E.sefaria(html.unescape(m.group(1))))}">{m.group(2)}</a>', t)
     # "Bacher, Ag. der Tann." is his Agada, not Agadath Bereschith (BRIEF.md, "Trap")
     t = re.sub(r'<abbr class="gab" data-t="Agadath[^"]*">(Ag\.)</abbr>(?= d)', r'<abbr class="gab" data-t="Bacher, Die Agada der …">\1</abbr>', t)
+    t = t.replace(*KILAYIM)
     t = re.sub(r'<abbr class="gab" data-t="([^"]*)">', r'<abbr title="\1">', t)
     t = t.replace("<b>", '<b class="hw">').replace('<b class="hw">Nachtrag', "<b>Nachtrag")
     t = MARKS.sub(lambda m: S.scan_mark(ord(m.group(0)) - PAGE_MARK) + " ", t)
@@ -324,6 +325,7 @@ def head_of(here: str, h1: str, de: str, pager: str = "") -> str:
 
 
 # Entries that Itkin's data runs together with the "see" entry before them (pp. 182-183): id -> number of the paragraph -> their headwords
+KILAYIM = 'Traktat Kelim">MKilaj', 'Traktat Kilajim">MKilaj'                 # the book's errata: MKilajim for MKelim (n1373)
 INNER = {"n2189-31": {1: ["גפא", "גפה"]}, "n2189-32": {1: ["גפס"]}, "n2189-34": {1: ["גץ"], 3: ["גצרא", "גצטרא"]}, "n2189-37": {1: ["גרגים"]}}
 
 
@@ -623,7 +625,7 @@ class Reader:
         extras = [("headwords.html", "Headwords" if whole else "Headwords of the translated pages"), ("loew-verdicts.html", "Löw’s verdicts")] if self.done else []
         contents = toc.render(groups, extras=("Indexes", extras + [("abbreviations.html", "Abbreviations")]), note=note)
         contents = re.sub(r'<a href="">(.*?)</a>', r'<span class="todo">\1</span>', contents)       # not translated: no link
-        about = '<p class="about-link"><a href="background.html">Background for the reader →</a></p>\n' if (C.ROOT / "BACKGROUND.md").exists() else ""
+        about = '<p class="about-link"><a href="background.html">Background for the reader →</a> · <a href="loew-verdicts.html">Löw’s verdicts on the words →</a></p>\n' if (C.ROOT / "BACKGROUND.md").exists() else ""
         write(out / "index.html", "Samuel Krauss, Greek and Latin Loanwords: German and English", f"""<header class="home">
 <h1>Greek and Latin Loanwords in the Talmud, Midrash and Targum</h1>
 <p class="title-he src" lang="de">{GERMAN}</p>
@@ -706,12 +708,19 @@ The labels write them out.</p>
     def abbreviations(self, out: Path) -> None:
         found = collections.defaultdict(collections.Counter)
         for p in (p for r in self.recs for p in r["paras"]):
-            for t, a in re.findall(r'<abbr class="gab" data-t="([^"]*)">(.*?)</abbr>', p["html"]):
+            for t, a in re.findall(r'<abbr class="gab" data-t="([^"]*)">(.*?)</abbr>', p["html"].replace(*KILAYIM)):
                 found[C.plain(a)][html.unescape(t)] += 1
+        forms = collections.defaultdict(collections.Counter)                  # one line for each meaning: "Ex r c.", "Ex. r." and "Ex r c. 1, 17" are one
+        for a, c in found.items():
+            short = re.sub(r"(\s+\d[\d,.\s]*|\s+[\u0590-\u05ff].*)$", "", a.strip()).strip()
+            if re.search(r"\w", short):
+                forms[c.most_common(1)[0][0].replace(" (Midrasch Rabba)", "")][short] += sum(c.values())
         rows = []
-        for a, c in sorted(found.items(), key=lambda x: (x[0].casefold(), x[0])):
-            t = c.most_common(1)[0][0] + ("; before “der” or “d.”: Bacher, Die Agada der …" if a == "Ag." else "")
-            rows.append(f'<tr><td lang="de">{S.hebrew(html.escape(a))}</td><td lang="de">{S.hebrew(html.escape(t))}</td><td class="num">{sum(c.values()):,}</td></tr>')
+        for m, c in sorted(forms.items(), key=lambda x: (x[1].most_common(1)[0][0].casefold(), x[0])):
+            names = [a for a, _ in c.most_common()]
+            names = [a for k, a in enumerate(names) if a.replace(".", "") not in [b.replace(".", "") for b in names[:k]]]      # "Ex. r c." is no other form than "Ex r c."
+            m += "; before “der” or “d.”: Bacher, Die Agada der …" if names[0] == "Ag." else ""
+            rows.append(f'<tr><td lang="de">{", ".join(S.hebrew(html.escape(a)) for a in names)}</td><td lang="de">{S.hebrew(html.escape(m))}</td><td class="num">{sum(c.values()):,}</td></tr>')
         write(out / "abbreviations.html", "Abbreviations — Krauss, Lehnwörter", head_of("Abbreviations", "Abbreviations", "Abkürzungen") + f"""<p class="lede">The {len(rows)} abbreviations of the German dictionary, with Itkin’s explanations, in German, and the number of places. In the German
 text, point at an abbreviation to see its explanation. The English writes them out.</p>
 <table class="abbr"><thead><tr><th>Abbreviation</th><th>Explanation</th><th class="num">Places</th></tr></thead><tbody>

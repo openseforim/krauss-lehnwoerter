@@ -61,6 +61,7 @@ html:not(#os) .os-toc ol.ch .todo .t{color:inherit;text-decoration:none}
 .hw-list li>a bdi{font-size:1.1em;font-weight:600}
 table.abbr{width:100%;border-collapse:collapse;font-size:.92rem}
 table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5rem;border-bottom:1px solid var(--rule,#e4e0d6)}
+table.abbr td{overflow-wrap:anywhere;hyphens:auto}
 table.abbr td:first-child{font-weight:600}
 table.abbr .num{text-align:right}
 
