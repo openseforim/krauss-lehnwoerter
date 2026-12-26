@@ -120,6 +120,13 @@ FIXES = ({"id": "n2799", "field": "heads", "old": ["זוסטא"], "new": ["זו�
          {"id": "n2800", "field": "paragraph", "old": "Jastrow 388ᵇ", "new": "⏎ Jastrow 388ᵇ", "en": "Jastrow 388ᵇ giebt"})
 
 
+def test_pieces_applied():
+    """Every translator's file of corrections (data/pieces, not in git) is in data/source-fixes.json: on 26-Dec-2026 eight of alef were not."""
+    used = {f.get("piece") for f in json.loads((ROOT / "data/source-fixes.json").read_text("utf-8"))}
+    lost = [p.name for p in (ROOT / "data/pieces").glob("*.source-fixes.json") if len(p.read_text("utf-8")) > 5 and p.name.split(".")[0] not in used]
+    assert not lost, lost
+
+
 def test_build(folder: Path):
     made_up(folder / "entries", "zayin-01")
     one = build(folder)
@@ -145,7 +152,7 @@ def test_build(folder: Path):
 
 
 if __name__ == "__main__":
-    for f in (test_references, test_loew, test_patch, test_see, test_whole_refs, test_breaks):
+    for f in (test_references, test_loew, test_patch, test_see, test_whole_refs, test_breaks, test_pieces_applied):
         f()
         print("ok", f.__name__, flush=True)
     if "--demo" in sys.argv:
