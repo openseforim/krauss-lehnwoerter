@@ -323,6 +323,10 @@ def head_of(here: str, h1: str, de: str, pager: str = "") -> str:
 """
 
 
+# Entries that Itkin's data runs together with the "see" entry before them (pp. 182-183): id -> number of the paragraph -> their headwords
+INNER = {"n2189-31": {1: ["גפא", "גפה"]}, "n2189-32": {1: ["גפס"]}, "n2189-34": {1: ["גץ"], 3: ["גצרא", "גצטרא"]}, "n2189-37": {1: ["גרגים"]}}
+
+
 class Reader:
     def __init__(self, entries: Path, fixes: Path = F.FILE):
         self.entries = entries
@@ -338,6 +342,12 @@ class Reader:
             now = max([now, *STARTS[p["id"]].values()])
         self.fixes = F.load(fixes)
         self.correct()
+        # An addendum of pp. 594-615 with a headword of its own stands under the entry to which it belongs; the page "Addenda" keeps the others.
+        self.under = dict(x.split("\t") for x in (C.ROOT / "data" / "addenda-entries.tsv").read_text("utf-8").split("\n") if x)
+        self.under = {a: e for a, e in self.under.items() if a in self.page_of and e in self.page_of}
+        for a, e in self.under.items():
+            self.fixes[a].append({"id": a, "field": "addendum", "new": e, "whole": True})
+            self.page_of[a] = self.page_of[e]
         self.verdicts = data("loew-verdicts.json")
         self.greek = collections.defaultdict(list)
         for w in data("index-greek.json"):
@@ -478,6 +488,11 @@ class Reader:
             if f["new"] not in self.page_of:
                 continue                                                       # that page is not translated yet: it stays here until then
             begins = letters(f.get("begins", ""))
+            if f.get("whole"):
+                r = self.recs[self.place[i]]
+                notes = {n["id"]: n["text"] for n in json.loads((self.entries / page["key"] / "en.json").read_text("utf-8")).get("trans_notes", [])}
+                out[i][0] = {**out[i][0], "de": f"<b>Nachtrag:</b> {out[i][0]['de']}", "en": f"<b>Addendum:</b> {out[i][0]['en']}", "anchor": r["anchor"]}
+                out[i] = [{**x, "de": MARKS.sub("", x["de"]), "addendum": True, "r": r, "notes": {n: notes[n] for n in re.findall(r'id="tnr-([a-z]+)"', x["en"])}} for x in out[i]]
             move = [x for x in out[i] if (x["addendum"] or begins and x is not out[i][0]) and letters(C.plain(MARKS.sub("", x["de"]))).removeprefix("Nachtrag").startswith(begins)]
             if not move:
                 raise SystemExit(f"source-fixes.json: {i}: no addendum begins with {f.get('begins')!r}")
@@ -531,27 +546,48 @@ class Reader:
             return (f'<div class="row {cls}" id="u{n}" data-label="{html.escape(head)}, p. {at}"><a class="ln" href="#u{n}">{n}</a>'
                     f'<p class="he src" lang="de" dir="ltr">{left}</p><p class="en" lang="en">{right}</p></div>\n')
         for r in self.of(page):
-            rows.append(f'<a class="anc" id="{r["anchor"]}" aria-hidden="true"></a>')
             heads = self.heads[r["id"]] = r["heads"]
+            if r["id"] in self.under:
+                continue
+            rows.append(f'<a class="anc" id="{r["anchor"]}" aria-hidden="true"></a>')
             if r["kind"] == "xref":
                 words, at = see(r, link), self.at[r["paras"][0]["id"]]
                 rows.append(row("xref", heads[0], at, german(cell(with_marks(r["paras"][0]), at), r, link), headline({**r, "hom": None}, heads, words) + words))
                 continue
             contents.append(f'<a href="#{r["anchor"]}">{he(heads[0])}</a>')
             for j, x in enumerate(parts[r["id"]]):
+                if x.get("anchor"):
+                    rows.append(f'<a class="anc" id="{x["anchor"]}" aria-hidden="true"></a>')
+                for old, text in x.get("notes", {}).items():                   # the note of an addendum goes with it
+                    new = chr(ord("a") + len(trans))
+                    trans = [*trans, {"id": new, "text": text}]
+                    x["en"] = re.sub(rf'(#tn-|id="tnr-|note |">){old}(?=["<])', rf"\g<1>{new}", x["en"])
+                if inner := INNER.get(r["id"], {}).get(j):
+                    rows.append(f'<a class="anc" id="{r["anchor"]}-{j}" aria-hidden="true"></a>')
+                    contents.append(f'<a href="#{r["anchor"]}-{j}">{he(inner[0])}</a>')
+                    x["de"] = re.sub(rf"({C.WORD})", r"<b>\1</b>", x["de"], count=1)
+                    x["en"] = re.sub(rf"(<[^>]+>)?({C.WORD})(</[^>]+>)?", lambda m: f'<b class="hw">{he(inner[0])}</b>', x["en"], count=1)
                 at = shown if x.get("moved") and shown else x["at"]
-                rows.append(row("sub" if j else "entry", heads[0], at, german(cell(x["de"], at), r, link),
+                rows.append(row("sub" if j and not inner else "entry", (inner or heads)[0], at, german(cell(x["de"], at), x.get("r", r), link),
                                 ("" if j else V.label(self.verdicts.get(r["id"], []))) + x["en"]))
+        trans = [n for n in trans if page["file"][3:] != C.ADDENDA or any(f'id="tnr-{n["id"]}"' in x for x in rows)]      # its other notes went with their addenda
         notes = "".join(f'<li id="tn-{t["id"]}"><span class="tn-lbl">{t["id"]}.</span> {translit.mark_html(S.hebrew(inline(t["text"])))} '
                         f'<a class="fnback" href="#tnr-{t["id"]}" aria-label="Back to the text">↩</a></li>\n' for t in trans)
         notes = f'<section class="trans-notes"><h2 class="fnhead">Translator’s notes</h2>\n<ol class="tn-list">\n{notes}</ol></section>\n' if notes else ""
         names = {p["key"]: title(p) for p in self.done}
         pager = oslib.pager(list(names), key, lambda x: x + ".html", names.get)
         span = f"{page['from']} – {page['to']}"
+        lede, scans = NOTICE, ""
+        if page["file"].endswith(C.ADDENDA):
+            left = [self.heads[r["id"]][0] for r in self.of(page) if r["id"] not in self.under]
+            span = f"{left[0]} – {left[-1]}"
+            lede += " Most of the addenda of pp. 594–615 stand under the entries to which they belong. This page has the new words, and the headwords that point to an entry."
+            a, b = map(int, self.span(page).split("–"))                        # the pages whose addenda all stand under their entries, too
+            scans = f'<p>The scan of the addenda: {" ".join(S.scan_mark(n) for n in range(a, b + 1))}</p>\n'
         write(out / f"{key}.html", f"{title(page)}: {span} — Krauss, Lehnwörter",
-              head_of(title(page), f"{title(page)}: {he(span)}", f"{GERMAN}, Teil II, S. {self.span(page)}", pager) + f"""<p class="lede">{NOTICE}</p>
+              head_of(title(page), f"{title(page)}: {he(span)}", f"{GERMAN}, Teil II, S. {self.span(page)}", pager) + f"""<p class="lede">{lede}</p>
 <p class="contents">{" · ".join(contents)}</p>
-<div class="blk">
+{scans}<div class="blk">
 {"".join(rows)}</div>
 {notes}<p class="source-attrib">German text: {ITKIN}. Scan: <a href="{S.SCAN["item"]}">Internet Archive</a>. English: Open Seforim, CC BY-SA 4.0.</p>
 </main>
@@ -570,6 +606,7 @@ class Reader:
 
     def index(self, out: Path) -> None:
         groups, ready = [], {p["key"] for p in self.done}
+        whole = len(self.done) == len(self.plan)
         for file in dict.fromkeys(p["file"] for p in self.plan):
             pages = [p for p in self.plan if p["file"] == file]
             letter, name = LETTER[file.split("-", 1)[1]]
@@ -577,11 +614,13 @@ class Reader:
                       "title": f'{he(p["from"] + " – " + p["to"])} <span class="cnt">{p["entries"]} entries, pp. {self.span(p)}</span>'} for p in pages]
             got = sum(p["key"] in ready for p in pages)
             desc = f"{sum(p['entries'] for p in pages):,} entries · {len(pages)} page{'s' if len(pages) > 1 else ''}"
-            desc += "" if not got else " · translated" if got == len(pages) else f" · {got} translated"
+            desc += "" if not got or whole else " · translated" if got == len(pages) else f" · {got} translated"
             groups.append({"title": f"{letter} {name}".strip(), "desc": desc, "open": bool(got), "sections": [{"items": items}]})
         note = f"{len(self.done)} of {len(self.plan)} pages are translated. "
         note += f"About {self.percent()}% of the work is done, counted in words." if self.done else ""
-        extras = [("headwords.html", "Headwords of the translated pages"), ("loew-verdicts.html", "Löw’s verdicts")] if self.done else []
+        if whole:
+            note = "The whole dictionary is translated: the 22 letters and the addenda."
+        extras = [("headwords.html", "Headwords" if whole else "Headwords of the translated pages"), ("loew-verdicts.html", "Löw’s verdicts")] if self.done else []
         contents = toc.render(groups, extras=("Indexes", extras + [("abbreviations.html", "Abbreviations")]), note=note)
         contents = re.sub(r'<a href="">(.*?)</a>', r'<span class="todo">\1</span>', contents)       # not translated: no link
         about = '<p class="about-link"><a href="background.html">Background for the reader →</a></p>\n' if (C.ROOT / "BACKGROUND.md").exists() else ""
@@ -613,7 +652,9 @@ with their forms, sources and etymologies, and {sum(p["see"] for p in self.plan)
             more += [f'<span class="lw">Löw: {" / ".join(V.CLASS[c][0].lower() for c in got)}</span>'] if got else []
             items.append((C.norm(heads[0]), len(items), f'<li{mark}><a href="{self.page_of[r["id"]]}.html#{r["anchor"]}">{", ".join(map(he, heads))}</a> '
                                                         f'{" · ".join(filter(None, more))}</li>'))
-        write(out / "headwords.html", "Headwords — Krauss, Lehnwörter", head_of("Headwords", "Headwords", "Stichwörter") + f"""<p class="lede">The {len(items)} headwords of the translated pages, with Krauss’s transcription and the Greek word.</p>
+            for j, words in INNER.get(r["id"], {}).items():
+                items.append((C.norm(words[0]), len(items), f'<li data-v="none"><a href="{self.page_of[r["id"]]}.html#{r["anchor"]}-{j}">{", ".join(map(he, words))}</a></li>'))
+        write(out / "headwords.html", "Headwords — Krauss, Lehnwörter", head_of("Headwords", "Headwords", "Stichwörter") + f"""<p class="lede">The {len(items):,} headwords{" of the translated pages" if len(self.done) < len(self.plan) else ""}, with Krauss’s transcription and the Greek word.</p>
 <p class="hw-find"><label>Find: <input id="hw-find" type="search" autocomplete="off" spellcheck="false" placeholder="זוג, zug or ζυγόν" dir="auto"></label>
 <label>Löw’s verdict: <select id="hw-v">{V.options()}</select></label> <span id="hw-count" role="status"></span></p>
 <ul class="hw-list">
@@ -647,7 +688,7 @@ with their forms, sources and etymologies, and {sum(p["see"] for p in self.plan)
 of the dictionary (pp. 655–684) and gave most of the Greek and Latin words a verdict. He accepts nearly 1,160 loanwords and about 295 foreign words, and
 says that for about 800 words he cannot share Krauss’s opinion.</p>
 <p>Each entry shows his verdict as a label above the English. Tap the label to see what it means, where the word occurs, and the pages of the dictionary. The index is arranged by
-Greek and Latin words. When Löw judges a word that is not the source word of the entry, the label names the word. {with_one:,} of the {len(done):,} translated
+Greek and Latin words. When Löw judges a word that is not the source word of the entry, the label names the word. {with_one:,} of the {len(done):,}
 entries have a label. An entry has none when Löw gives the word no sign, as with many names, or when his line could not be tied to one entry.</p>
 <table class="abbr"><thead><tr><th>Verdict</th><th>Meaning</th><th>Entries</th></tr></thead><tbody>
 {rows}</tbody></table>
@@ -684,7 +725,7 @@ text, point at an abbreviation to see its explanation. The English writes them o
         which = f"letter{'s' if len(letters) > 1 else ''} {', '.join(letters)} " if letters else ""
         w = {"schema": 1, "slug": SLUG, "order": 71, "kind": "translation", "source_lang": "de",
              "title": f"Samuel Krauss, *{GERMAN}*", "short_title": "*Lehnwörter*", "author": "Samuel Krauss (1866–1948)",
-             "status_label": f"In progress · {which}({len(self.done)} of {len(self.plan)} pages)"}
+             "status_label": f"In progress · {which}({len(self.done)} of {len(self.plan)} pages)" if len(self.done) < len(self.plan) else "Complete · part II, the dictionary (22 letters and the addenda)"}
         if self.done:
             w |= {"start": self.done[0]["key"] + ".html", "start_label": title(self.done[0])}
         w |= {"summary": "Krauss's dictionary of the Greek and Latin words in the Talmud, Midrash and Targum (Berlin, 1899), with the notes of Immanuel Löw: "

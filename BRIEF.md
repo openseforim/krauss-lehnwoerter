@@ -243,3 +243,12 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - In the addenda the word after "s." is often misread: when it leads to no entry, enlarge it before you search.
 - `{rN:s}` for the Yalkut prints Krauss's number; for a corrected one write `{rN} [§ N]`.
 - Search a word that is "not found" also with final mem and samekh exchanged, and with the chapter number 5 or 10 higher or lower.
+- When an entry has a second headword with its own transcription, write both after `{t}`.
+- "Midr Prov" is Midrash Mishlei, not the biblical verse.
+- Check Arabic tanwin too at 4x.
+- When an emendation in Syriac looks the same as the form that it corrects, measure beth against kaph (beth is about 15% wider).
+- In a "paragraph" fix `old` must begin with the first word of the new paragraph; the build ignores where ⏎ stands in `new`.
+- `[[` stands outside the italics: `[[*If I understand it rightly,* it speaks …]]`, never `*[[If …,* …`.
+- Yalkut Isaiah links can be off by a constant (§§ 324 and 332: +6; § 316: +4): check the neighbours.
+- Kaph or beth in Syriac: look for the heel at the lower right.
+- When a "[" is closed by ")", find where the note of Löw really begins before you use `[[ ]]`.
