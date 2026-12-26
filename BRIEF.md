@@ -77,6 +77,8 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - Give each new paragraph break its own "en" (the first English words of the new paragraph): the automatic place is often wrong.
 - A foreign word in a quotation without a gloss: look first in Krauss's own entry for that word.
 - Compare the "s." entries (headword and target) with the scan too; `check` does not show them.
+- A Tosefta link can miss: Sefaria's chapters and halakhot differ from Krauss's. Check it too.
+- A link that is not a reference to a text ("Amos 2:145" = Bacher II, p. 145): field `ref rN`, new `plain:2, p. 145`; the English prints these words.
 - "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
 - "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
 - In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.
