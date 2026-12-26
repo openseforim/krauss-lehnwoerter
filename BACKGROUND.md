@@ -49,6 +49,12 @@ for about 800 words he cannot share the author's opinion. So the book contains i
 "contest"). The small raised numbers belong to the transcription: *k¹* is ק, *k²* is כ, and *g²* is ג. The letter β stands for ב,
 ϑ for ת, χ for ח, *ŝ* for ס and *š* for ש.
 
+**Letters for manuscripts.** In his notes on Genesis Rabbah, Löw names the manuscripts by the letters of Julius Theodor, who was
+then preparing the critical edition. A comparison of the readings with the key and the apparatus of that edition gives: A = London,
+British Museum, Add. 27169; P = Paris 149; O¹ = Oxford 147; E = the *Midrash Ḥakhamim* manuscript of Abraham Epstein in Vienna;
+J = the *Yalkut Shimoni*, Venice 1566; J¹ = its first printing, Salonica 1521–1526. R is probably Rome, Vatican 30; R¹ is not
+identified. "Ed. pr." is the first printed edition of the midrash.
+
 ## 6. How far to trust it
 
 **The collection of passages is the lasting part.** Daniel Sperber wrote that the

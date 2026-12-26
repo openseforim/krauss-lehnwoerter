@@ -99,6 +99,17 @@ def no_transcription(key: str) -> int:
     return n
 
 
+def scilicet(key: str) -> int:
+    """"sc." and "scil." are "i.e." in the English (owner, 26-Dec-2026)."""
+    n = 0
+    for f in sorted((C.ROOT / "data" / "pieces").glob(f"{key.split('.')[0]}.[0-9].json")):
+        for x in json.loads(f.read_text("utf-8")):
+            if re.search(r"\b(sc|scil)\. ", x.get("en") or ""):
+                n += 1
+                print(f"ERROR {f.name} para {x['para']} ({x['id']}): write \"i.e.\" for \"sc.\" / \"scil.\"")
+    return n
+
+
 if __name__ == "__main__":
-    bad = sum(stars(k) + no_transcription(k) for k in sys.argv[2:] if not k.startswith("-")) if sys.argv[1:2] in (["check"], ["merge"]) else 0
+    bad = sum(stars(k) + no_transcription(k) + scilicet(k) for k in sys.argv[2:] if not k.startswith("-")) if sys.argv[1:2] in (["check"], ["merge"]) else 0
     raise SystemExit(WORK.main() or bad)

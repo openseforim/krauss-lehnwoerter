@@ -191,3 +191,18 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - A verse number of the Septuagint can differ from the Hebrew: the link takes the Hebrew number.
 - A Hebrew quotation that runs over a line end, where the next line also holds a new reference: check to which quotation the last Hebrew word of that line belongs.
 - A "see" entry with two equal headwords of which only the second changes: `heads` changes the first; add a `text` fix that puts them in order (n0369).
+- A Syriac word with a page number of Brockelmann: open that page. Count double yods on the scan.
+- Field `to` with `"new": ""` removes the whole link; when a "see" word leads to several entries, give the right id.
+- For a new paragraph break, "old" of the `paragraph` fix must hold the first words of the new paragraph.
+- In a note of Löw, a Hebrew word after "Tos." and a page can be the lemma of the Tosafot: write "s.v.".
+- Samekh or final mem: measure the foot of the letter. About 0.2 of its width shorter = samekh; full width = mem.
+- German "also" is "thus", not "also". "Agg. X, Ar. Y": look at the scan, the digital text can exchange the two readings.
+- A Tosefta number that Sefaria does not have: search the phrase in that chapter of Zuckermandel.
+- The alphabetical place of a "see" headword decides between ב and כ.
+- "אצט׳" is always linked to n1481 by the script: check each one. A single [..] in an addendum can be Löw's note.
+- A `text` fix also moves the link of a "see" word: do not add a `to` fix with the old target.
+- "cod. AE", "codd. APBR" are several manuscripts: "codices A and E", "codices A, P, B and R"; "cod. A" is "codex A". The key to the letters is on the background page (BACKGROUND.md, 5).
+- A piece corrects only its own entries: a fix of a neighbouring entry goes into the report, not into the file.
+- In a `to` fix, "old" is the word as in data\source, not as corrected in doubts.json; only a `target` fix of the same entry goes before it (n6190).
+- Hebrew or Arabic words separated only by a comma, a dash or "=" are often in reversed order in the digital text: read them on the scan.
+- Compare the order of the headwords of a "see" entry with the print; the `heads` fix takes the whole list in the right order.
