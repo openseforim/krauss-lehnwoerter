@@ -164,12 +164,12 @@ LETTER_ALONE = re.compile(rf"(?<![\w{GREEK}\[])(?<![{GREEK}] )(?<!\d, )([α-ωΑ
 IN_NL = re.compile(r'(<span class="nl"[^>]*>.*?</span>|<[^>]+>)', re.S)
 
 
-def greek_letters(t: str, brackets: bool) -> str:
-    """The kit gives a single letter no transliteration. English: "ζ [z]"; German: as the words have it (on tap, or in the line)."""
+def greek_letters(t: str) -> str:
+    """The kit gives a single letter no transliteration. It gets one here, as the words have it: on tap, or in brackets in the line."""
     def one(m) -> str:
         x = translit.GREEK[m[1].lower()]
         x = x.capitalize() if m[1].isupper() else x
-        return f"{m[1]} [{x}]" if brackets else f'<span class="nl" data-tr="{x}" tabindex="-1">{m[1]}</span>'
+        return f'<span class="nl" data-tr="{x}" tabindex="-1">{m[1]}</span>'
     return "".join(x if x.startswith("<") else LETTER_ALONE.sub(one, x) for x in IN_NL.split(t))
 
 
@@ -184,7 +184,7 @@ def german(t: str, r: dict, link) -> str:
     t = re.sub(r'<abbr class="gab" data-t="([^"]*)">', r'<abbr title="\1">', t)
     t = t.replace("<b>", '<b class="hw">').replace('<b class="hw">Nachtrag', "<b>Nachtrag")
     t = MARKS.sub(lambda m: S.scan_mark(ord(m.group(0)) - PAGE_MARK) + " ", t)
-    return greek_letters(translit.mark_html(S.hebrew(t)), brackets=False)
+    return greek_letters(translit.mark_html(S.hebrew(t)))
 
 
 # ---- the English ----
@@ -222,7 +222,7 @@ def english(text: str, r: dict, p: dict, link) -> str:
         if q in C.plain(p["html"]):
             before = r"((?:\b[Ss]ee(?: also)?|\b[Cc]f\.) (?:<bdi[^>]*>[^<]*</bdi>(?:, and|,| and) )?)"
             t = re.sub(before + re.escape(he(q)), lambda m, q=q: m.group(1) + link(r, q, he(q)), t, count=1)
-    return greek_letters(translit.mark_html(t), brackets=True)
+    return greek_letters(translit.mark_html(t))
 
 
 def headline(r: dict, heads: list[str], text: str) -> str:
