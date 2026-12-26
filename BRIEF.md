@@ -73,13 +73,17 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
   the full width, ס about 85 %. At zoom 6-9 they can be told apart: do not fix them "by sense".
 - The printed Fragment Targum is `..\corpora\sefaria\Targum\Targum Jerusalem.json`; search it before `targum-etcbc`.
 - Syriac: a transcription of Greek -ον often ends in ܢ, where the digital text has ܣ, a comma or nothing. Look for a lost "[?]" at paragraph ends.
+- A small black triangle inside a Syriac word is yudh; the digital text can read it as mim. For "X l. Y" with two Hebrew words, check their order on the scan.
+- Give each new paragraph break its own "en" (the first English words of the new paragraph): the automatic place is often wrong.
+- A foreign word in a quotation without a gloss: look first in Krauss's own entry for that word.
+- Compare the "s." entries (headword and target) with the scan too; `check` does not show them.
 - "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
 - "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
 - In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.
 - Short forms (זוג, זווג, זיווג): compare letter by letter on the scan, also after "von" and "s."; the digital text levels them.
 - Check every Yerushalmi link: most are some segments too low. **First look in `data\pieces\yerushalmi.tsv`** (grep the id of the entry):
   it has a proposed address for each reference. In a test 95 % were right ("sure" 98 %). Read the passage at the proposed address; when
-  Krauss's word stands there, take it. Search with `corpus_find.py` only when it does not, or when there is no proposal. Read every Syriac word on the scan.
+  Krauss's word stands there, take it. Search with `corpus_find.py` only when it does not, or when there is no proposal. Search the whole tractate; spellings differ (לטיגני, טוטרפליות) and a word can be split by [ ]. Read every Syriac word on the scan.
 - A Yerushalmi address with a line number: count the lines from a sure reference nearby, without the Mishnah text; the section in the link is often only an estimate.
 - "Aboth di R.N. V. I c. 46": version 1 has 41 chapters, so a higher number is version 2.
 - After "TChag" and the like, a bare tractate name (Sota, Nidda) can still be the Tosefta, though the link goes to the Mishnah.

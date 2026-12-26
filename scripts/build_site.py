@@ -244,10 +244,15 @@ def see(r: dict, link) -> str:
     return "".join(out).strip()
 
 
+def letters(t: str) -> str:
+    """Letters and digits only: a lost "[?]" or a full stop must not hide the place of a paragraph break."""
+    return re.sub(r"\W+", "", F.bare(t))
+
+
 # ---- the pages ----
 
 def title(page: dict) -> str:
-    return f"{LETTER[page['file'].split('-', 1)[1]][1]}, {page['page']}"
+    return LETTER[page['file'].split('-', 1)[1]][1] + (f", {page['page']}" if page['of'] > 1 else "")
 
 
 def write(path: Path, head: str, body: str) -> None:
@@ -380,9 +385,9 @@ class Reader:
                     at = max([at, *(ord(c) - PAGE_MARK for c in MARKS.findall(x))])
             for j, f in enumerate(breaks):
                 if "⏎" in f["old"]:
-                    a, b = (x.strip() for x in f["old"].split("⏎"))
+                    a, b = (letters(x) for x in f["old"].split("⏎"))
                     for n in range(len(parts) - 1):
-                        x, y = (C.plain(MARKS.sub("", q["de"])).strip() for q in parts[n:n + 2])
+                        x, y = (letters(C.plain(MARKS.sub("", q["de"]))) for q in parts[n:n + 2])
                         if x.endswith(a) and y.startswith(b):
                             parts[n:n + 2] = [{**parts[n], "de": f"{parts[n]['de']} {parts[n + 1]['de']}", "en": f"{parts[n]['en']} {parts[n + 1]['en']}"}]
                             done.add(j)
