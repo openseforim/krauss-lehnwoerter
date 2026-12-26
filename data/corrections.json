@@ -1,4 +1,38 @@
 {
+"het": [
+ {"para": 2, "from": "<b>חגם</b>", "to": "<b>חגס</b>", "why": "read on the scan"},
+ {"para": 10, "from": "(Varr. החולסית", "to": "(Varr. החולסות", "why": "read on the scan"},
+ {"para": 11, "from": "ܕܒܣܐ", "to": "ܕܘܒܣܐ", "why": "read on the scan"},
+ {"para": 19, "from": "<b>חטיטום</b>", "to": "<b>חטיטוס</b>", "why": "read on the scan"},
+ {"para": 19, "from": "{r1} סום וסייף", "to": "{r1} סוס וסייף", "why": "read on the scan"},
+ {"para": 19, "from": "(Varr. ותרים חטיטוב", "to": "(Varr. ותריס חטיטוב", "why": "read on the scan"},
+ {"para": 19, "from": "וסייף ותרים חטיטוב)", "to": "וסייף ותריס חטיטוב)", "why": "read on the scan"},
+ {"para": 19, "from": "הסום וחטיטוב", "to": "הסוס וחטיטוב", "why": "read on the scan"},
+ {"para": 20, "from": "dafür תרים", "to": "dafür תריס", "why": "read on the scan"},
+ {"para": 23, "from": "הטרגים", "to": "הטרגיס", "why": "read on the scan"},
+ {"para": 30, "from": "וחליות חילוזה", "to": "וחליזת חילוזה", "why": "read on the scan"},
+ {"para": 31, "from": "ܟܠܘܒܐ", "to": "ܟܠܣܐ", "why": "read on the scan"},
+ {"para": 36, "from": "des Mannes Charakter.", "to": "des Mannes Charakter. [[?]]", "why": "read on the scan"},
+ {"para": 37, "from": "(Ar. liest חלוונא)", "to": "(Ar. liest חלזונא)", "why": "read on the scan"},
+ {"para": 38, "from": "<b>חלףּסדרה</b>", "to": "<b>חלף סדרה</b>", "why": "read on the scan"},
+ {"para": 39, "from": "u. הה'", "to": "u. הח'", "why": "read on the scan"},
+ {"para": 44, "from": "χazīnā", "to": "χaʒīnā", "why": "read on the scan"},
+ {"para": 51, "from": "(חרסית)", "to": "(חרסות)", "why": "read on the scan"},
+ {"para": 52, "from": "ܚܣܘܡܐ", "to": "ܚܰܣܳܡܐ", "why": "read on the scan"},
+ {"para": 52, "from": "ܚܪܛܘܡܐ", "to": "ܚܪܣܘܡܐ", "why": "read on the scan"},
+ {"para": 19, "from": "וחטיטום במלחמה", "to": "וחטיטוס במלחמה", "why": "read on the scan"},
+ {"para": 19, "from": "והטיטום)", "to": "והטיטוס)", "why": "read on the scan"}
+],
+"yod": [
+ {"para": 8, "from": "<b>יונם</b>", "to": "<b>יונס</b>", "why": "read on the scan"},
+ {"para": 8, "from": "Ms. M. דיינם", "to": "Ms. M. דיינס", "why": "read on the scan"},
+ {"para": 8, "from": "Ar. יינום", "to": "Ar. יינוס", "why": "read on the scan"},
+ {"para": 9, "from": "יונם ist gewiss", "to": "יונס ist gewiss", "why": "read on the scan"},
+ {"para": 19, "from": "Ar. hat טז", "to": "Ar. hat זט", "why": "read on the scan"},
+ {"para": 24, "from": "ܐܘܩܘܡܢܐ", "to": "ܐܩܢܘܡܝ", "why": "read on the scan"},
+ {"para": 24, "from": "ܐܘܩܘܡܢܝܩܘܣ", "to": "ܐܘܐܝܩܝܘܡܗܢܝ", "why": "read on the scan"},
+ {"para": 26, "from": "zu לכים", "to": "zu לכיס", "why": "read on the scan"}
+],
 "zayin-01": [
  {"para": 2, "from": "68ᵈ₄₇", "to": "68ᵃ₄₇", "why": "read on the scan"},
  {"para": 3, "from": "ܙܥܛܘܛܐ puerulus", "to": "ܣܛܘܛܐ puerulus", "why": "read on the scan"},

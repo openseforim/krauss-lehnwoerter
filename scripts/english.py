@@ -68,6 +68,8 @@ def reference(printed: str, address: str, short: bool = False) -> str:
         name, where = {"Sifrei Bamidbar": "Sifre Numbers", "Sifrei Devarim": "Sifre Deuteronomy"}[work], "§ " + where
     elif work == "Midrash Tehillim":
         name, where = "Midrash Psalms", numbers(printed)
+    elif work == "Midrash Mishlei":
+        name, where = "Midrash Proverbs", numbers(printed) or where
     elif first == "Tosefta":
         name, where = work, numbers(re.sub(r"\([IVXLC]+\)", "", re.sub(r"^T [^\s]+ ", "", printed))) or where
     elif first == "Mishnah":
@@ -110,6 +112,8 @@ def fill(text: str, r: dict, p: dict) -> str:
         if k >= len(refs):
             raise SystemExit(f"{p['id']}: there is no reference {{r{k + 1}}} (the paragraph has {len(refs)})")
         t, s = refs[k]
+        if s.startswith("plain:"):              # no reference to a text: source-fixes.json has the words ("plain:p. 145")
+            return html.escape(s[6:])
         return f'<a class="ref sef" href="{html.escape(sefaria(s))}">{html.escape(reference(t, s, bool(m.group(2))))}</a>'
     text = re.sub(r"\{r(\d+)(:s)?\}", ref, text)
     if "{t}" in text:

@@ -121,7 +121,20 @@ CUT_REF = re.compile(r'<a class="dsrc" data-sref="([^"]* Rabbah \d+)[^"]*">([^<]
 SHORT_REF = re.compile(r'(\d+),</abbr> (<a class="dsrc" data-sref="[^"]* Rabbah \1">)(\d+</a>)')
 
 
+# "LXXVIII, 11" with only "LXXVII" in the link (19 places, all Midrash Psalms): the last I and the paragraph go into the link
+ROMAN_CUT = re.compile(r'(<a class="dsrc" data-sref="Midrash Tehillim )([^"]*)">([CLXVI]+VI|LXXVII)</a>I(, \d+)?')
+CHAPTER = {"LXXVII": 77, "LXXXVI": 86, "CXXXVI": 136}
+
+
+def roman_cut(m) -> str:
+    n = CHAPTER.get(m[3])
+    if not n:
+        return m[0]
+    return f'{m[1]}{n + 1 if m[2] == str(n) else m[2]}">{m[3]}I{m[4] or ""}</a>'          # an address from source-fixes.json stays
+
+
 def whole_refs(t: str) -> str:
+    t = ROMAN_CUT.sub(roman_cut, t)
     t = SHORT_REF.sub(r"</abbr>\2\1, \3", t)
     return CUT_REF.sub(lambda m: f'<a class="dsrc" data-sref="{m[1]}">{m[2]}{", " if m[3] else ""}{m[5]}</a>'
                                  f'{"</abbr>" if "abbr" in m[3] + m[4] else ""}<a class="dsrc" data-sref=""></a>', t)
@@ -141,14 +154,16 @@ def with_marks(p: dict) -> str:
     """The paragraph with a private letter where a printed page begins inside it."""
     t = S.with_page_marks(whole_refs(p["html"]), p["id"])
     t = re.sub(r'<a class="scanlink"[^>]*scans/p(\d+)\.jpg"[^>]*>.*?</a> ', lambda m: chr(PAGE_MARK + int(m.group(1))), t)
-    return re.sub(r"(<(?:a|abbr)\b[^>]*>)([^<]*?)([\ue000-\uefff])", r"\3\1\2", t)       # not inside a link
+    t = re.sub(r"(<(?:a|abbr)\b[^>]*>)([^<]*?)([\ue000-\uefff])", r"\3\1\2", t)          # not inside a link
+    return re.sub(r"(<a\b[^>]*>(?:(?!</a>).)*?)([\ue000-\uefff])", r"\2\1", t)          # also when the link has other tags in it
 
 
 def german(t: str, r: dict, link) -> str:
     t = t.replace('<a class="dsrc" data-sref=""></a>', "")
     t = re.sub(r'<a class="dref" data-q="([^"]*)">(.*?)</a>', lambda m: link(r, html.unescape(m.group(1)), m.group(2)), t)
     t = re.sub(r'<a class="dsrc" data-sref="([^"]*)">(.*?)</a>',
-               lambda m: f'<a class="ref sef" href="{html.escape(E.sefaria(html.unescape(m.group(1))))}">{m.group(2)}</a>', t)
+               lambda m: m.group(2) if m.group(1).startswith("plain:") else
+               f'<a class="ref sef" href="{html.escape(E.sefaria(html.unescape(m.group(1))))}">{m.group(2)}</a>', t)
     # "Bacher, Ag. der Tann." is his Agada, not Agadath Bereschith (BRIEF.md, "Trap")
     t = re.sub(r'<abbr class="gab" data-t="Agadath[^"]*">(Ag\.)</abbr>(?= d)', r'<abbr class="gab" data-t="Bacher, Die Agada der …">\1</abbr>', t)
     t = re.sub(r'<abbr class="gab" data-t="([^"]*)">', r'<abbr title="\1">', t)
@@ -324,7 +339,8 @@ class Reader:
                 p["html"] = p["html"].replace(f'data-q="{a}"', f'data-q="{b}"')
                 for x in (x for x in r["xref"] if a != b and x["q"] == a):       # the link goes to the entry that has the corrected word
                     x["q"] = b
-                    x["to"] = [t for t in x["to"] if b in self.recs[self.place[t]]["heads"]] or x["to"]
+                    x["to"] = ([t for t in x["to"] if b in self.recs[self.place[t]]["heads"]]
+                               or [y["id"] for y in self.recs if y["kind"] != "xref" and b in y["heads"]] or x["to"])
 
     def paragraphs(self, page: dict, link) -> dict[str, list[dict]]:
         """id of an entry -> its paragraphs {"de", "en", "at", "addendum"}, with the paragraph breaks and the addenda of source-fixes.json."""

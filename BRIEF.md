@@ -69,9 +69,21 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 
 ## Traps found in the letter ז
 
+- In this type a final mem has a square lower right corner and a samekh a cut (round) one; compare with a sure word on the same page. Measure the foot: ם fills
+  the full width, ס about 85 %. At zoom 6-9 they can be told apart: do not fix them "by sense".
+- The printed Fragment Targum is `..\corpora\sefaria\Targum\Targum Jerusalem.json`; search it before `targum-etcbc`.
+- Syriac: a transcription of Greek -ον often ends in ܢ, where the digital text has ܣ, a comma or nothing. Look for a lost "[?]" at paragraph ends.
+- "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
+- "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
+- In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.
 - Short forms (זוג, זווג, זיווג): compare letter by letter on the scan, also after "von" and "s."; the digital text levels them.
+- Check every Yerushalmi link: most are some segments too low. **First look in `data\pieces\yerushalmi.tsv`** (grep the id of the entry):
+  it has a proposed address for each reference. In a test 95 % were right ("sure" 98 %). Read the passage at the proposed address; when
+  Krauss's word stands there, take it. Search with `corpus_find.py` only when it does not, or when there is no proposal. Read every Syriac word on the scan.
 - A Yerushalmi address with a line number: count the lines from a sure reference nearby, without the Mishnah text; the section in the link is often only an estimate.
 - "Aboth di R.N. V. I c. 46": version 1 has 41 chapters, so a higher number is version 2.
+- After "TChag" and the like, a bare tractate name (Sota, Nidda) can still be the Tosefta, though the link goes to the Mishnah.
+- Paragraph breaks at the end of a page or a column can be false.
 - Paragraph breaks before the small type are often missing in the digital text, and some addenda stand under the wrong entry (look at pp. 594-610).
 - `<key>.source-fixes.json`: [{id, field, old, new, why}]; the fields are listed at the top of `scripts\source_fixes.py` (the target of an "s." entry is `target`).
 

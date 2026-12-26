@@ -9,6 +9,7 @@ A line: {"id": "n2799", "field", "old", "new", "why"}. The fields:
   text            words of the German ("s. זיתום" -> "s. זיתוס"), also in a "see" entry
   transcription   the same, in the transcription             addendum    "new": the entry to which the addendum belongs
   target          the word to which a "see" entry leads       ref r4      the address of the 4th reference of a paragraph
+                  ("plain:p. 145": a false link goes out, the English prints "p. 145")
   ref r4 printed  the printed numbers of that reference: only a check that the build reads them so
   paragraph       ⏎ is a paragraph break: "new" has it: put one in; "old" has it: take it out
                   ("new": "new paragraph before: <words>" is read as "⏎ <words>")
