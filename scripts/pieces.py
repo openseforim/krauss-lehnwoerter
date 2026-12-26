@@ -73,5 +73,17 @@ def source(key: str) -> dict:
 
 WORK = Work(C.ROOT, source, SRC="de", SENTENCES=False, WORDS=3600, CHAPTER=3700, MARK=re.compile(r"(?!x)x"))   # no footnote marks
 
+def stars(key: str) -> int:
+    """A star before an inferred form is `\\*`: a bare one opens italics that never close, and the site build stops."""
+    n = 0
+    for f in sorted((C.ROOT / "data" / "pieces").glob(f"{key.split('.')[0]}.[0-9].json")):
+        for x in json.loads(f.read_text("utf-8")):
+            if len(re.findall(r"(?<!\\)\*", x.get("en") or "")) % 2:
+                n += 1
+                print(f"ERROR {f.name} para {x['para']} ({x['id']}): odd number of `*` (a star before an inferred form is `\\*`)")
+    return n
+
+
 if __name__ == "__main__":
-    raise SystemExit(WORK.main())
+    bad = sum(stars(k) for k in sys.argv[2:] if not k.startswith("-")) if sys.argv[1:2] in (["check"], ["merge"]) else 0
+    raise SystemExit(WORK.main() or bad)

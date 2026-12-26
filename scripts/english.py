@@ -96,7 +96,7 @@ def transcription(r: dict) -> tuple[str, str] | None:
     """(as printed, in the letters of the English side): the first word in italics behind the headword."""
     for m in re.finditer(r"<i>([^<]*)</i>", r["paras"][0]["text"][:400]):
         w = re.split(r"[,;]| (?:m|f|n|pl)\b", C.plain(m.group(1)).strip())[0].strip(" .")
-        if len(w) > 2 and re.search(r"[a-z]", w) and not re.search(r"[\u1f00-\u1fffäöüßάέήίόύώαεζηικλμνξοπρστυψω]|^(?:pl|n|nom|st|aram|Adj|Verb|sing|Adv)\b", w):
+        if len(w) > 2 and re.search(r"[a-zāēīōūâêîôû]", w) and not re.search(r"[\u1f00-\u1fffäöüßάέήίόύώαεζηικλμνξοπρστυψω]|^(?:pl|n|nom|st|aram|Adj|Verb|sing|Adv)\b", w):
             out = w
             for a, b in LETTERS:
                 out = out.replace(a, b)
