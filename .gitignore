@@ -5,10 +5,6 @@ logs/
 *.bak
 # the machine text of the scan, made by scripts/scan_text.py
 data/cache/
-# page images: those of the sample stay out; the pages of the finished letters are in git (a new letter: one more line)
-docs/scans/*
-!docs/scans/p239.jpg
-!docs/scans/p24[0-9].jpg
 # built by GitHub Actions (.github/workflows/build.yml), not committed; the sample is kept for the owner
 docs/work.json
 docs/*.html
