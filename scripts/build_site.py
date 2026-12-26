@@ -27,8 +27,8 @@ from oskit import oslib, toc, translit
 
 SLUG = "krauss-lehnwoerter"
 GERMAN = "Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum"
-ITKIN = ('Igor Mendel Itkin (ed.), <i>Samuel Krauss – digital edition</i> (2026), <a href="https://doi.org/10.5281/zenodo.24465261">'
-         'DOI 10.5281/zenodo.24465261</a>, CC BY 4.0')
+ITKIN = ('Igor Mendel Itkin (ed.), <i>Samuel Krauss – digital edition</i>, version 1.3.0 (2026), <a href="https://doi.org/10.5281/zenodo.24724901">'
+         'DOI 10.5281/zenodo.24724901</a>, CC BY 4.0')
 NOTICE = ('Notes in green brackets, <span class="lb">[</span>…<span class="lb">]</span>, are by Immanuel Löw and belong to the original. '
           'Plain brackets in the English are additions of the translation.')
 LETTER = {slug: (h, name) for h, slug, name in C.LETTERS} | {C.ADDENDA: ("", "Addenda")}
@@ -637,7 +637,7 @@ with their forms, sources and etymologies, and {sum(p["see"] for p in self.plan)
                 li = [(r, v) for r, v in li if v]
                 parts.append((f"{letter} {name}".strip(), c, "".join(
                     f'<li><a href="{self.page_of[r["id"]]}.html#{r["anchor"]}">{he(self.heads[r["id"]][0])}</a> '
-                    + ", ".join(dict.fromkeys(html.escape(x["word"]) for x in v)) + "</li>\n" for r, v in li), len(li), len(of)))
+                    + ", ".join(dict.fromkeys(html.escape(V.latin(x["word"])) for x in v)) + "</li>\n" for r, v in li), len(li), len(of)))
         lists = ""
         for title_ in dict.fromkeys(x[0] for x in parts):
             a, b = (x for x in parts if x[0] == title_)
@@ -646,11 +646,16 @@ with their forms, sources and etymologies, and {sum(p["see"] for p in self.plan)
         write(out / "loew-verdicts.html", "Löw’s verdicts — Krauss, Lehnwörter", head_of("Löw’s verdicts", "Löw’s verdicts", "Löws Wortregister") + f"""<p class="lede">Immanuel Löw made the word index
 of the dictionary (pp. 655–684) and gave most of the Greek and Latin words a verdict. He accepts nearly 1,160 loanwords and about 295 foreign words, and
 says that for about 800 words he cannot share Krauss’s opinion.</p>
-<p>Each entry shows his verdict as a label above the English. Tap the label to see the line of his index and where the word occurs. The index is arranged by
+<p>Each entry shows his verdict as a label above the English. Tap the label to see what it means, where the word occurs, and the pages of the dictionary. The index is arranged by
 Greek and Latin words. When Löw judges a word that is not the source word of the entry, the label names the word. {with_one:,} of the {len(done):,} translated
 entries have a label. An entry has none when Löw gives the word no sign, as with many names, or when his line could not be tied to one entry.</p>
 <table class="abbr"><thead><tr><th>Verdict</th><th>Meaning</th><th>Entries</th></tr></thead><tbody>
 {rows}</tbody></table>
+<h2>Abbreviations of the index</h2>
+<p>The index itself has only signs: “εὐγενής 1. 21. 223 Lds” is a word of pp. 1, 21 and 223, a loanword (L), found in the Midrash (d) and in Syriac (s).
+The labels write them out.</p>
+<table class="abbr"><thead><tr><th>Sign</th><th>Meaning</th></tr></thead><tbody>
+{V.key()}</tbody></table>
 <h2>The words that Löw rejects</h2>
 <p>By letter, with the Greek or Latin word. For the other verdicts choose one in the <a href="headwords.html">list of headwords</a>.</p>
 {lists}<p class="source-attrib">Read from the scan of the <a href="{S.SCAN["item"]}">Internet Archive</a> and Google Books, pp. 655–684.</p>
@@ -685,7 +690,7 @@ text, point at an abbreviation to see its explanation. The English writes them o
         w |= {"summary": "Krauss's dictionary of the Greek and Latin words in the Talmud, Midrash and Targum (Berlin, 1899), with the notes of Immanuel Löw: "
                          "the German text beside an English translation, with links to the sources.",
               "base_edition": {"label": "Part II, Berlin 1899; scan: Internet Archive", "scan_url": S.SCAN["item"], "scan_rights": {"name": "public domain"}},
-              "method": "German text from Igor Mendel Itkin (ed.), Samuel Krauss – digital edition (2026, DOI 10.5281/zenodo.24465261, CC BY 4.0), compared "
+              "method": "German text from Igor Mendel Itkin (ed.), Samuel Krauss – digital edition (version 1.3.0, 2026, DOI 10.5281/zenodo.24724901, CC BY 4.0), compared "
                         "with the scan and corrected; English translation with AI models.",
               "cite": f"Samuel Krauss, *{GERMAN}*, German text with English translation, ed. Ezra Brand. Open Seforim",
               "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}",

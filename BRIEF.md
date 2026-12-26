@@ -233,3 +233,13 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - In a list of headwords the left word is the first. With two equal headwords `heads` changes the last one in the text, so no `text` fix is needed.
 - For a blurred page use the second scan: D:\Claude\judaica\openseforim-scans\scans\krauss-lehnwoerter\krauss-2-google.pdf, PDF index = printed page + 17. The PDF of Bar Bahlul vol. 1 runs backwards (col. 493 = index 255).
 - Check the Syriac vowel signs at 4x zoom: the digital text drops them.
+- Two Yerushalmi references that stand a few lines apart in the same leaf must lead to the same or the next segment.
+- "TK." after MKidd is Tosefta Kiddushin, not Kelim.
+- "See" entries that have no `<b>` in data/source need a `text` fix beside `heads`.
+- If the word is not on the cited leaf, look for the same leaf number in another tractate.
+- The digital text can replace a whole Syriac word family by a synonym: compare every Syriac word with the scan.
+- In references to the Fragment Targum check the chapter number too.
+- In a list of variants enlarge each ם/ס separately: the print can put both forms side by side (מירם, מירס).
+- In the addenda the word after "s." is often misread: when it leads to no entry, enlarge it before you search.
+- `{rN:s}` for the Yalkut prints Krauss's number; for a corrected one write `{rN} [§ N]`.
+- Search a word that is "not found" also with final mem and samekh exchanged, and with the chapter number 5 or 10 higher or lower.

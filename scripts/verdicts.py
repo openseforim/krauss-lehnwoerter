@@ -3,6 +3,8 @@ The data: data/loew-verdicts.json, made by loew_index.py from Löw's word index,
 import html
 import re
 
+from oskit import translit
+
 KIND = {"L": "loanword", "F": "foreign word", "N": "new formation", "tr": "transcription only"}
 # class -> (its name in the filter and on the page, what it means)
 CLASS = {
@@ -17,7 +19,8 @@ CLASS = {
 SOURCE = {"g": "Targum", "m": "Mishnaic literature", "j": "Yerushalmi", "b": "Bavli", "d": "Midrash", "s": "Syriac",
           "ψ": "Christian Palestinian Aramaic", "A": "Arabic", "a": "Armenian", "π": "Palmyrene", "t": "Turkish", "P": "Persian", "n": "Modern Syriac"}
 WORD = {"mand": "Mandaic", "bibl": "Bible", "samar": "Samaritan", "sam": "Samaritan", "npr": "proper name:", "ngr": "Modern Greek", "tr": "transcribed:"}
-TOKEN = re.compile(r"\((\d+)(p?)\s*(\??)\)|(mand|bibl|samar|sam|ngr|npr|tr)\b\.?|([gmjbdsψAaπtPn])|([()])|([^\s])")
+GREEK = re.compile(r"(?<![-\u0370-\u03ff\u1f00-\u1fff])[\u0370-\u03ff\u1f00-\u1fff]{2,}(?: [\u0370-\u03ff\u1f00-\u1fff]+)*[\])]*")
+TOKEN = re.compile(r"\((\d+)(p?)\s*(\??)\)|(mand|bibl|samar|sam|ngr|npr|tr)\b\.?|([gmjbdsψAaπtPn])\??\??|([()])|([^\s])")
 
 
 def kinds(verdict: str) -> list[str]:
@@ -45,6 +48,10 @@ def words(verdict: str) -> str:
 
 def sources(t: str) -> str:
     """'(1p) d (tr s)' -> 'once, and in its parallels: Midrash (transcribed: Syriac)'; '' for a line with something else in it."""
+    one = re.fullmatch(r"(\((\d+)(p?)\))\s*([^\d]+)", t.strip())
+    if one and (rest := sources(one[4])):                        # one count for the whole line: the count comes last
+        n = {"1": "once", "2": "twice"}.get(one[2], f"{one[2]} times")
+        return f"{rest}; {n}{', and in the parallels' if one[3] else ''}"
     out, first = "", True
     for m in TOKEN.finditer(re.sub(r"\btr(?=[sjbdgm])", "tr ", t)):
         if m[1]:
@@ -60,7 +67,7 @@ def sources(t: str) -> str:
             if m[7] not in ".,":
                 return ""
         else:
-            w = WORD[m[4]] if m[4] else SOURCE[m[5]]
+            w = WORD[m[4]] if m[4] else SOURCE[m[5]] + (" (?)" if m[0].endswith("?") else "")
             out += ("" if first else ", ") + w + (" " if w.endswith(":") else "")
             first = w.endswith(":")
     return re.sub(r"\s+", " ", out).strip(" :;")
@@ -75,10 +82,35 @@ def printed(x: dict) -> str:
                                   letters + (" " if letters and x["sources"][:1] == "(" else "") + x["sources"]])) + "."
 
 
+def latin(word: str) -> str:
+    """The word with the Latin letters of its Greek in brackets, as the text of the entries has them (owner, 26-Dec-2026)."""
+    return GREEK.sub(lambda m: f"{m[0]} [{' '.join(map(translit.greek, m[0].strip('])').split()))}]", word)
+
+
+def pages(t: str) -> str:
+    """'1, 21, 223' -> 'pp. 1, 21 and 223'"""
+    p = [x for x in re.split(r"\s*,\s*", t.strip()) if x]
+    if not p:
+        return ""
+    return ("p. " if len(p) == 1 and "f" not in p[0] else "pp. ") + (", ".join(p[:-1]) + " and " + p[-1] if len(p) > 1 else p[0])
+
+
 def tip(x: dict) -> str:
-    c, src = cls(x["verdict"]), sources(x["sources"])
-    return "\n".join(filter(None, (f"Löw’s index, p. {x['at'].split(':')[0]}: {printed(x)}", f"{CLASS[c][0]}: {CLASS[c][1]}.",
-                                   src and f"Where it occurs: {src}.")))
+    """The popup, in plain words. Löw's own line, with his abbreviations, stands in it only when its letters could not all be explained."""
+    c, src, own = cls(x["verdict"]), sources(x["sources"]), words(x["verdict"])
+    at = pages(x["pages"])
+    return "\n".join(filter(None, (
+        latin(x["word"]), f"{own[0].upper() + own[1:]}: {CLASS[c][1]}.",
+        f"Where it occurs: {src}." if src else x["sources"] and f"In the index: {printed(x)}",
+        at and f"In Krauss’s dictionary: {at}{'' if at.endswith('.') else '.'}", f"Source: Löw’s index, p. {x['at'].split(':')[0]}.")))
+
+
+def key() -> str:
+    """The abbreviations of the index, for the page of the verdicts."""
+    rows = [("L", "loanword (Lehnwort)"), ("F", "foreign word (Fremdwort)"), ("N", "new formation (Neubildung)"), ("tr", "transcription only"),
+            ("?", "the identification is possible"), ("??", "the identification is improbable"), ("o", "the identification is impossible"),
+            *SOURCE.items(), ("(1)", "occurs once"), ("(1p)", "occurs once, and in the parallels of that passage")]
+    return "".join(f"<tr><td>{a}</td><td>{b}</td></tr>\n" for a, b in rows)
 
 
 def label(items: list[dict]) -> str:
@@ -87,7 +119,7 @@ def label(items: list[dict]) -> str:
     many = len({x["word"] for x in items}) > 1
     out = []
     for x in items:
-        word = f"{html.escape(x['word'])}, " if many or not x["own"] else ""
+        word = f"{html.escape(latin(x['word']))}, " if many or not x["own"] else ""
         t = html.escape(tip(x)).replace("\n", "&#10;")
         out.append(f'<span class="lv lv-{cls(x["verdict"])}" tabindex="0" data-tip="{t}">Löw: {word}{words(x["verdict"])}</span>')
     return f'<span class="lvs">{" ".join(out)}</span> ' if out else ""

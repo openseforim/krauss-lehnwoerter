@@ -101,7 +101,7 @@ So: transcribe part I again from the images, with the machine text only as a hel
 ### 2.2 Part II
 
 `corpora\krauss-itkin\krauss-lehnwoerter-2.json`: 6,329 entries (heads, html,
-text), about 267,000 words; CC BY 4.0, doi:10.5281/zenodo.24465261. Counted by script:
+text), about 267,000 words; CC BY 4.0, doi:10.5281/zenodo.24724901. Counted by script:
 
 - About half of the entries are short cross-references (a rough count by length: about 3,400).
 - 2,099 entries contain square brackets, the mark of Löw's notes. Brackets also have other uses, so this is an upper limit.

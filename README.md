@@ -1,11 +1,11 @@
 # Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum*
 
 German text and English translation of part II, the dictionary (Berlin, 1899), with the notes of Immanuel Löw. For
-[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: the letters א and ז to ת.
+[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: the letters א, ב and ז to ת.
 
 ## Source
 
-- Text: Igor Mendel Itkin (ed.), *Samuel Krauss – digital edition* (2026), [DOI 10.5281/zenodo.24465261](https://doi.org/10.5281/zenodo.24465261),
+- Text: Igor Mendel Itkin (ed.), *Samuel Krauss – digital edition*, version 1.3.0 (2026), [DOI 10.5281/zenodo.24724901](https://doi.org/10.5281/zenodo.24724901),
   CC BY 4.0, commit dc41ed5, taken 25-Dec-2026; not proofread.
 - Scan: [archive.org, griechischeundla01krau](https://archive.org/details/griechischeundla01krau): both parts in one item; the dictionary is images
   413 to 1027.

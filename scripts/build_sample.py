@@ -207,7 +207,7 @@ def main() -> None:
 <p class="contents">{" · ".join(greek)}</p>
 <section class="trans-notes"><h2 class="fnhead">Notes</h2>
 <ol class="tn-list">{"".join(notes)}</ol></section>
-<p class="source-attrib">German text: Igor Mendel Itkin (ed.), <i>Samuel Krauss – digital edition</i> (2026), <a href="https://doi.org/10.5281/zenodo.24465261">DOI 10.5281/zenodo.24465261</a>, CC BY 4.0. Scan: <a href="{SCAN["item"]}">Internet Archive</a>. English: Open Seforim, CC BY-SA 4.0.</p>
+<p class="source-attrib">German text: Igor Mendel Itkin (ed.), <i>Samuel Krauss – digital edition</i>, version 1.3.0 (2026), <a href="https://doi.org/10.5281/zenodo.24724901">DOI 10.5281/zenodo.24724901</a>, CC BY 4.0. Scan: <a href="{SCAN["item"]}">Internet Archive</a>. English: Open Seforim, CC BY-SA 4.0.</p>
 </main>
 </body>
 </html>
