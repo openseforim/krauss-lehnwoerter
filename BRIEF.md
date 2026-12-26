@@ -105,6 +105,10 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - "TK." behind Ketubot is Tosefta Ketubot, but the link goes to Kelim.
 - A Tosefta chapter that does not exist: search the whole tractate.
 - When a source fix changes an address, the bare token hides the number of the print: write it by hand, `Pesachim 37b [{r3:s}]`.
+- A paragraph that begins with `*` can be the footnote of an earlier entry: look at the scan and report it.
+- On disk under other names: the Targum of Chronicles = `Targum\Targum of I Chronicles.json`, `… II …`; the Fragment Targum = `Targum Jerusalem.json`
+  (for "Trg j I" search it too, not only Pseudo-Jonathan); Lamentations Rabbah = `Eikhah Rabbah.json`.
+- A wide space inside a note of Löw can mark a new sentence.
 - "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
 - "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
 - In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.
