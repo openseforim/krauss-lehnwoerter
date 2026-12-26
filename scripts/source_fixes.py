@@ -134,7 +134,7 @@ def load(path: Path = FILE) -> dict[str, list[dict]]:
     """id -> its corrections."""
     out = collections.defaultdict(list)
     for f in json.loads(path.read_text("utf-8")) if path.exists() else []:
-        if not re.fullmatch(r"heads|page|text|target|transcription|addendum|paragraph|ref r\d+( printed)?", f["field"]):
+        if not re.fullmatch(r"heads|page|text|target|to|transcription|addendum|paragraph|ref r\d+( printed)?", f["field"]):
             raise SystemExit(f"source-fixes.json: {f['id']}: unknown field {f['field']!r}")
         out[f["id"]].append(f)
     return out
