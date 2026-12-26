@@ -668,7 +668,7 @@ with their forms, sources and etymologies, and {sum(p["see"] for p in self.plan)
         done = [(r, self.verdicts.get(r["id"], []), p) for p in self.done for r in self.of(p) if r["kind"] == "entry"]
         with_one = sum(bool(V.classes(v)) for _, v, _ in done)
         rows = "".join(f'<tr><td><span class="lv lv-{c}">{name}</span></td><td>{mean[0].upper() + mean[1:]}.</td>'
-                       f'<td><a href="headwords.html?v={c}">{sum(c in V.classes(v) for _, v, _ in done):,}</a></td></tr>\n' for c, (name, mean) in V.CLASS.items())
+                       f'<td class="num"><a href="headwords.html?v={c}">{sum(c in V.classes(v) for _, v, _ in done):,}</a></td></tr>\n' for c, (name, mean) in V.CLASS.items())
         parts = []
         for file in dict.fromkeys(p["file"] for p in self.done):
             letter, name = LETTER[file.split("-", 1)[1]]
@@ -687,10 +687,11 @@ with their forms, sources and etymologies, and {sum(p["see"] for p in self.plan)
         write(out / "loew-verdicts.html", "Löw’s verdicts — Krauss, Lehnwörter", head_of("Löw’s verdicts", "Löw’s verdicts", "Löws Wortregister") + f"""<p class="lede">Immanuel Löw made the word index
 of the dictionary (pp. 655–684) and gave most of the Greek and Latin words a verdict. He accepts nearly 1,160 loanwords and about 295 foreign words, and
 says that for about 800 words he cannot share Krauss’s opinion.</p>
+<p>The scan of the index: {" ".join(S.scan_mark(n) for n in range(655, 685))}</p>
 <p>Each entry shows his verdict as a label above the English. Tap the label to see what it means, where the word occurs, and the pages of the dictionary. The index is arranged by
 Greek and Latin words. When Löw judges a word that is not the source word of the entry, the label names the word. {with_one:,} of the {len(done):,}
 entries have a label. An entry has none when Löw gives the word no sign, as with many names, or when his line could not be tied to one entry.</p>
-<table class="abbr"><thead><tr><th>Verdict</th><th>Meaning</th><th>Entries</th></tr></thead><tbody>
+<table class="abbr"><thead><tr><th>Verdict</th><th>Meaning</th><th class="num">Entries</th></tr></thead><tbody>
 {rows}</tbody></table>
 <h2>Abbreviations of the index</h2>
 <p>The index itself has only signs: “εὐγενής 1. 21. 223 Lds” is a word of pp. 1, 21 and 223, a loanword (L), found in the Midrash (d) and in Syriac (s).
@@ -699,8 +700,7 @@ The labels write them out.</p>
 {V.key()}</tbody></table>
 <h2>The words that Löw rejects</h2>
 <p>By letter, with the Greek or Latin word. For the other verdicts choose one in the <a href="headwords.html">list of headwords</a>.</p>
-{lists}<p class="source-attrib">Read from the scan of the <a href="{S.SCAN["item"]}">Internet Archive</a> and Google Books, pp. 655–684.</p>
-</main>
+{lists}</main>
 """)
 
     def abbreviations(self, out: Path) -> None:
@@ -711,10 +711,10 @@ The labels write them out.</p>
         rows = []
         for a, c in sorted(found.items(), key=lambda x: (x[0].casefold(), x[0])):
             t = c.most_common(1)[0][0] + ("; before “der” or “d.”: Bacher, Die Agada der …" if a == "Ag." else "")
-            rows.append(f'<tr><td lang="de">{S.hebrew(html.escape(a))}</td><td lang="de">{S.hebrew(html.escape(t))}</td><td>{sum(c.values()):,}</td></tr>')
+            rows.append(f'<tr><td lang="de">{S.hebrew(html.escape(a))}</td><td lang="de">{S.hebrew(html.escape(t))}</td><td class="num">{sum(c.values()):,}</td></tr>')
         write(out / "abbreviations.html", "Abbreviations — Krauss, Lehnwörter", head_of("Abbreviations", "Abbreviations", "Abkürzungen") + f"""<p class="lede">The {len(rows)} abbreviations of the German dictionary, with Itkin’s explanations, in German, and the number of places. In the German
 text, point at an abbreviation to see its explanation. The English writes them out.</p>
-<table class="abbr"><thead><tr><th>Abbreviation</th><th>Explanation</th><th>Places</th></tr></thead><tbody>
+<table class="abbr"><thead><tr><th>Abbreviation</th><th>Explanation</th><th class="num">Places</th></tr></thead><tbody>
 {chr(10).join(rows)}
 </tbody></table>
 </main>

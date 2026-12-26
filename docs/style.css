@@ -62,7 +62,7 @@ html:not(#os) .os-toc ol.ch .todo .t{color:inherit;text-decoration:none}
 table.abbr{width:100%;border-collapse:collapse;font-size:.92rem}
 table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5rem;border-bottom:1px solid var(--rule,#e4e0d6)}
 table.abbr td:first-child{font-weight:600}
-table.abbr td:last-child,table.abbr th:last-child{text-align:right}
+table.abbr .num{text-align:right}
 
 /* Loew's verdicts: the label above the English of an entry, its popup, the page of the verdicts */
 .lvs{display:block;margin:0 0 .35rem;line-height:1.5}

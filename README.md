@@ -9,6 +9,7 @@ German text and English translation of part II, the dictionary (Berlin, 1899), w
   CC BY 4.0, commit dc41ed5, taken 25-Dec-2026; not proofread.
 - Scan: [archive.org, griechischeundla01krau](https://archive.org/details/griechischeundla01krau): both parts in one item; the dictionary is images
   413 to 1027.
+- The corrections of the book's own list of errata (pp. 685–687) are in the text.
 
 ## Files and commands (Python 3.13, in this order)
 
