@@ -353,6 +353,11 @@ class Reader:
                     x["q"] = b
                     x["to"] = ([t for t in x["to"] if b in self.recs[self.place[t]]["heads"]]
                                or [y["id"] for y in self.recs if y["kind"] != "xref" and b in y["heads"]] or x["to"])
+        for p in self.plan:                                                   # the first and the last headword in the title of a page
+            for f in (f for r in self.of(p) for f in self.fixes.get(r["id"], []) if f["field"] == "heads"):
+                for w in ("from", "to"):
+                    if p[w] == re.sub(r"[\[\]]", "", f["old"][0]):
+                        p[w] = re.sub(r"[\[\]]", "", f["new"][0])
         lead()
 
     def paragraphs(self, page: dict, link, moved: bool = True) -> dict[str, list[dict]]:
