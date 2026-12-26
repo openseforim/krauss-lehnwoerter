@@ -81,7 +81,14 @@ def reference(printed: str, address: str, short: bool = False) -> str:
     return where if short else f"{name} {where}".strip()
 
 
+# names in Itkin's links that Sefaria does not know (tested 26-Dec-2026: "Could not find title")
+SEFARIA = [("Tosefta Kelim Bava ", "Tosefta Kelim "), ("Mishnah Pirkei Avot", "Pirkei Avot"), ("Mishnah Tohorot", "Mishnah Tahorot"),
+           ("Tosefta Tohorot", "Tosefta Tahorot"), ("Tosefta Oktzin", "Tosefta Oktsin")]
+
+
 def sefaria(address: str) -> str:
+    for x, y in SEFARIA:
+        address = address.replace(x, y)
     return "https://www.sefaria.org/" + re.sub(r"\s(\d+[ab]?)", r".\1", address).replace(":", ".").replace(" ", "_") + "?lang=bi"
 
 

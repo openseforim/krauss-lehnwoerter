@@ -91,6 +91,8 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - Sefaria's Tosefta Shabbat is often one chapter higher than Krauss; the files "(Lieberman)" keep his numbers.
 - "in reductione" after L or מ׳: the letter, not Levy.
 - A wrong verse or chapter in the print: correct the address in source-fixes and write the print's number first, `Psalms 77:8 [{r12:s}]`.
+- `data\pieces\no-such-place.tsv` lists 102 links to a chapter or verse that does not exist in the text on disk (id, reference, printed, address). When an
+  entry of your piece is in it, find the right place, or make the link `plain:` when it is no reference to a text ("Amos 1:75" = Bacher I, p. 75).
 - "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
 - "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
 - In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.
