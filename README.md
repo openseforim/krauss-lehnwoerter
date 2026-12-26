@@ -1,7 +1,7 @@
 # Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum*
 
 German text and English translation of part II, the dictionary (Berlin, 1899), with the notes of Immanuel Löw. For
-[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: the letters ז to נ are translated and reviewed, and three pages of ס (25 of 85 pages).
+[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: the letters ז to ע are translated and reviewed, and three pages of פ (32 of 85 pages).
 
 ## Source
 

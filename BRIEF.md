@@ -109,6 +109,10 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - On disk under other names: the Targum of Chronicles = `Targum\Targum of I Chronicles.json`, `… II …`; the Fragment Targum = `Targum Jerusalem.json`
   (for "Trg j I" search it too, not only Pseudo-Jonathan); Lamentations Rabbah = `Eikhah Rabbah.json`.
 - A wide space inside a note of Löw can mark a new sentence.
+- "Cant z" is Song of Songs Zuta, not Rabbah. In "X (Agg., Ar. Y)" X is the reading of the editions, Y that of the *Arukh*.
+- Syriac: a long slanting tail at the end of a word is a joined final nun, not yudh.
+- Samekh and final mem: enlarge 7 to 9 times; the lower right corner of samekh is cut, that of mem is square.
+- A Tosefta token `{rN:s}` prints Krauss's number, not the corrected address: for a Tosefta reference write `{rN}` alone, or the right number by hand.
 - "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
 - "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
 - In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.
@@ -126,7 +130,8 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 ## Etymologies
 
 - Translate what Krauss says, with his certainty ("probably", "perhaps"). Do not improve, soften or update an etymology.
-- Each page says once that many etymologies are out of date. A translator's note is allowed only when (1) the reader would misread the
+- The site does not say that the etymologies are old or out of date (owner, 26-Dec-2026). A single Greek letter ("for ζ") gets its
+  transliteration in brackets from the build: write only the letter. A translator's note is allowed only when (1) the reader would misread the
   entry without it, or (2) the entry contradicts itself with no sign of it, or (3) a cited reference is wrong. No note that only says
   "today explained otherwise".
 - Löw is short and sharp; keep it so: "[Nein.]" [[No.]], "[unmöglich.]" [[impossible.]], "[Falsch.]" [[Wrong.]]

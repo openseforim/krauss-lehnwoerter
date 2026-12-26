@@ -199,7 +199,7 @@ def main() -> None:
 <p class="title-he src" lang="de">Samuel Krauss, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, Teil II (Berlin 1899)</p>
 </header>
 <main class="prose krauss">
-<p class="lede">The etymologies are those of Krauss (1899) and of Immanuel Löw, whose notes stand in square brackets and <span class="loew">[in this color]</span>. Many are out of date; the page gives them as they were written.</p>
+<p class="lede">The etymologies are those of Krauss (1899) and of Immanuel Löw, whose notes stand in square brackets and <span class="loew">[in this color]</span>.</p>
 <p class="contents">{" · ".join(contents)}</p>
 <div class="blk">
 {"".join(rows)}</div>

@@ -28,8 +28,7 @@ SLUG = "krauss-lehnwoerter"
 GERMAN = "Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum"
 ITKIN = ('Igor Mendel Itkin (ed.), <i>Samuel Krauss – digital edition</i> (2026), <a href="https://doi.org/10.5281/zenodo.24465261">'
          'DOI 10.5281/zenodo.24465261</a>, CC BY 4.0')
-NOTICE = ('The etymologies are those of 1899, and many are out of date. Notes <span class="loew">[in this color]</span> are by '
-          'Immanuel Löw.')
+NOTICE = 'Notes <span class="loew">[in this color]</span> are by Immanuel Löw.'
 LETTER = {slug: (h, name) for h, slug, name in C.LETTERS} | {C.ADDENDA: ("", "Addenda")}
 PAGE_MARK = 0xE000                        # chr(PAGE_MARK + 240): page 240 begins here (a private letter while the text is worked on)
 MARKS = re.compile(r"[\ue000-\uefff]")
@@ -158,6 +157,22 @@ def with_marks(p: dict) -> str:
     return re.sub(r"(<a\b[^>]*>(?:(?!</a>).)*?)([\ue000-\uefff])", r"\2\1", t)          # also when the link has other tags in it
 
 
+# A Greek letter that stands alone: "for ζ (§ 7)". Not the label of a list ("α) in males", "above, 2, β"), not a letter in brackets that
+# belongs to the word before it (ἡμέρα[ν]), not a letter beside other Greek.
+GREEK = "\u0300-\u03ff\u1f00-\u1fff"
+LETTER_ALONE = re.compile(rf"(?<![\w{GREEK}\[])(?<![{GREEK}] )(?<!\d, )([α-ωΑ-Ω])(?![\w{GREEK})\]]| [{GREEK}])")
+IN_NL = re.compile(r'(<span class="nl"[^>]*>.*?</span>|<[^>]+>)', re.S)
+
+
+def greek_letters(t: str, brackets: bool) -> str:
+    """The kit gives a single letter no transliteration. English: "ζ [z]"; German: as the words have it (on tap, or in the line)."""
+    def one(m) -> str:
+        x = translit.GREEK[m[1].lower()]
+        x = x.capitalize() if m[1].isupper() else x
+        return f"{m[1]} [{x}]" if brackets else f'<span class="nl" data-tr="{x}" tabindex="-1">{m[1]}</span>'
+    return "".join(x if x.startswith("<") else LETTER_ALONE.sub(one, x) for x in IN_NL.split(t))
+
+
 def german(t: str, r: dict, link) -> str:
     t = t.replace('<a class="dsrc" data-sref=""></a>', "")
     t = re.sub(r'<a class="dref" data-q="([^"]*)">(.*?)</a>', lambda m: link(r, html.unescape(m.group(1)), m.group(2)), t)
@@ -169,7 +184,7 @@ def german(t: str, r: dict, link) -> str:
     t = re.sub(r'<abbr class="gab" data-t="([^"]*)">', r'<abbr title="\1">', t)
     t = t.replace("<b>", '<b class="hw">').replace('<b class="hw">Nachtrag', "<b>Nachtrag")
     t = MARKS.sub(lambda m: S.scan_mark(ord(m.group(0)) - PAGE_MARK) + " ", t)
-    return translit.mark_html(S.hebrew(t))
+    return greek_letters(translit.mark_html(S.hebrew(t)), brackets=False)
 
 
 # ---- the English ----
@@ -207,7 +222,7 @@ def english(text: str, r: dict, p: dict, link) -> str:
         if q in C.plain(p["html"]):
             before = r"((?:\b[Ss]ee(?: also)?|\b[Cc]f\.) (?:<bdi[^>]*>[^<]*</bdi>(?:, and|,| and) )?)"
             t = re.sub(before + re.escape(he(q)), lambda m, q=q: m.group(1) + link(r, q, he(q)), t, count=1)
-    return translit.mark_html(t)
+    return greek_letters(translit.mark_html(t), brackets=True)
 
 
 def headline(r: dict, heads: list[str], text: str) -> str:
@@ -533,8 +548,7 @@ class Reader:
 </header>
 <article>
 <p>A dictionary of the Greek and Latin words in rabbinic literature, in the order of the Hebrew alphabet: {sum(p["entries"] for p in self.plan):,} entries
-with their forms, sources and etymologies, and {sum(p["see"] for p in self.plan):,} cross-references. The German text stands beside an English translation.
-The etymologies are those of 1899, and many are out of date.</p>
+with their forms, sources and etymologies, and {sum(p["see"] for p in self.plan):,} cross-references. The German text stands beside an English translation.</p>
 {about}{contents}
 <p class="source-attrib">Scan: <a href="{S.SCAN["item"]}">Internet Archive</a>. German text: {ITKIN}.</p>
 </article>
