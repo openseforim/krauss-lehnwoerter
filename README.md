@@ -1,7 +1,7 @@
 # Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum*
 
 German text and English translation of part II, the dictionary (Berlin, 1899), with the notes of Immanuel Löw. For
-[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: the letters ז to צ are translated and reviewed (40 of 85 pages).
+[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: the letters ז to ש are translated and reviewed (51 of 85 pages).
 
 ## Source
 
@@ -16,7 +16,7 @@ German text and English translation of part II, the dictionary (Berlin, 1899), w
 |---|---|
 | `scripts\extract.py` | `data\source\*.json` from Itkin's file; `data\irregular.json` and `data\samekh-mem.json` (places to check). Corrections: `data\fixes.json` |
 | `scripts\scan_text.py`, `scripts\align_pages.py` | `data\pages.json` (page starts), `data\entry-pages.json` (page and image of each entry, how sure). Facts of the scan: `data\scan.json` |
-| `scripts\links.py`, `scripts\word_index.py` | links to the Arukh and Flora readers; indexes of headwords, Greek and Latin words |
+| `scripts\links.py`, `scripts\word_index.py` | links to the Arukh and Flora readers (not shown on the pages since 26-Dec-2026); indexes of headwords, Greek and Latin words |
 | `scripts\plan.py` | `data\plan.json` and the table below |
 | `scripts\english.py` | references and transcriptions of the English; a test over the whole work |
 | `scripts\pieces.py` | the pieces for the agents (needs `oskit.pieces`) |

@@ -12,6 +12,7 @@ import re
 import sys
 
 import common as C
+import english as E
 
 sys.stdout.reconfigure(encoding="utf-8")
 try:
@@ -84,6 +85,20 @@ def stars(key: str) -> int:
     return n
 
 
+def no_transcription(key: str) -> int:
+    """`{t}` in an entry that has no transcription in the source: the site build stops there. (A fix of the transcription can add one.)"""
+    d, k, n = C.ROOT / "data" / "pieces", key.split(".")[0], 0
+    recs = {r["id"]: r for r in C.load_all()}
+    f = d / f"{k}.source-fixes.json"
+    fixed = {x["id"] for x in json.loads(f.read_text("utf-8")) if x["field"] in ("transcription", "text")} if f.exists() else set()
+    for f in sorted(d.glob(f"{k}.[0-9].json")):
+        for x in json.loads(f.read_text("utf-8")):
+            if "{t}" in (x.get("en") or "") and x["id"] not in fixed and x["id"] in recs and not E.transcription(recs[x["id"]]):
+                n += 1
+                print(f"ERROR {f.name} para {x['para']} ({x['id']}): `{{t}}`, but the entry has no transcription: write it by hand, or leave it out")
+    return n
+
+
 if __name__ == "__main__":
-    bad = sum(stars(k) for k in sys.argv[2:] if not k.startswith("-")) if sys.argv[1:2] in (["check"], ["merge"]) else 0
+    bad = sum(stars(k) + no_transcription(k) for k in sys.argv[2:] if not k.startswith("-")) if sys.argv[1:2] in (["check"], ["merge"]) else 0
     raise SystemExit(WORK.main() or bad)

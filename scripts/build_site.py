@@ -194,6 +194,21 @@ def loew_brackets(t: str) -> str:
     return "".join(out)
 
 
+ONE_WORD = re.compile(rf"(?:</?i>|[\[\]()]|[{GREEK}])+")
+
+
+def join_greek(t: str) -> str:
+    """[ἀ]<i>παί</i>[<i>δευ</i>]<i>τ</i>[<i>ος</i>]: the print has the brackets upright and the letters in italics. For the transliteration it
+    is one word, so it stands in one <i>."""
+    def one(m) -> str:
+        w, tags = re.sub(r"</?i>", "", m[0]), re.findall(r"</?i>", m[0])
+        if len(tags) < 2 or not (k := re.search(translit._GREEK_WORD, w)) or not re.search(r"[\[(]", k[0]):
+            return m[0]
+        before, after = "" if tags[0] == "<i>" else "</i>", "<i>" if tags[-1] == "<i>" else ""      # italics around the word stay open or closed
+        return f"{before}{w[:k.start()]}<i>{k[0]}</i>{w[k.end():]}{after}"
+    return ONE_WORD.sub(one, t)
+
+
 def german(t: str, r: dict, link) -> str:
     t = t.replace('<a class="dsrc" data-sref=""></a>', "")
     t = re.sub(r'<a class="dref" data-q="([^"]*)">(.*?)</a>', lambda m: link(r, html.unescape(m.group(1)), m.group(2)), t)
@@ -205,7 +220,7 @@ def german(t: str, r: dict, link) -> str:
     t = re.sub(r'<abbr class="gab" data-t="([^"]*)">', r'<abbr title="\1">', t)
     t = t.replace("<b>", '<b class="hw">').replace('<b class="hw">Nachtrag', "<b>Nachtrag")
     t = MARKS.sub(lambda m: S.scan_mark(ord(m.group(0)) - PAGE_MARK) + " ", t)
-    return loew_brackets(greek_letters(translit.mark_html(S.hebrew(t))))
+    return loew_brackets(greek_letters(translit.mark_html(S.hebrew(join_greek(t)))))
 
 
 # ---- the English ----
@@ -323,7 +338,6 @@ class Reader:
         self.entries = entries
         self.plan = data("plan.json")["pages"]
         self.recs = C.load_all()
-        self.links = data("links.json")
         self.place = {r["id"]: i for i, r in enumerate(self.recs)}
         self.done = [p for p in self.plan if all((entries / p["key"] / f"{n}.json").exists() for n in ("de", "en"))]
         self.page_of = {r["id"]: p["key"] for p in self.done for r in self.of(p)}
@@ -358,6 +372,8 @@ class Reader:
                 elif m := re.fullmatch(r"ref r(\d+)( printed)?", f["field"]):
                     k = int(m[1]) - 1
                     hits = [p for p in r["paras"] if (E.para_refs(p)[k:k + 1] or [["", ""]])[0][0 if m[2] else 1] == f["old"]]
+                    if f.get("in"):                                                     # "in": German words of the one paragraph that is meant
+                        hits = [p for p in hits if f["in"] in C.plain(p["html"])]
                     if len(hits) != 1 and not (hits and f.get("all")):                   # "all": the same wrong address in several paragraphs
                         raise SystemExit(f"source-fixes.json: {i}: {f['field']} is not {f['old']!r} in data/source")
                     if m[2]:
@@ -453,7 +469,9 @@ class Reader:
                     for n in range(len(parts) - 1):
                         m = n + 2 if n + 2 < len(parts) and any(seen[n + 1].startswith(g) for g in foreign) else n + 1     # over a footnote of another entry
                         if seen[n].endswith(a) and seen[m].startswith(b):
-                            parts[n:m + 1] = [{**parts[n], "de": f"{parts[n]['de']} {parts[m]['de']}", "en": f"{parts[n]['en']} {parts[m]['en']}"}, *parts[n + 1:m]]
+                            last = max([parts[n]["at"], *(ord(c) - PAGE_MARK for c in MARKS.findall(parts[n]["de"]))])
+                            mark = chr(PAGE_MARK + parts[m]["at"]) if parts[m]["at"] > last else ""      # the printed page begins at the join
+                            parts[n:m + 1] = [{**parts[n], "de": f"{parts[n]['de']} {mark}{parts[m]['de']}", "en": f"{parts[n]['en']} {parts[m]['en']}"}, *parts[n + 1:m]]
                             done.add(j)
                             break
             if len(done) != len(breaks):
@@ -471,6 +489,7 @@ class Reader:
             if not move:
                 raise SystemExit(f"source-fixes.json: {i}: no addendum begins with {f.get('begins')!r}")
             out[i] = [x for x in out[i] if x not in move]
+            move = [{**x, "moved": True} for x in move]                        # its own page mark would stand before the marks of its new place
             if f["new"] in out:
                 out[f["new"]] += move
             else:
@@ -527,8 +546,8 @@ class Reader:
                 continue
             contents.append(f'<a href="#{r["anchor"]}">{he(heads[0])}</a>')
             for j, x in enumerate(parts[r["id"]]):
-                rows.append(row("sub" if j else "entry", heads[0], x["at"], german(cell(x["de"], x["at"]), r, link), x["en"]))
-            rows.append(S.beside(r, self.links.get(r["id"], {})))
+                at = shown if x.get("moved") and shown else x["at"]
+                rows.append(row("sub" if j else "entry", heads[0], at, german(cell(x["de"], at), r, link), x["en"]))
         notes = "".join(f'<li id="tn-{t["id"]}"><span class="tn-lbl">{t["id"]}.</span> {translit.mark_html(S.hebrew(inline(t["text"])))} '
                         f'<a class="fnback" href="#tnr-{t["id"]}" aria-label="Back to the text">↩</a></li>\n' for t in trans)
         notes = f'<section class="trans-notes"><h2 class="fnhead">Translator’s notes</h2>\n<ol class="tn-list">\n{notes}</ol></section>\n' if notes else ""

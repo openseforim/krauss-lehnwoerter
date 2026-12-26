@@ -22,7 +22,6 @@ main.krauss a.sef{color:inherit;text-decoration:underline;text-decoration-color:
 main.krauss a.sef:hover{text-decoration-color:currentColor}
 main.krauss .see.off{border-bottom:1px dotted currentColor;cursor:help}
 main.krauss abbr[title]{text-decoration:none;cursor:help}
-main.krauss .beside{margin:0 0 .6rem 2.4rem;padding-left:22px;font:.82rem/1.5 system-ui,sans-serif;color:var(--os-muted,var(--muted,#6b665d))}
 main.krauss .contents{font-size:.95rem;line-height:1.9}
 .anc{position:relative;top:-4rem;display:block;height:0}
 p.title-he.src{direction:ltr!important;text-align:left!important;font-size:1rem!important;font-style:italic;color:var(--os-muted,var(--muted,#6b665d));margin:.2em 0 0}
@@ -47,7 +46,6 @@ main bdi[lang^="ar"]{font-family:"Noto Naskh Arabic",serif}
 main.krauss .row{grid-template-columns:1fr;gap:.3rem}
 main.krauss .row p.he.src{order:-1}
 main.krauss .row.sub{padding-top:.6rem}
-main.krauss .beside{margin-left:0;padding-left:0}
 /* a clear space between the German and its English */
 main.krauss .row>p.en{margin-top:.6em!important}
 main.krauss .row>p.he.src{margin-bottom:0!important}

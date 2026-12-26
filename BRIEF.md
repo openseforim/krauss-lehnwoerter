@@ -168,3 +168,26 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - An "[i]" in a transcription is an italic tag in the digital text, and `{t}` then fails: write the transcription by hand (n5918).
 - Syriac type: the small triangle of yudh is easily read as semkath, teth as gamal, he as yudh or alaph, and the head of the lamadh-alaph ligature as seyame; beth is about 1.5 times as wide as kaph. Check against the alphabetical range of the cited column.
 - A Yerushalmi proposal marked "weak" can stand in a neighbouring chapter; Targum verse numbers can differ by one or more: search the tractate or the book.
+- `{t}` only in an entry that HAS a transcription in the German (a word in Latin letters behind the headword). A verb such as קבל ("Verb, von ...") has none. `pieces.py check` now reports it.
+- Septuagint, Aquila and Symmachus references follow the Greek count of chapters and verses: give the Hebrew verse in brackets.
+- Links to Rabbah, Midrash Psalms and Tosefta go to the chapter only: a wrong section number there needs no source fix.
+- When the two headwords of a full entry stand in the wrong order, correct the order only in `doubts.json`, without a `heads` fix as well.
+- ד/ר before another ד/ר can change places in the digital text (שרדגנין for שדרגנין).
+- `ref rN` counts in each paragraph, not in the entry. When two paragraphs have the same address at the same number and only one is wrong, add `"in": "<German words of that paragraph>"`.
+- In a spaced-out Hebrew quotation check ב against כ (beth has a heel at the lower right), and compare the words with the source before you write the gloss (n5871: בכרכים, not בברכים).
+- "[S. 333ᵇ₂]" without a title means this book: page, column, line.
+- When a transcription has [ ] after its first letter, look at what `{t}` prints. Do not write "(?)" at the start of an entry: the build prints it.
+- A `to` fix is only for a word that already is a "see" word in data/source (field `xref`). A plain cross-reference in the text cannot get one.
+- When Sefaria's Tosefta lacks the word, search Zuckermandel's edition, which Krauss used: `zuckermandel-tosefta-*_djvu.txt` in `D:\Claude\judaica\openseforim-scans\scans\loew-references\` (machine-read).
+- An abbreviated quotation (ק׳): read the whole sentence on disk before you gloss it.
+- "Tam" in a note of Löw is Rabbenu Tam.
+- "TMikw VI, 659₆" in a note of Löw is a page and line of Zuckermandel; the digital text can cut it to "VI, 65".
+- When a Yerushalmi name is not found, search the neighbouring words that Krauss cites: the name can stand there in another spelling.
+- A form that Krauss marks as corrupt ("crmp.") can really end in final mem: do not correct it by the Greek.
+- In a `paragraph` source fix, "old" and "new" have the German as corrected in doubts.json (קדריס, not קדרים).
+- English (owner, 26-Dec-2026): "sc." and "scil." of the print are "i.e." in the English, and the word that follows gets its translation: *singulares* (i.e. *equites* [horsemen]).
+- "[V. X]" in a note of Löw is "variant X".
+- `'א` in the digital text is `א'` in the print.
+- A verse number of the Septuagint can differ from the Hebrew: the link takes the Hebrew number.
+- A Hebrew quotation that runs over a line end, where the next line also holds a new reference: check to which quotation the last Hebrew word of that line belongs.
+- A "see" entry with two equal headwords of which only the second changes: `heads` changes the first; add a `text` fix that puts them in order (n0369).
