@@ -104,6 +104,7 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - Enlarge the last letter of every "s." headword and target: samekh has a cut lower right corner, final mem has not.
 - "TK." behind Ketubot is Tosefta Ketubot, but the link goes to Kelim.
 - A Tosefta chapter that does not exist: search the whole tractate.
+- When a source fix changes an address, the bare token hides the number of the print: write it by hand, `Pesachim 37b [{r3:s}]`.
 - "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
 - "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
 - In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.
