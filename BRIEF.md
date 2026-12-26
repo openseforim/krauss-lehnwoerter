@@ -67,6 +67,14 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - **Final mem for samekh:** Itkin's text often has ם where the print has ס (אגוסטום, Augustus). When the transcription ends in ŝ, or the Greek
   in -ς, write ס and put the fix in `doubts.json`. In a Hebrew plural (-ים) ם is right.
 
+## Traps found in the letter ז
+
+- Short forms (זוג, זווג, זיווג): compare letter by letter on the scan, also after "von" and "s."; the digital text levels them.
+- A Yerushalmi address with a line number: count the lines from a sure reference nearby, without the Mishnah text; the section in the link is often only an estimate.
+- "Aboth di R.N. V. I c. 46": version 1 has 41 chapters, so a higher number is version 2.
+- Paragraph breaks before the small type are often missing in the digital text, and some addenda stand under the wrong entry (look at pp. 594-610).
+- `<key>.source-fixes.json`: [{id, field, old, new, why}]; the fields are listed at the top of `scripts\source_fixes.py` (the target of an "s." entry is `target`).
+
 ## Etymologies
 
 - Translate what Krauss says, with his certainty ("probably", "perhaps"). Do not improve, soften or update an etymology.
