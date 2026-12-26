@@ -75,7 +75,8 @@ in Greek papyri and inscriptions.
 Three rules help:
 
 1. Read the square brackets first.
-2. Look at Löw's verdict in the index. A word marked "o" is, in his view, a false identification.
+2. Look at Löw's verdict, the label above the English of an entry. "False identification" is his sign "o". The page
+   [Löw's verdicts](loew-verdicts.html) explains the signs and lists the words that he rejects.
 3. Before you cite an etymology, look for the word in a newer work.
 
 ## 7. The dictionary today

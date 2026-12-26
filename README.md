@@ -1,7 +1,7 @@
 # Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum*
 
 German text and English translation of part II, the dictionary (Berlin, 1899), with the notes of Immanuel Löw. For
-[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: the letters ז to ת are translated and reviewed (53 of 85 pages).
+[Open Seforim](https://openseforim.org). Status, 26-Dec-2026: the letters א and ז to ת.
 
 ## Source
 
@@ -87,3 +87,8 @@ the last entry begin.
 ## Licence
 
 Code: MIT (`LICENSE`). English translation and data: CC BY-SA 4.0 (`LICENSE-TEXT`). German text: CC BY 4.0, Igor Mendel Itkin.
+
+## Löw's verdicts
+
+`data/loew-index/PAGE.tsv` is Löw's word index (printed pp. 655-684), read from the scan. `scripts/loew_index.py` ties its lines to the
+entries (`data/loew-verdicts.json`); run it again after a change of the tables. `scripts/verdicts.py` makes the labels.

@@ -63,3 +63,27 @@ table.abbr{width:100%;border-collapse:collapse;font-size:.92rem}
 table.abbr th,table.abbr td{text-align:left;vertical-align:top;padding:.35rem .5rem;border-bottom:1px solid var(--rule,#e4e0d6)}
 table.abbr td:first-child{font-weight:600}
 table.abbr td:last-child,table.abbr th:last-child{text-align:right}
+
+/* Loew's verdicts: the label above the English of an entry, its popup, the page of the verdicts */
+.lvs{display:block;margin:0 0 .35rem;line-height:1.5}
+.lv{--lv:#2f6f5a;display:inline-block;position:relative;font:.8rem/1.45 system-ui,sans-serif;padding:.05em .6em;border:1px solid var(--lv);border-radius:999px;color:var(--lv)}
+.lv[data-tip]{cursor:help;margin:0 .3em .2em 0}
+.lv-poss,.lv-impr{--lv:#85600f}
+.lv-o{--lv:#a03a2c}
+.lv:focus{outline:2px solid var(--lv);outline-offset:1px}
+.lv[data-tip]:hover::after,.lv[data-tip]:focus::after{content:attr(data-tip);position:absolute;left:0;top:1.9em;z-index:20;width:max-content;max-width:26rem;white-space:pre-line;
+background:var(--fg,#222);color:var(--bg,#fff);font:14px/1.45 "Noto Serif",serif;padding:.45rem .7rem;border-radius:6px}
+@media (max-width:760px){.lv[data-tip]:hover::after{content:none}
+.lv[data-tip]:focus::after{content:attr(data-tip);position:fixed;left:1rem;right:1rem;top:auto;bottom:4.5rem;width:auto;max-width:none;font-size:16px;padding:.7rem .9rem;z-index:50}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]) .lv{--lv:#8fc9b6}
+:root:not([data-theme="light"]):not([data-theme="paper"]) :is(.lv-poss,.lv-impr){--lv:#d9b566}
+:root:not([data-theme="light"]):not([data-theme="paper"]) .lv-o{--lv:#e8998c}}
+:root[data-theme="dark"] .lv{--lv:#8fc9b6}
+:root[data-theme="dark"] :is(.lv-poss,.lv-impr){--lv:#d9b566}
+:root[data-theme="dark"] .lv-o{--lv:#e8998c}
+@media print{.lv::after{content:none!important}}
+.hw-find select{font:inherit;padding:.4rem .5rem;border:1px solid var(--rule,#d8d2c4);border-radius:6px;background:transparent;color:inherit}
+.hw-list .lw{color:var(--os-muted,var(--muted,#6b665d));font-size:.86em}
+details.lwl{border-top:1px solid var(--rule,#d8d2c4);padding:.5rem 0}
+details.lwl summary{cursor:pointer;font-weight:600}
+details.lwl .cnt{margin-left:.6em;font:.8rem system-ui,sans-serif;color:var(--os-muted,var(--muted,#6b665d))}

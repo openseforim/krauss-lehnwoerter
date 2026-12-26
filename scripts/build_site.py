@@ -22,6 +22,7 @@ import build_sample as S
 import common as C
 import english as E
 import source_fixes as F
+import verdicts as V
 from oskit import oslib, toc, translit
 
 SLUG = "krauss-lehnwoerter"
@@ -337,6 +338,7 @@ class Reader:
             now = max([now, *STARTS[p["id"]].values()])
         self.fixes = F.load(fixes)
         self.correct()
+        self.verdicts = data("loew-verdicts.json")
         self.greek = collections.defaultdict(list)
         for w in data("index-greek.json"):
             for i in w["main"]:
@@ -384,6 +386,8 @@ class Reader:
                         for x in hits:
                             p["html"] = re.sub(rf'<a class="dref" data-q="{re.escape(x["q"])}"[^>]*>(.*?)</a>', r"\1", p["html"])
                     continue
+                if not hits and any(x["to"] == [f["new"]] for x in self.recs[self.place[i]]["xref"]):
+                    continue                                                    # a corrected word leads there by itself
                 if not hits or f["new"] not in self.place:
                     raise SystemExit(f"source-fixes.json: {i}: no \"see\" word that leads to {f['old']!r}, or no entry {f['new']!r}")
                 for x in hits:
@@ -536,7 +540,8 @@ class Reader:
             contents.append(f'<a href="#{r["anchor"]}">{he(heads[0])}</a>')
             for j, x in enumerate(parts[r["id"]]):
                 at = shown if x.get("moved") and shown else x["at"]
-                rows.append(row("sub" if j else "entry", heads[0], at, german(cell(x["de"], at), r, link), x["en"]))
+                rows.append(row("sub" if j else "entry", heads[0], at, german(cell(x["de"], at), r, link),
+                                ("" if j else V.label(self.verdicts.get(r["id"], []))) + x["en"]))
         notes = "".join(f'<li id="tn-{t["id"]}"><span class="tn-lbl">{t["id"]}.</span> {translit.mark_html(S.hebrew(inline(t["text"])))} '
                         f'<a class="fnback" href="#tnr-{t["id"]}" aria-label="Back to the text">↩</a></li>\n' for t in trans)
         notes = f'<section class="trans-notes"><h2 class="fnhead">Translator’s notes</h2>\n<ol class="tn-list">\n{notes}</ol></section>\n' if notes else ""
@@ -576,7 +581,7 @@ class Reader:
             groups.append({"title": f"{letter} {name}".strip(), "desc": desc, "open": bool(got), "sections": [{"items": items}]})
         note = f"{len(self.done)} of {len(self.plan)} pages are translated. "
         note += f"About {self.percent()}% of the work is done, counted in words." if self.done else ""
-        extras = [("headwords.html", "Headwords of the translated pages")] if self.done else []
+        extras = [("headwords.html", "Headwords of the translated pages"), ("loew-verdicts.html", "Löw’s verdicts")] if self.done else []
         contents = toc.render(groups, extras=("Indexes", extras + [("abbreviations.html", "Abbreviations")]), note=note)
         contents = re.sub(r'<a href="">(.*?)</a>', r'<span class="todo">\1</span>', contents)       # not translated: no link
         about = '<p class="about-link"><a href="background.html">Background for the reader →</a></p>\n' if (C.ROOT / "BACKGROUND.md").exists() else ""
@@ -603,15 +608,54 @@ with their forms, sources and etymologies, and {sum(p["see"] for p in self.plan)
                 more = ([r["hom"]] if r["hom"] else []) + ([f"<i>{html.escape(tr[1])}</i>"] if tr else [])
                 more = [" ".join(more)] + [f'<span lang="el">{html.escape(w)}</span>' for w in self.greek.get(r["id"], [])]
             heads = self.heads[r["id"]]
-            items.append((C.norm(heads[0]), len(items), f'<li><a href="{self.page_of[r["id"]]}.html#{r["anchor"]}">{", ".join(map(he, heads))}</a> '
+            got = V.classes(self.verdicts.get(r["id"], []))
+            mark = "" if r["kind"] == "xref" else f' data-v="{" ".join(got) or "none"}"'
+            more += [f'<span class="lw">Löw: {" / ".join(V.CLASS[c][0].lower() for c in got)}</span>'] if got else []
+            items.append((C.norm(heads[0]), len(items), f'<li{mark}><a href="{self.page_of[r["id"]]}.html#{r["anchor"]}">{", ".join(map(he, heads))}</a> '
                                                         f'{" · ".join(filter(None, more))}</li>'))
         write(out / "headwords.html", "Headwords — Krauss, Lehnwörter", head_of("Headwords", "Headwords", "Stichwörter") + f"""<p class="lede">The {len(items)} headwords of the translated pages, with Krauss’s transcription and the Greek word.</p>
-<p class="hw-find"><label>Find: <input id="hw-find" type="search" autocomplete="off" spellcheck="false" placeholder="זוג, zug or ζυγόν" dir="auto"></label> <span id="hw-count" role="status"></span></p>
+<p class="hw-find"><label>Find: <input id="hw-find" type="search" autocomplete="off" spellcheck="false" placeholder="זוג, zug or ζυγόν" dir="auto"></label>
+<label>Löw’s verdict: <select id="hw-v">{V.options()}</select></label> <span id="hw-count" role="status"></span></p>
 <ul class="hw-list">
 {chr(10).join(x[2] for x in sorted(items))}
 </ul>
 </main>
 {FILTER}""")
+
+    def loew(self, out: Path) -> None:
+        """The page of Löw's verdicts: the signs, the numbers, and the words that he does not accept, letter by letter."""
+        done = [(r, self.verdicts.get(r["id"], []), p) for p in self.done for r in self.of(p) if r["kind"] == "entry"]
+        with_one = sum(bool(V.classes(v)) for _, v, _ in done)
+        rows = "".join(f'<tr><td><span class="lv lv-{c}">{name}</span></td><td>{mean[0].upper() + mean[1:]}.</td>'
+                       f'<td><a href="headwords.html?v={c}">{sum(c in V.classes(v) for _, v, _ in done):,}</a></td></tr>\n' for c, (name, mean) in V.CLASS.items())
+        parts = []
+        for file in dict.fromkeys(p["file"] for p in self.done):
+            letter, name = LETTER[file.split("-", 1)[1]]
+            of = [(r, v) for r, v, p in done if p["file"] == file]
+            for c in ("o", "impr"):
+                li = [(r, [x for x in v if V.cls(x["verdict"]) == c]) for r, v in of]
+                li = [(r, v) for r, v in li if v]
+                parts.append((f"{letter} {name}".strip(), c, "".join(
+                    f'<li><a href="{self.page_of[r["id"]]}.html#{r["anchor"]}">{he(self.heads[r["id"]][0])}</a> '
+                    + ", ".join(dict.fromkeys(html.escape(x["word"]) for x in v)) + "</li>\n" for r, v in li), len(li), len(of)))
+        lists = ""
+        for title_ in dict.fromkeys(x[0] for x in parts):
+            a, b = (x for x in parts if x[0] == title_)
+            lists += (f'<details class="lwl"><summary>{title_} <span class="cnt">{a[3]} false, {b[3]} improbable, of {a[4]} entries</span></summary>\n'
+                      + "".join(f"<h3>{V.CLASS[c][0]}</h3>\n<ul class=\"hw-list\">\n{li}</ul>\n" for _, c, li, n, _ in (a, b) if n) + "</details>\n")
+        write(out / "loew-verdicts.html", "Löw’s verdicts — Krauss, Lehnwörter", head_of("Löw’s verdicts", "Löw’s verdicts", "Löws Wortregister") + f"""<p class="lede">Immanuel Löw made the word index
+of the dictionary (pp. 655–684) and gave most of the Greek and Latin words a verdict. He accepts nearly 1,160 loanwords and about 295 foreign words, and
+says that for about 800 words he cannot share Krauss’s opinion.</p>
+<p>Each entry shows his verdict as a label above the English. Tap the label to see the line of his index and where the word occurs. The index is arranged by
+Greek and Latin words. When Löw judges a word that is not the source word of the entry, the label names the word. {with_one:,} of the {len(done):,} translated
+entries have a label. An entry has none when Löw gives the word no sign, as with many names, or when his line could not be tied to one entry.</p>
+<table class="abbr"><thead><tr><th>Verdict</th><th>Meaning</th><th>Entries</th></tr></thead><tbody>
+{rows}</tbody></table>
+<h2>The words that Löw rejects</h2>
+<p>By letter, with the Greek or Latin word. For the other verdicts choose one in the <a href="headwords.html">list of headwords</a>.</p>
+{lists}<p class="source-attrib">Read from the scan of the <a href="{S.SCAN["item"]}">Internet Archive</a> and Google Books, pp. 655–684.</p>
+</main>
+""")
 
     def abbreviations(self, out: Path) -> None:
         found = collections.defaultdict(collections.Counter)
@@ -652,15 +696,20 @@ text, point at an abbreviation to see its explanation. The English writes them o
 # the filter of headwords.html: Hebrew without points, Latin and Greek without accents
 FILTER = """<script>
 (function () {
-  var box = document.getElementById('hw-find'), count = document.getElementById('hw-count');
+  var box = document.getElementById('hw-find'), sel = document.getElementById('hw-v'), count = document.getElementById('hw-count');
   function norm(s) { return s.normalize('NFKD').replace(/[\\u0300-\\u036f\\u0591-\\u05c7'’ʿʾ\\-]/g, '').toLowerCase().trim(); }
   var items = Array.prototype.map.call(document.querySelectorAll('.hw-list li'), function (li) { return [li, norm(li.textContent)]; });
   function run() {
-    var q = norm(box.value), n = 0;
-    items.forEach(function (p) { var ok = !q || p[1].indexOf(q) >= 0; p[0].hidden = !ok; if (ok) n++; });
-    count.textContent = q ? n + (n === 1 ? ' headword' : ' headwords') : '';
+    var q = norm(box.value), v = sel.value, n = 0;
+    items.forEach(function (p) {
+      var ok = (!q || p[1].indexOf(q) >= 0) && (!v || (' ' + (p[0].getAttribute('data-v') || '') + ' ').indexOf(' ' + v + ' ') >= 0);
+      p[0].hidden = !ok; if (ok) n++;
+    });
+    count.textContent = q || v ? n + (n === 1 ? ' headword' : ' headwords') : '';
   }
   box.addEventListener('input', run);
+  sel.addEventListener('change', run);
+  sel.value = new URLSearchParams(location.search).get("v") || "";
   run();
 })();
 </script>
@@ -681,6 +730,7 @@ def main() -> None:
     b.index(out)
     if b.done:
         b.headwords(out)
+        b.loew(out)
     b.abbreviations(out)
     oslib.background_page(C.ROOT, out, SimpleNamespace(SHORT="Krauss, Lehnwörter", SRC_NAME="German", TITLE_HE=GERMAN))
     b.work(out)

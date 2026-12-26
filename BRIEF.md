@@ -218,3 +218,18 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - Compare a Syriac gloss with the cited column: ʿe is sometimes printed as lamadh. For a missing Yalkut section read the one before it.
 - The transliterations stand only in the English, never in the German original (the build does it).
 - After a `target` fix the build looks the new word up again: add no `to` fix when that already gives the right entry (the `to` fix then stops the build).
+- In the Syriac words of Itkin's text a comma or a missing last letter often stands for the final nun; check it in Bar Bahlul. In the Serto type a large solid triangle is shin, a small one yudh.
+- To separate samekh from final mem, measure the gap between foot and stem at the lower corner: final mem has about 0.
+- In Löw's notes the Syriac word stands before its Bar Bahlul / Payne Smith number; Syriac words with a comma between them run from left to right in the print. Check each word in its cited column.
+- Count the vavs in plurals in ־וון. Tosefta Mikvaot 7 in Krauss can be chapter 8 on Sefaria.
+- Compare the order of two-word Hebrew quotations with the scan too: the digital text reversed some.
+- A "weak" Yerushalmi proposal can rest on a similar word: read the passage for Krauss's own word.
+- "Lit." + "Ctbl." over a page end is *Literarisches Centralblatt*. A `heads` fix on two equal words in one `<b>` changes the second.
+- When "Ar., Agg." show the same word twice, enlarge both: one differs (הגם/הגס). Check samekh and final mem also in "see" entries and "S. auch" words.
+- An addendum that cites page, column and line belongs to the entry at that line. When a Syriac "comma" becomes final nun, delete the comma.
+- Löw's "ar." is Arabic. A word of the Tosefta that is missing in Sefaria's text: search Zuckermandel's edition too.
+- An addendum that seems to be missing can be in the piece "addenda" (pp. 594-616): search there first.
+- "WBB" = "the dictionaries" (Wörterbücher).
+- In a list of headwords the left word is the first. With two equal headwords `heads` changes the last one in the text, so no `text` fix is needed.
+- For a blurred page use the second scan: D:\Claude\judaica\openseforim-scans\scans\krauss-lehnwoerter\krauss-2-google.pdf, PDF index = printed page + 17. The PDF of Bar Bahlul vol. 1 runs backwards (col. 493 = index 255).
+- Check the Syriac vowel signs at 4x zoom: the digital text drops them.
