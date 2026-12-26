@@ -3,7 +3,7 @@
 The rabbis of the Mishnah, the Talmuds and the Midrash wrote Hebrew and Aramaic, and their texts contain many Greek words. The
 high court is the *sanhedrin*, from Greek *synedrion*. A tablet is a *tavla*, from Greek *tabla*, which is Latin *tabula*. In
 1898 and 1899 Samuel Krauss published these words in two volumes, a grammar and a dictionary. No later work has replaced them as
-a whole, but many of their etymologies are wrong. This page explains how the work came about, how to read it, and how far to
+a whole, but many of their etymologies have not been accepted. This page explains how the work came about, how to read it, and how far to
 trust it.
 
 *Written 26-Dec-2026 with Claude (Anthropic), from the works listed at the end.*
@@ -60,7 +60,7 @@ identified. "Ed. pr." is the first printed edition of the midrash.
 **The collection of passages is the lasting part.** Daniel Sperber wrote that the
 dictionary refers to almost every rabbinic source then known.
 
-**The etymologies must be checked.** The criticism began at once:
+**The etymologies need checking.** Reviewers raised objections from the start:
 
 - Siegmund Fraenkel, reviewing part I in 1898, found that most of the new explanations failed, and that Krauss knew too little of
   Syriac and Semitic linguistics.
