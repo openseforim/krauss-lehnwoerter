@@ -148,7 +148,7 @@ def german(t: str, r: dict, link) -> str:
     t = t.replace('<a class="dsrc" data-sref=""></a>', "")
     t = re.sub(r'<a class="dref" data-q="([^"]*)">(.*?)</a>', lambda m: link(r, html.unescape(m.group(1)), m.group(2)), t)
     t = re.sub(r'<a class="dsrc" data-sref="([^"]*)">(.*?)</a>',
-               lambda m: f'<a class="sef" href="{html.escape(E.sefaria(html.unescape(m.group(1))))}">{m.group(2)}</a>', t)
+               lambda m: f'<a class="ref sef" href="{html.escape(E.sefaria(html.unescape(m.group(1))))}">{m.group(2)}</a>', t)
     # "Bacher, Ag. der Tann." is his Agada, not Agadath Bereschith (BRIEF.md, "Trap")
     t = re.sub(r'<abbr class="gab" data-t="Agadath[^"]*">(Ag\.)</abbr>(?= d)', r'<abbr class="gab" data-t="Bacher, Die Agada der …">\1</abbr>', t)
     t = re.sub(r'<abbr class="gab" data-t="([^"]*)">', r'<abbr title="\1">', t)
@@ -171,7 +171,7 @@ def inline(text: str) -> str:
 # a reference that the translator wrote out, in the form of BRIEF.md
 PLAIN_REF = re.compile(r"\b(?:(?:Mishnah|Bavli|Yerushalmi|Tosefta) (?:[A-ZḤ][\w'’]+ ){1,3}|(?:Song of Songs|[A-Z][a-z]+) Rabbah (?:on )?"
                        r"|Yalkut Shimoni on (?:\d )?(?:[A-Z][a-z]+ ){1,2}§ )\d+[a-d]?(?::\d+)*(?:, lines? \d+(?:, \d+)*)?")
-CITED = re.compile(r'(<a class="sef".*?</a>)')
+CITED = re.compile(r'(<a class="ref sef".*?</a>)')
 
 
 def cited(t: str) -> str:
@@ -179,7 +179,7 @@ def cited(t: str) -> str:
     rest = PLAIN_REF.sub(" ", C.plain(CITED.sub(" ", t)))
     if not re.search(r"[^\W\d_]", re.sub(r"\b(?:[Ss]ee|[Cc]f|also|and|[Ii]bid|on|p|pp|lines?|ch)\b", " ", rest)):
         return t
-    return "".join(f'<span class="cit">{x}</span>' if x.startswith('<a class="sef"')
+    return "".join(f'<span class="cit">{x}</span>' if x.startswith('<a class="ref sef"')
                    else S.on_text(x, lambda s: PLAIN_REF.sub(lambda m: f'<span class="cit">{m.group(0)}</span>', s)) for x in CITED.split(t))
 
 

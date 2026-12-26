@@ -110,7 +110,7 @@ def fill(text: str, r: dict, p: dict) -> str:
         if k >= len(refs):
             raise SystemExit(f"{p['id']}: there is no reference {{r{k + 1}}} (the paragraph has {len(refs)})")
         t, s = refs[k]
-        return f'<a class="sef" href="{html.escape(sefaria(s))}">{html.escape(reference(t, s, bool(m.group(2))))}</a>'
+        return f'<a class="ref sef" href="{html.escape(sefaria(s))}">{html.escape(reference(t, s, bool(m.group(2))))}</a>'
     text = re.sub(r"\{r(\d+)(:s)?\}", ref, text)
     if "{t}" in text:
         tr = transcription(r)

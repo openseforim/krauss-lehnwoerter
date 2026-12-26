@@ -32,7 +32,7 @@ def test_references():
     r = RECS["n2762"]
     p = r["paras"][0]
     t = B.english("in {r1} the word is a reading; Yerushalmi Berakhot 12d, line 76.", r, p, no_link)
-    assert '<span class="cit"><a class="sef" href="https://www.sefaria.org/Megillah.9a?lang=bi">Bavli Megillah 9a</a></span>' in t, t
+    assert '<span class="cit"><a class="ref sef" href="https://www.sefaria.org/Megillah.9a?lang=bi">Bavli Megillah 9a</a></span>' in t, t
     assert '<span class="cit">Yerushalmi Berakhot 12d, line 76</span>' in t, t
     assert "cit" not in B.english("See {r1}; {r3}.", r, p, no_link)              # a line of nothing but references
     try:

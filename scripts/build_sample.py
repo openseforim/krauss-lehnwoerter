@@ -78,7 +78,7 @@ def german(p: dict, r: dict, where: dict, first: bool) -> str:
     """The German paragraph: Itkin's marks -> ours."""
     t = with_page_marks(p["html"], p["id"])
     t = re.sub(r'<a class="dref" data-q="([^"]*)">(.*?)</a>', lambda m: link(C.plain(m.group(2)), m.group(2), r, where), t)
-    t = re.sub(r'<a class="dsrc" data-sref="([^"]*)">(.*?)</a>', lambda m: f'<a class="sef" href="{E.sefaria(m.group(1))}">{m.group(2)}</a>', t)
+    t = re.sub(r'<a class="dsrc" data-sref="([^"]*)">(.*?)</a>', lambda m: f'<a class="ref sef" href="{E.sefaria(m.group(1))}">{m.group(2)}</a>', t)
     t = re.sub(r'<abbr class="gab" data-t="([^"]*)">', r'<abbr title="\1">', t)
     t = t.replace("<b>", '<b class="hw">').replace('<b class="hw">Nachtrag', "<b>Nachtrag")
     if first and r["leaf"]:
