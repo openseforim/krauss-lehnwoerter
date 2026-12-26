@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Samuel Krauss, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "Krauss's dictionary of the Greek and Latin words in the Talmud, Midrash and Targum (Berlin, 1899), with the notes of Immanuel Löw: the German text beside an English translation, with links to the sources. German text from Igor Mendel Itkin (ed.), Samuel Krauss – digital edition (2026, DOI 10.5281/zenodo.24465261, CC BY 4.0), compared with the scan and corrected; English translation with AI models."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/krauss-lehnwoerter/"
+repository-code: "https://github.com/openseforim/krauss-lehnwoerter"
+languages:
+  - eng
+  - deu
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
+  - "German"

@@ -1,0 +1,34 @@
+{
+  "title": "Samuel Krauss, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum: reading edition with English translation",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "description": "<p>Krauss's dictionary of the Greek and Latin words in the Talmud, Midrash and Targum (Berlin, 1899), with the notes of Immanuel Löw: the German text beside an English translation, with links to the sources.</p><p>German text from Igor Mendel Itkin (ed.), Samuel Krauss – digital edition (2026, DOI 10.5281/zenodo.24465261, CC BY 4.0), compared with the scan and corrected; English translation with AI models.</p><p>Language: German text with an English translation (ISO 639-3: deu, eng).</p><p>Read online: <a href=\"https://openseforim.org/krauss-lehnwoerter/\">https://openseforim.org/krauss-lehnwoerter/</a></p>",
+  "creators": [
+    {
+      "name": "Brand, Ezra"
+    }
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Judaica",
+    "Hebrew",
+    "digital humanities",
+    "translation",
+    "digital edition",
+    "German"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://openseforim.org/krauss-lehnwoerter/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://archive.org/details/griechischeundla01krau",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-book"
+    }
+  ]
+}
