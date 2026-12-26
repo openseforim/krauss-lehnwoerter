@@ -102,6 +102,8 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - Compare a Syriac word with the dictionary column that Krauss or Löw cites. In "Ar., Agg. X" the word X is the reading of the editions only.
 - Enlarge every Syriac word: the digital text reads dalath as lamadh and turns pairs of letters round.
 - Enlarge the last letter of every "s." headword and target: samekh has a cut lower right corner, final mem has not.
+- "TK." behind Ketubot is Tosefta Ketubot, but the link goes to Kelim.
+- A Tosefta chapter that does not exist: search the whole tractate.
 - "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
 - "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
 - In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.

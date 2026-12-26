@@ -376,7 +376,12 @@ class Reader:
                 k += 1
                 if not text["de"][k] or not text["en"][k]:
                     raise SystemExit(f"{page['key']}: paragraph {k} ({p['id']}) is missing in data/entries")
-                de, en = patch(with_marks(p), " ".join(text["de"][k])), " ".join(text["en"][k])
+                de, en = " ".join(text["de"][k]), " ".join(text["en"][k])
+                if p is r["paras"][0]:                                         # the piece can still have the headword that source-fixes.json corrects
+                    for x, y in ((x, y) for f in self.fixes.get(r["id"], []) if f["field"] == "heads" and len(f["old"]) == len(f["new"])
+                                 for x, y in zip(f["old"], f["new"])):
+                        de = re.sub(rf"(<b>[^<]*){re.escape(x)}(?=[^<]*</b>)", lambda m, y=y: m[1] + y, de, count=1)
+                de = patch(with_marks(p), de)
                 if p is r["paras"][0]:
                     r["heads"] = corrected_heads(r, de)
                     r["paras"][0] = p = {**p, "html": MARKS.sub("", de)}      # {t} and the number read the corrected paragraph
