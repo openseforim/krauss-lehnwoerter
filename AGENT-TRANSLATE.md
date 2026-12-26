@@ -27,3 +27,5 @@ delete only your own files. If a tool call is denied, do not do the same thing a
 
 End with a short report (at most 200 words): number of corrections of the German and the important ones; notes; open places; a new rule worth adding
 to the brief.
+
+- Put temporary files only in your own folder, not in the shared scratchpad. Delete nothing outside your own folder: other agents work at the same time.

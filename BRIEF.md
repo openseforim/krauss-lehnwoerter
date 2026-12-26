@@ -80,6 +80,12 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - A Tosefta link can miss: Sefaria's chapters and halakhot differ from Krauss's. Check it too.
 - A link that is not a reference to a text ("Amos 2:145" = Bacher II, p. 145): field `ref rN`, new `plain:2, p. 145`; the English prints these words.
 - The digital text can read ז as נ or ו: check each ז on the scan.
+- An "s." entry, or a Hebrew line with a colon, can be reversed in the digital text (headword and target changed places): look at the scan.
+- A "see" word that leads to the wrong entry, or to none: field `to`, old = the wrong entry or the word itself, new = the right entry (`n4091`).
+- Check ד and ר in every Hebrew word on the scan, like ם and ס.
+- Lamentations Rabbah on disk is `Midrash Rabbah\Eikhah Rabbah.json`, Song of Songs Rabbah `Shir HaShirim Rabbah.json`.
+- The last addendum of a page can hold the addenda of other entries (n3950 had 91). Cut it with paragraph breaks (each with its "en") and send each part to its
+  entry, also on another page: `{"id": "n3950", "field": "addendum", "old": "n3950", "new": "n3981", "begins": "<first words of the part>"}`.
 - "T" with one letter (TK., TO.) takes its tractate from the Mishnah reference before it.
 - "Midr ψ LXXVII{r1}I, 11" (also LXXXVI, CXXXVI): write only `{r1}`; the build joins it to 78:11. Correct its address only if the chapter is wrong.
 - In source-fixes, `target` changes the printed word too: do not use it together with `text` for the same word.

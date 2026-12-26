@@ -17,3 +17,5 @@ Files: `data\pieces\KEY.1.json` with `KEY.1.doubts.json`, `KEY.1.tn.json`, `KEY.
 
 End with a short report (at most 150 words): number of corrections by kind with the important ones; open places left; a new rule worth adding to the
 brief.
+
+- Put temporary files only in your own folder, not in the shared scratchpad. Delete nothing outside your own folder: other agents work at the same time.

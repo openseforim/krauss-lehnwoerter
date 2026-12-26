@@ -332,6 +332,13 @@ class Reader:
                     n = itertools.count()
                     hits[0]["html"] = re.sub(r'(<a class="dsrc" data-sref=")([^"]*)', lambda x, n=n, k=k, f=f: x[1] + (
                         html.escape(f["new"]) if next(n) == k else x[2]), hits[0]["html"])
+        def lead() -> None:
+            for i, f in ((i, f) for i, x in self.fixes.items() for f in x if f["field"] == "to"):       # the entry of a "see" word
+                hits = [x for x in self.recs[self.place[i]]["xref"] if f["old"] in (x["to"] or [x["q"]]) or f["old"] == x["q"]]
+                if not hits or f["new"] not in self.place:
+                    raise SystemExit(f"source-fixes.json: {i}: no \"see\" word that leads to {f['old']!r}, or no entry {f['new']!r}")
+                for x in hits:
+                    x["to"] = [f["new"]]
         for i, f in ((i, f) for i, x in self.fixes.items() for f in x if f["field"] in ("text", "target", "transcription")):
             r = self.recs[self.place[i]]
             hits = [p for p in r["paras"] if f["old"] in C.plain(p["html"])]
@@ -346,10 +353,11 @@ class Reader:
                     x["q"] = b
                     x["to"] = ([t for t in x["to"] if b in self.recs[self.place[t]]["heads"]]
                                or [y["id"] for y in self.recs if y["kind"] != "xref" and b in y["heads"]] or x["to"])
+        lead()
 
-    def paragraphs(self, page: dict, link) -> dict[str, list[dict]]:
+    def paragraphs(self, page: dict, link, moved: bool = True) -> dict[str, list[dict]]:
         """id of an entry -> its paragraphs {"de", "en", "at", "addendum"}, with the paragraph breaks and the addenda of source-fixes.json."""
-        out, k = {}, 0
+        out, k, gone = {}, 0, {}                                              # gone: addenda that belong to another page
         text = {}
         for name in ("de", "en"):
             text[name] = collections.defaultdict(list)                        # a paragraph that a translator cut is one again
@@ -397,12 +405,26 @@ class Reader:
             parts[0]["en"] = headline(r, r["heads"], first) + parts[0]["en"]
         if k != max(text["de"]):
             raise SystemExit(f"{page['key']}: data/entries has {max(text['de'])} paragraphs, data/source {k}")
-        for i, f in ((i, f) for i, x in self.fixes.items() for f in x if f["field"] == "addendum" and i in out):
-            if f["new"] not in out:
-                raise SystemExit(f"source-fixes.json: {i}: the addendum goes to {f['new']}, which is not a full entry of this page")
-            move = [x for x in out[i] if x["addendum"]]
-            out[i] = [x for x in out[i] if not x["addendum"]]
-            out[f["new"]] += move
+        for i, f in ((i, f) for i in list(out) for f in self.fixes.get(i, []) if f["field"] == "addendum"):
+            if f["new"] not in self.place or self.recs[self.place[f["new"]]]["kind"] == "xref":
+                raise SystemExit(f"source-fixes.json: {i}: the addendum goes to {f['new']}, which is not a full entry")
+            if f["new"] not in self.page_of:
+                continue                                                       # that page is not translated yet: it stays here until then
+            begins = letters(f.get("begins", ""))
+            move = [x for x in out[i] if x["addendum"] and letters(C.plain(MARKS.sub("", x["de"]))).removeprefix("Nachtrag").startswith(begins)]
+            if not move:
+                raise SystemExit(f"source-fixes.json: {i}: no addendum begins with {f.get('begins')!r}")
+            out[i] = [x for x in out[i] if x not in move]
+            if f["new"] in out:
+                out[f["new"]] += move
+            else:
+                gone.setdefault(f["new"], []).extend(move)
+        if not moved:
+            return {f"to {i}": x for i, x in gone.items()}
+        for other in (p for p in self.done if p is not page and any(f["field"] == "addendum" and f["new"] in out for r in self.of(p) for f in self.fixes.get(r["id"], []))):
+            for i, parts in self.paragraphs(other, link, moved=False).items():      # with the links of this page
+                if i.startswith("to ") and i[3:] in out:
+                    out[i[3:]] += parts
         return out
 
     def of(self, page: dict) -> list[dict]:
