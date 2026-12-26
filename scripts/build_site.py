@@ -28,7 +28,8 @@ SLUG = "krauss-lehnwoerter"
 GERMAN = "Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum"
 ITKIN = ('Igor Mendel Itkin (ed.), <i>Samuel Krauss – digital edition</i> (2026), <a href="https://doi.org/10.5281/zenodo.24465261">'
          'DOI 10.5281/zenodo.24465261</a>, CC BY 4.0')
-NOTICE = 'Notes <span class="loew">[in this color]</span> are by Immanuel Löw.'
+NOTICE = ('Notes in green brackets, <span class="lb">[</span>…<span class="lb">]</span>, are by Immanuel Löw and belong to the original. '
+          'Plain brackets in the English are additions of the translation.')
 LETTER = {slug: (h, name) for h, slug, name in C.LETTERS} | {C.ADDENDA: ("", "Addenda")}
 PAGE_MARK = 0xE000                        # chr(PAGE_MARK + 240): page 240 begins here (a private letter while the text is worked on)
 MARKS = re.compile(r"[\ue000-\uefff]")
@@ -67,7 +68,7 @@ def added(corrected: str, c: int, d: int) -> str:
         t += "]]"
     if t.count("[[") != t.count("]]"):
         t = UNSEEN.sub("", t)
-    return html.escape(t, quote=False).replace("[[", '<span class="loew">[').replace("]]", "]</span>")
+    return html.escape(t, quote=False).replace("[[", '<span class="loew">[').replace("]]]", "]\u2060]]").replace("]]", "]</span>").replace("]\u2060", "]")
 
 
 def patch(source: str, corrected: str) -> str:
@@ -173,6 +174,26 @@ def greek_letters(t: str) -> str:
     return "".join(x if x.startswith("<") else LETTER_ALONE.sub(one, x) for x in IN_NL.split(t))
 
 
+def loew_brackets(t: str) -> str:
+    """The two brackets of a note of Löw in their own color; the note itself looks like the rest of the original (owner, 26-Dec-2026).
+    Brackets inside the note ([?], a gloss of the translator) stay plain."""
+    spans, depth, out = [], 0, []
+    for x in re.split(r"(<[^>]+>)", t):
+        if x.startswith("<span"):
+            spans.append('class="loew"' in x)
+        elif x == "</span>" and spans:
+            spans.pop()
+        elif not x.startswith("<") and any(spans):
+            y = ""
+            for c in x:
+                outer = c == "[" and depth == 0 or c == "]" and depth <= 1
+                depth = depth + 1 if c == "[" else max(0, depth - 1) if c == "]" else depth
+                y += f'<span class="lb">{c}</span>' if outer else c
+            x = y
+        out.append(x)
+    return "".join(out)
+
+
 def german(t: str, r: dict, link) -> str:
     t = t.replace('<a class="dsrc" data-sref=""></a>', "")
     t = re.sub(r'<a class="dref" data-q="([^"]*)">(.*?)</a>', lambda m: link(r, html.unescape(m.group(1)), m.group(2)), t)
@@ -184,7 +205,7 @@ def german(t: str, r: dict, link) -> str:
     t = re.sub(r'<abbr class="gab" data-t="([^"]*)">', r'<abbr title="\1">', t)
     t = t.replace("<b>", '<b class="hw">').replace('<b class="hw">Nachtrag', "<b>Nachtrag")
     t = MARKS.sub(lambda m: S.scan_mark(ord(m.group(0)) - PAGE_MARK) + " ", t)
-    return greek_letters(translit.mark_html(S.hebrew(t)))
+    return loew_brackets(greek_letters(translit.mark_html(S.hebrew(t))))
 
 
 # ---- the English ----
@@ -193,7 +214,7 @@ def inline(text: str) -> str:
     """The marks of a translator -> HTML: also for the text of a note."""
     t = html.escape(text, quote=False).replace("\\*", "\u0001")
     t = re.sub(r"&lt;(/?(?:i|b|sup|sub|small))&gt;", r"<\1>", t)
-    t = t.replace("[[", '<span class="loew">[').replace("]]", "]</span>")
+    t = t.replace("[[", '<span class="loew">[').replace("]]]", "]\u2060]]").replace("]]", "]</span>").replace("]\u2060", "]")
     t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
     return re.sub(r"\*(.+?)\*", r"<i>\1</i>", t).replace("\u0001", "*")
 
@@ -222,7 +243,7 @@ def english(text: str, r: dict, p: dict, link) -> str:
         if q in C.plain(p["html"]):
             before = r"((?:\b[Ss]ee(?: also)?|\b[Cc]f\.) (?:<bdi[^>]*>[^<]*</bdi>(?:, and|,| and) )?)"
             t = re.sub(before + re.escape(he(q)), lambda m, q=q: m.group(1) + link(r, q, he(q)), t, count=1)
-    return greek_letters(translit.mark_html(t))
+    return loew_brackets(greek_letters(translit.mark_html(t)))
 
 
 def headline(r: dict, heads: list[str], text: str) -> str:
@@ -419,10 +440,12 @@ class Reader:
             for j, f in enumerate(breaks):
                 if "⏎" in f["old"]:
                     a, b = (letters(x) for x in f["old"].split("⏎"))
+                    seen = [letters(C.plain(MARKS.sub("", q["de"]))) for q in parts]
+                    foreign = [letters(g["begins"]) for g in self.fixes[r["id"]] if g["field"] == "addendum" and g.get("begins")]
                     for n in range(len(parts) - 1):
-                        x, y = (letters(C.plain(MARKS.sub("", q["de"]))) for q in parts[n:n + 2])
-                        if x.endswith(a) and y.startswith(b):
-                            parts[n:n + 2] = [{**parts[n], "de": f"{parts[n]['de']} {parts[n + 1]['de']}", "en": f"{parts[n]['en']} {parts[n + 1]['en']}"}]
+                        m = n + 2 if n + 2 < len(parts) and any(seen[n + 1].startswith(g) for g in foreign) else n + 1     # over a footnote of another entry
+                        if seen[n].endswith(a) and seen[m].startswith(b):
+                            parts[n:m + 1] = [{**parts[n], "de": f"{parts[n]['de']} {parts[m]['de']}", "en": f"{parts[n]['en']} {parts[m]['en']}"}, *parts[n + 1:m]]
                             done.add(j)
                             break
             if len(done) != len(breaks):
@@ -436,7 +459,7 @@ class Reader:
             if f["new"] not in self.page_of:
                 continue                                                       # that page is not translated yet: it stays here until then
             begins = letters(f.get("begins", ""))
-            move = [x for x in out[i] if x["addendum"] and letters(C.plain(MARKS.sub("", x["de"]))).removeprefix("Nachtrag").startswith(begins)]
+            move = [x for x in out[i] if (x["addendum"] or begins and x is not out[i][0]) and letters(C.plain(MARKS.sub("", x["de"]))).removeprefix("Nachtrag").startswith(begins)]
             if not move:
                 raise SystemExit(f"source-fixes.json: {i}: no addendum begins with {f.get('begins')!r}")
             out[i] = [x for x in out[i] if x not in move]

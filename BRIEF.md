@@ -124,7 +124,7 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - "Aboth di R.N. V. I c. 46": version 1 has 41 chapters, so a higher number is version 2.
 - After "TChag" and the like, a bare tractate name (Sota, Nidda) can still be the Tosefta, though the link goes to the Mishnah.
 - Paragraph breaks at the end of a page or a column can be false.
-- Paragraph breaks before the small type are often missing in the digital text, and some addenda stand under the wrong entry (look at pp. 594-610).
+- Paragraph breaks before the small type are often missing in the digital text, and some addenda stand under the wrong entry (look at pp. 594-615).
 - `<key>.source-fixes.json`: [{id, field, old, new, why}]; the fields are listed at the top of `scripts\source_fixes.py` (the target of an "s." entry is `target`).
 
 ## Etymologies
@@ -148,3 +148,13 @@ the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel 
 - "Palestine" for *Palästina* and for ארץ ישראל in Krauss's prose; plain modern names of the other peoples and lands.
 - The sense of a headword is plain text (wall, rampart); quotation marks only for a literal rendering ("handing over").
 - Long lists of references: one English sentence for each German one, in the same order. No bullet lists.
+
+## Rules from the last pieces (26-Dec-2026)
+
+- Löw's notes `[[...]]` belong to the original. The pages show them in the normal text color, with only the two outer brackets in green; so a note must have both brackets in the English.
+- "r c. 1, 12" with two linked numbers: write `{rN}:{rM:s}`, so that the reader sees 1:12 and not "112".
+- A blemish of the scan under a Hebrew letter is not a vowel point: compare at 7x or more.
+- Chronicles verses can follow the Christian count (1 Chronicles 6:55 = 6:40 in the Hebrew count): show Krauss's number, link to the Hebrew one.
+- The addenda of the print run from p. 594 to p. 615.
+- Before a source fix for the first or the last entry of a piece, look at the source fixes of the neighbouring piece.
+- `scripts/build_site.py` has no help text: it always builds. Translators and reviewers do not run it.

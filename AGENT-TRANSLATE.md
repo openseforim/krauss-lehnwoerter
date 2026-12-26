@@ -8,7 +8,7 @@ SCAN-CHECK.md, NOTES.md (templates: skip the places marked «...»); and one fin
 
 - Piece: `data\pieces\KEY.1.json`. Pages of its entries: `data\entry-pages.json`.
 - Scans: `D:\Claude\judaica\krauss-img\pNNN.jpg` (NNN = printed page; pp. 334-335 come from the Google copy). Enlarge:
-  `py -3.13 -I -m oskit.pagework view <own folder> <image> --y 40-46 --zoom 3`, or a Pillow script. Addenda of the print: pp. 594-610.
+  `py -3.13 -I -m oskit.pagework view <own folder> <image> --y 40-46 --zoom 3`, or a Pillow script. Addenda of the print: pp. 594-615.
 - Own work folder: `data\pieces\w\KEY\`. Keep it small: delete your crops at the end.
 
 1. Compare every line of "de" with the scan: each headword (final mem / samekh above all; suspects in `data\samekh-mem.json`), each Hebrew, Syriac,

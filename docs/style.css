@@ -15,9 +15,9 @@ main.krauss b.hw bdi.heb{font-size:1.25em}
 main.krauss bdi.heb{font-size:1.1em;unicode-bidi:isolate}
 main.krauss i.tr{white-space:nowrap}
 /* Löw's notes: his own square brackets, and a color */
-main .loew{color:#2f5d50}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]) main .loew{color:#8fc9b6}}
-:root[data-theme="dark"] main .loew{color:#8fc9b6}
+main .lb{color:#2f7d63;font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]) main .lb{color:#8fc9b6}}
+:root[data-theme="dark"] main .lb{color:#8fc9b6}
 main.krauss a.sef{color:inherit;text-decoration:underline;text-decoration-color:var(--rule,#d8d2c4);text-underline-offset:.18em}
 main.krauss a.sef:hover{text-decoration-color:currentColor}
 main.krauss .see.off{border-bottom:1px dotted currentColor;cursor:help}

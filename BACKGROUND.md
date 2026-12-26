@@ -18,7 +18,7 @@ teachers' seminary in Budapest, and from 1906 at the Israelitisch-Theologische L
 the pogrom of November 1938 his library was destroyed. He fled to England and died in Cambridge on 4 June 1948.
 
 He published more than 1,300 books and articles. Among them is *Talmudische Archäologie* (three volumes, from 1910), on
-daily life in the time of the Talmud.
+daily life in late antiquity as the Talmudic literature depicts it, the field that is called *realia* today.
 
 ## 2. A prize question
 
