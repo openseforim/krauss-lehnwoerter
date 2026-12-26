@@ -1,0 +1,3064 @@
+{
+ "letter": "23-addenda",
+ "source": "Itkin, Samuel Krauss – digital edition (CC BY 4.0)",
+ "entries": [
+  {
+   "id": "n6238",
+   "anchor": "abdiqus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אבדיקוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 15,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6238p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אבדיקוס</b> [tr. !] vgl. אבדוקי Name eines Engels bei Schwab, Vocab. de l’Angél. p. 36.",
+     "html": "<b>אבדיקוס</b> <span class=\"loew\">[tr. !]</span> <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> אבדוקי Name eines Engels bei Schwab, Vocab. de l’Angél. p. 36."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "vgl.": "vergleiche"
+   },
+   "to_entry": [
+    "n0021"
+   ]
+  },
+  {
+   "id": "n6239",
+   "anchor": "abisna-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אביסנא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6239p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אביסנא</b> s. אבסן I.",
+     "html": "<b>אביסנא</b> s. <a class=\"dref\" data-q=\"אבסן\">אבסן</a> I."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אבסן",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n1862"
+     ],
+     "how": "same consonants"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6240",
+   "anchor": "abiq-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אביק"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 17,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6240p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אביק</b> nach Dalm. <i>ἄμβιξ</i>; das W. sieht semitisch aus; s. Rapoport E. M. u K. s. v.",
+     "html": "<b>אביק</b> nach <abbr class=\"gab\" data-t=\"Dalman, G., Aruch Hechadasch I, Frankfurt a. M. 1897\">Dalm</abbr>. <i>ἄμβιξ</i>; das W. sieht semitisch aus; s. <abbr class=\"gab\" data-t=\"Rapoport, Erech Millin, Prag 5612 (= 1852)\">Rapoport</abbr> <abbr class=\"gab\" data-t=\"Rapoport, Erech Millin, Prag 5612 (= 1852)\">E. M.</abbr> u K. s. v."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Dalm": "Dalman, G., Aruch Hechadasch I, Frankfurt a. M. 1897",
+    "Rapoport": "Rapoport, Erech Millin, Prag 5612 (= 1852)",
+    "E. M.": "Rapoport, Erech Millin, Prag 5612 (= 1852)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6241",
+   "anchor": "abnimus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אבנימוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 20,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6241p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אבנימוס</b>. Midr. ha-gadol ms. בראשית [bei K. Suppl. S. 23) אברומוס; ib. תולדות zweim. אברמון. [Ein König <i>Oinomaos</i> PSm 991.]",
+     "html": "<b>אבנימוס</b>. Midr. ha-gadol ms. בראשית <span class=\"loew\">[bei K. Suppl. S. 23) אברומוס; </span><abbr class=\"gab\" data-t=\"ibidem (ebenda)\"><span class=\"loew\">ib.</span></abbr><span class=\"loew\"> תולדות zweim. אברמון. [Ein König </span><i><span class=\"loew\">Oinomaos</span></i><span class=\"loew\"> </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 991.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "ib.": "ibidem (ebenda)",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X"
+   },
+   "to_entry": [
+    "n0066"
+   ]
+  },
+  {
+   "id": "n6242",
+   "anchor": "abquls-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אבקולס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 31,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6242p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אבקולס</b>. Die Var. אביקלוס (אפיקולוס) erklären Einige nach Josephus B. J. IV, 4, 1 mit <i>Ἀμφίκουλος</i>; s. REJ. XXXVI, 202. [So mit Recht Jost II Noten 99. Derenbourg 267 n. 3.]",
+     "html": "<b>אבקולס</b>. Die <abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> אביקלוס (אפיקולוס) erklären Einige nach Josephus B. J. IV, 4, 1 mit <i>Ἀμφίκουλος</i>; s. <abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\">REJ</abbr>. XXXVI, 202. <span class=\"loew\">[So mit Recht Jost II Noten 99. </span><abbr class=\"gab\" data-t=\"Derenbourg, Essai sur l'histoire et la Géographie de la Palestine\"><span class=\"loew\">Derenbourg</span></abbr><span class=\"loew\"> 267 n. 3.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Var.": "Variante",
+    "REJ": "Revue des Études Juives, Paris",
+    "Derenbourg": "Derenbourg, Essai sur l'histoire et la Géographie de la Palestine"
+   },
+   "to_entry": [
+    "n0069"
+   ]
+  },
+  {
+   "id": "n6243",
+   "anchor": "agustus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אגוסטוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 40,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6243p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אגוסטוס</b> [Gen r 12, 11 lies 10 kann nicht אגדיקוס sein, denn dies steht in demselben Satze vorher. Ar. stimmt mit cod. A.: אגגה בסטס, cod. R אגבס סטוס, Jalk. אנגיטוס, Nachmani Mikkêz: אגרטוס. Ursprünglich <i>σεβαστός</i>, aber durch <i>augustus</i> verdrängt.]",
+     "html": "<b>אגוסטוס</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\"><span class=\"loew\">Gen r</span></abbr><span class=\"loew\"> </span><a class=\"dsrc\" data-sref=\"Bereshit Rabbah 12\"><span class=\"loew\">12, 11</span></a><span class=\"loew\"> lies 10 kann nicht אגדיקוס sein, denn dies steht in demselben Satze vorher. </span><abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\"><span class=\"loew\">Ar</span></abbr><span class=\"loew\">. stimmt mit cod. A.: אגגה בסטס, cod. R אגבס סטוס, </span><abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\"><span class=\"loew\">Jalk</span></abbr><span class=\"loew\">. אנגיטוס, Nachmani Mikkêz: אגרטוס. Ursprünglich </span><i><span class=\"loew\">σεβαστός</span></i><span class=\"loew\">, aber durch </span><i><span class=\"loew\">augustus</span></i><span class=\"loew\"> verdrängt.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "12, 11",
+     "Bereshit Rabbah 12"
+    ]
+   ],
+   "abbr": {
+    "Gen r": "Genesis rabba (Midrasch Rabba)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig"
+   },
+   "to_entry": [
+    "n0099"
+   ]
+  },
+  {
+   "id": "n6244",
+   "anchor": "agilun-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אגילון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6244p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אגילון</b> s. אילונין.",
+     "html": "<b>אגילון</b> s. <a class=\"dref\" data-q=\"אילונין\">אילונין</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אילונין",
+     "hom": [],
+     "to": [],
+     "how": "none"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6245",
+   "anchor": "agnitus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אגניטוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 31,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6245p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אגניטוס</b>. Nach Schlatter Zur Topogr. u. Gesch. Palaestina’s S. 402 <i>Antonius</i>, Procurator von Judaea im Jahre 70. — Fürst REJ XXXVII, 66 der Proconsul von Asien <i>Arrius Antoninus</i>. [Schürer I, 545.]",
+     "html": "<b>אגניטוס</b>. Nach Schlatter Zur Topogr. u. <abbr class=\"gab\" data-t=\"Geschichte\">Gesch.</abbr> Palaestina’s S. 402 <i>Antonius</i>, Procurator von Judaea im Jahre 70. — <abbr class=\"gab\" data-t=\"Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890\">Fürst</abbr> <abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\">REJ</abbr> XXXVII, 66 der Proconsul von Asien <i>Arrius Antoninus</i>. <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Schürer, E., Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, II 1886, I 1890\"><span class=\"loew\">Schürer</span></abbr><span class=\"loew\"> I, 545.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Gesch.": "Geschichte",
+    "Fürst": "Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890",
+    "REJ": "Revue des Études Juives, Paris",
+    "Schürer": "Schürer, E., Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, II 1886, I 1890"
+   },
+   "to_entry": [
+    "n0121"
+   ]
+  },
+  {
+   "id": "n6246",
+   "anchor": "adriinus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אדריינוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 14,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6246p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אדריינוס</b> palm. אדרינוס, הדרי[נוס] Cook 13. 42. [Neub. Chron. I, 170. 171. 175 אנדריינוס].",
+     "html": "<b>אדריינוס</b> palm. אדרינוס, הדרי[נוס] <abbr class=\"gab\" data-t=\"Cook, A Glossary of Aramaic Inscriptions\">Cook</abbr> 13. 42. <span class=\"loew\">[Neub. Chron. I, 170. 171. 175 אנדריינוס]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Cook": "Cook, A Glossary of Aramaic Inscriptions"
+   },
+   "to_entry": [
+    "n0171"
+   ]
+  },
+  {
+   "id": "n6247",
+   "anchor": "adriintus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אדריינטוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 14,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6247p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אדריינטוס</b> palm. אדרטיא Cook 13, der syr. ܕܪܝܢܛܐ, aus ZDMG XXXVI, 154. 156 anführt.",
+     "html": "<b>אדריינטוס</b> palm. אדרטיא <abbr class=\"gab\" data-t=\"Cook, A Glossary of Aramaic Inscriptions\">Cook</abbr> 13, der syr. ܕܪܝܢܛܐ, aus <abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\">ZDMG</abbr> XXXVI, 154. 156 anführt."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Cook": "Cook, A Glossary of Aramaic Inscriptions",
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft"
+   },
+   "to_entry": [
+    "n0172"
+   ]
+  },
+  {
+   "id": "n6248",
+   "anchor": "aubrizun-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אובריזון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6248p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אובריזון</b> [MV 312₂₇·₃₀ PSm 20.]",
+     "html": "<b>אובריזון</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 312₂₇·₃₀ </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 20.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "MV": "Machzor Vitry, Berlin 1893–1896",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6249",
+   "anchor": "augulin-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אוגולין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6249p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אוגולין</b> s. אילונין.",
+     "html": "<b>אוגולין</b> s. <a class=\"dref\" data-q=\"אילונין\">אילונין</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אילונין",
+     "hom": [],
+     "to": [],
+     "how": "none"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6250",
+   "anchor": "aurgnun-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אורגנון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 8,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6250p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אורגנון</b> [Gen r bei MV 330₁₉] s. גורגנא.",
+     "html": "<b>אורגנון</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\"><span class=\"loew\">Gen r</span></abbr><span class=\"loew\"> bei </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 330₁₉]</span> s. <a class=\"dref\" data-q=\"גורגנא\">גורגנא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "גורגנא",
+     "hom": [],
+     "to": [
+      "n2077"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "Gen r": "Genesis rabba (Midrasch Rabba)",
+    "MV": "Machzor Vitry, Berlin 1893–1896"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6251",
+   "anchor": "aurnm-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אורנם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 10,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6251p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אורנם</b> <i>gr.</i> bei einem Poetan, Zunz Synag. Poesie S. 118.",
+     "html": "<b>אורנם</b> <i>gr.</i> bei einem Poetan, Zunz Synag. Poesie S. 118."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n0363"
+   ]
+  },
+  {
+   "id": "n6252",
+   "anchor": "auqpa-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אוקפא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 34,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6252p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אוקפא</b>. Aruch citirt איספקא aus Trg j Exod. XVI, 33 (in unseren Agg. צלוחית); dies wäre = אספקא. Vgl. ܐܣܩܦܐ PSm. 320 1) poculum 2) = <i>σκάφος</i>; also אספקא = <i>σκύφος</i>, K I, 191.",
+     "html": "<b>אוקפא</b>. <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr> citirt איספקא aus <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> <abbr class=\"gab\" data-t=\"das Buch Exodus (mit „r“: Exodus rabba)\">Exod</abbr>. <a class=\"dsrc\" data-sref=\"Exodus 16:33\">XVI, 33</a> (in unseren <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> צלוחית); dies wäre = אספקא. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> ܐܣܩܦܐ <abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\">PSm</abbr>. 320 1) poculum 2) = <i>σκάφος</i>; also אספקא = <i>σκύφος</i>, <abbr class=\"gab\" data-t=\"Kohut (Aruch completum)\">K</abbr> I, 191."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XVI, 33",
+     "Exodus 16:33"
+    ]
+   ],
+   "abbr": {
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)",
+    "Exod": "das Buch Exodus (mit „r“: Exodus rabba)",
+    "Agg.": "Ausgaben",
+    "Vgl.": "vergleiche",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "K": "Kohut (Aruch completum)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6253",
+   "anchor": "atinus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אטינוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 38,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6253p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אטינוס</b> <i>atinoŝ n. pr.</i> eines Mannes: <i>Attianus.</i> Mech Dt XIV, 23 (I. Stück p. 7 Hoffm). חזקיה בן א׳. — <i>Attianus</i> ein Machthaber unter Hadrian; jener Mann also, der diesen Namen trägt, ungefähr in diese Zeit zu setzen.",
+     "html": "<b>אטינוס</b> <i>atinoŝ n. pr.</i> eines Mannes: <i>Attianus.</i> <abbr class=\"gab\" data-t=\"Mechiltha, ed. Weiss, Wien 1865; die Seitenzahlen beziehen sich auf ed. Friedmann, Wien 1870\">Mech</abbr> Dt <a class=\"dsrc\" data-sref=\"Deuteronomy 14:23\">XIV, 23</a> (I. Stück p. 7 Hoffm). חזקיה בן א׳. — <i>Attianus</i> ein Machthaber unter Hadrian; jener Mann also, der diesen Namen trägt, ungefähr in diese Zeit zu setzen."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XIV, 23",
+     "Deuteronomy 14:23"
+    ]
+   ],
+   "abbr": {
+    "Mech": "Mechiltha, ed. Weiss, Wien 1865; die Seitenzahlen beziehen sich auf ed. Friedmann, Wien 1870"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6254",
+   "anchor": "atlisitha-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אטליסיתא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 13,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6254p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אטליסיתא</b> f., Neubild. aus אטלים I (s. d. W.). Wo? Angeführt von Dalman.",
+     "html": "<b>אטליסיתא</b> f., <abbr class=\"gab\" data-t=\"Neubildung\">Neubild.</abbr> aus אטלים I (s. d. W.). Wo? Angeführt von <abbr class=\"gab\" data-t=\"Dalman, G., Aruch Hechadasch I, Frankfurt a. M. 1897\">Dalman</abbr>."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Neubild.": "Neubildung",
+    "Dalman": "Dalman, G., Aruch Hechadasch I, Frankfurt a. M. 1897"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6255",
+   "anchor": "aimiqsirum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אימיקסירום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6255p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אימיקסירום</b> [halbverbrannt l. halb<i>gedörrt.</i> Maarich 6].",
+     "html": "<b>אימיקסירום</b> <span class=\"loew\">[halbverbrannt l. halb</span><i><span class=\"loew\">gedörrt.</span></i><span class=\"loew\"> Maarich 6]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n0471"
+   ]
+  },
+  {
+   "id": "n6256",
+   "anchor": "ainmirnun-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אינמירנון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 24,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6256p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אינמירנון</b> [alter Fehler für: <i>σμύρνινον</i>! LXX Esth II, 12 wie hier für שמן המר! Nachmani Ki thissa 76ᵃ₄₀ אינמרנון, Bachja: אמרנון, Oth Emeth: אינמרנון].",
+     "html": "<b>אינמירנון</b> <span class=\"loew\">[alter Fehler für: </span><i><span class=\"loew\">σμύρνινον</span></i><span class=\"loew\">! </span><abbr class=\"gab\" data-t=\"Septuaginta\"><span class=\"loew\">LXX</span></abbr><span class=\"loew\"> Esth </span><a class=\"dsrc\" data-sref=\"Esther 2:12\"><span class=\"loew\">II, 12</span></a><span class=\"loew\"> wie hier für שמן המר! Nachmani Ki thissa 76ᵃ₄₀ אינמרנון, Bachja: אמרנון, Oth Emeth: אינמרנון]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "II, 12",
+     "Esther 2:12"
+    ]
+   ],
+   "abbr": {
+    "LXX": "Septuaginta"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6257",
+   "anchor": "aipltisn-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "איפלטיסן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 8,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6257p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>איפלטיסן</b> (Fürst in REJ XXXVII, 71) s. אפוטני.",
+     "html": "<b>איפלטיסן</b> (<abbr class=\"gab\" data-t=\"Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890\">Fürst</abbr> in <abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\">REJ</abbr> XXXVII, 71) s. <a class=\"dref\" data-q=\"אפוטני\">אפוטני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אפוטני",
+     "hom": [],
+     "to": [
+      "n1298"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "Fürst": "Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890",
+    "REJ": "Revue des Études Juives, Paris"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6258",
+   "anchor": "aiqu-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "איקו"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6258p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>איקו</b> [auch mss: עיקר, עקר, עקירא.]",
+     "html": "<b>איקו</b> <span class=\"loew\">[auch mss: עיקר, עקר, עקירא.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6259",
+   "anchor": "airim-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אירים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 8,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6259p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אירים</b> [<i>hirik</i> armen. die Pflanze. H. a. O.]",
+     "html": "<b>אירים</b> <span class=\"loew\">[</span><i><span class=\"loew\">hirik</span></i><span class=\"loew\"> armen. die Pflanze. H. a. O.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6260",
+   "anchor": "altinin-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אלטינין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6260p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אלטינין</b> <i>ἀληϑινόν</i> [??]",
+     "html": "<b>אלטינין</b> <i>ἀληϑινόν</i> <abbr class=\"gab\" data-t=\"unwahrscheinliche Identification (Löw, „Abkürzungen“)\"><span class=\"loew\">[??]</span></abbr>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "[??]": "unwahrscheinliche Identification (Löw, „Abkürzungen“)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6261",
+   "anchor": "alpm-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אַלְפָּם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 10,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6261p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אַלְפָּם</b> ms. Maim ar. — Kalla r IX n. 2.",
+     "html": "<b>אַלְפָּם</b> ms. Maim ar. — Kalla <abbr class=\"gab\" data-t=\"rabba, Wilna 1880\">r</abbr> IX n. 2."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "r": "rabba, Wilna 1880"
+   },
+   "to_entry": [
+    "n0786"
+   ]
+  },
+  {
+   "id": "n6262",
+   "anchor": "alpsnh-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אלפסנה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6262p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אלפסנה</b> s. פלסגר.",
+     "html": "<b>אלפסנה</b> s. <a class=\"dref\" data-q=\"פלסגר\">פלסגר</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "פלסגר",
+     "hom": [],
+     "to": [
+      "n5038"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6263",
+   "anchor": "andruginum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אנדרוגינום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 12,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6263p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אנדרוגינום</b> in der Massora = doppelgeschlechtig. [אַנְדַרְגִינַס, אַנְדרֹגִינַס REJ XIV 274 ms.]",
+     "html": "<b>אנדרוגינום</b> in der Massora = doppelgeschlechtig. <span class=\"loew\">[אַנְדַרְגִינַס, אַנְדרֹגִינַס </span><abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\"><span class=\"loew\">REJ</span></abbr><span class=\"loew\"> XIV 274 ms.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "REJ": "Revue des Études Juives, Paris"
+   },
+   "to_entry": [
+    "n0875"
+   ]
+  },
+  {
+   "id": "n6264",
+   "anchor": "antignus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אנטיגנוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 22,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6264p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אנטיגנוס</b> [Ms Maim ar. Hild. Jubelschr. 58 (hebr.) אנטו, ms. F אנטי׳. — Neubauer Chron. Index XXII. S. ha-Šetaroth 27 vorl. 28₁.]",
+     "html": "<b>אנטיגנוס</b> <span class=\"loew\">[Ms Maim ar. </span><abbr class=\"gab\" data-t=\"Hildesheimer (Halachoth Gedoloth)\"><span class=\"loew\">Hild.</span></abbr><span class=\"loew\"> Jubelschr. 58 (hebr.) אנטו, ms. F אנטי׳. — Neubauer Chron. Index XXII. S. ha-Šetaroth 27 vorl. 28₁.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Hild.": "Hildesheimer (Halachoth Gedoloth)"
+   },
+   "to_entry": [
+    "n0918"
+   ]
+  },
+  {
+   "id": "n6265",
+   "anchor": "antidiqus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אנטידיקוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 14,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6265p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אנטידיקוס</b>. Ag. Beresch c. 23, 2 אנטודקים. Ib. c. 63, 2 zweim. <i>pl.</i> אנטידיקין.",
+     "html": "<b>אנטידיקוס</b>. <abbr class=\"gab\" data-t=\"Agadath Bereschith, Warschau 1876\">Ag.</abbr> Beresch c. 23, 2 אנטודקים. <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">Ib.</abbr> c. 63, 2 zweim. <i>pl.</i> אנטידיקין."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Ag.": "Agadath Bereschith, Warschau 1876",
+    "Ib.": "ibidem (ebenda)"
+   },
+   "to_entry": [
+    "n0922"
+   ]
+  },
+  {
+   "id": "n6266",
+   "anchor": "antiptris-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אנטיפטריס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 16,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6266p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אנטיפטריס</b>. Midr Ag II, 52 crmp. אפריון של קיסר; s. Buber zu Midr Prov. IX, 2.",
+     "html": "<b>אנטיפטריס</b>. <abbr class=\"gab\" data-t=\"Midrasch Agada, ed. Buber, Wien 1894\">Midr Ag</abbr> II, 52 crmp. אפריון של קיסר; s. Buber zu <abbr class=\"gab\" data-t=\"Midrasch Proverbia (Mischle), ed. Buber, Wilna 1892\">Midr Prov</abbr>. <a class=\"dsrc\" data-sref=\"Proverbs 9:2\">IX, 2</a>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "IX, 2",
+     "Proverbs 9:2"
+    ]
+   ],
+   "abbr": {
+    "Midr Ag": "Midrasch Agada, ed. Buber, Wien 1894",
+    "Midr Prov": "Midrasch Proverbia (Mischle), ed. Buber, Wilna 1892"
+   },
+   "to_entry": [
+    "n0939"
+   ]
+  },
+  {
+   "id": "n6267",
+   "anchor": "anpulipis-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אנפוליפיס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6267p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אנפוליפיס</b> s. פיליפי.",
+     "html": "<b>אנפוליפיס</b> s. <a class=\"dref\" data-q=\"פיליפי\">פיליפי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "פיליפי",
+     "hom": [],
+     "to": [
+      "n4904"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6268",
+   "anchor": "anpritin-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אנפריטין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 11,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6268p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אנפריטין</b> [<i>ἐμπορεύθην tr.</i> Pijjut Schebuoth ארכין. Fraenkel briefl.] Das ist <i>ὑπηρέτης</i>.",
+     "html": "<b>אנפריטין</b> <span class=\"loew\">[</span><i><span class=\"loew\">ἐμπορεύθην tr.</span></i><span class=\"loew\"> Pijjut Schebuoth ארכין. </span><abbr class=\"gab\" data-t=\"Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886\"><span class=\"loew\">Fraenkel</span></abbr><span class=\"loew\"> briefl.]</span> Das ist <i>ὑπηρέτης</i>."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Fraenkel": "Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6269",
+   "anchor": "aspurq-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אספורק"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 16,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6269p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אספורק</b> <i>n. pr.</i> eines Ortes: ob gr.? bBk 94ᵃ oben; bTemura 30ᵇ; s. K. I, 195ᵇ.",
+     "html": "<b>אספורק</b> <i>n. pr.</i> eines Ortes: ob gr.? <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba kamma\">bBk</abbr> <a class=\"dsrc\" data-sref=\"Bava Kamma 94a\">94ᵃ</a> oben; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Temura\">bTemura</abbr> <a class=\"dsrc\" data-sref=\"Temurah 30b\">30ᵇ</a>; s. <abbr class=\"gab\" data-t=\"Kohut (Aruch completum)\">K</abbr>. I, 195ᵇ."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "94ᵃ",
+     "Bava Kamma 94a"
+    ],
+    [
+     "30ᵇ",
+     "Temurah 30b"
+    ]
+   ],
+   "abbr": {
+    "bBk": "Babylonischer Talmud, Traktat Baba kamma",
+    "bTemura": "Babylonischer Talmud, Traktat Temura",
+    "K": "Kohut (Aruch completum)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6270",
+   "anchor": "asthnis-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אסתניס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 35,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6270p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אסתניס</b> Trg Hiob VI, 7 Levita in Tischbi ausdrücklich אסט׳; Midr Ag Ex I, 11 zweim. ט [Kalla r X n. 21 אסת. MV 592₁₇. איתניסא Gitt 56ᵃ nicht von <i>ἀσθενής</i>, sondern zu נסיסא qv!]",
+     "html": "<b>אסתניס</b> <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Hiob <a class=\"dsrc\" data-sref=\"Job 6:7\">VI, 7</a> Levita in Tischbi ausdrücklich אסט׳; <abbr class=\"gab\" data-t=\"Midrasch Agada, ed. Buber, Wien 1894\">Midr Ag</abbr> Ex <a class=\"dsrc\" data-sref=\"Exodus 1:11\">I, 11</a> zweim. ט <span class=\"loew\">[Kalla </span><abbr class=\"gab\" data-t=\"rabba, Wilna 1880\"><span class=\"loew\">r</span></abbr><span class=\"loew\"> X n. 21 אסת. </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 592₁₇. איתניסא </span><abbr class=\"gab\" data-t=\"Traktat Gittin\"><span class=\"loew\">Gitt</span></abbr><span class=\"loew\"> 56ᵃ nicht von </span><i><span class=\"loew\">ἀσθενής</span></i><span class=\"loew\">, sondern zu נסיסא qv!]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "VI, 7",
+     "Job 6:7"
+    ],
+    [
+     "I, 11",
+     "Exodus 1:11"
+    ]
+   ],
+   "abbr": {
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Midr Ag": "Midrasch Agada, ed. Buber, Wien 1894",
+    "r": "rabba, Wilna 1880",
+    "MV": "Machzor Vitry, Berlin 1893–1896",
+    "Gitt": "Traktat Gittin"
+   },
+   "to_entry": [
+    "n1284"
+   ]
+  },
+  {
+   "id": "n6271",
+   "anchor": "apupsis-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אפופסיס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 18,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6271p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אפופסיס</b> Midr ha-gadol ms בראשית hat אפופסוסיא [Lekach tob Schemini p. 52 אפופסין.] — S. unten 451 פיפסון.",
+     "html": "<b>אפופסיס</b> Midr ha-gadol ms בראשית hat אפופסוסיא <span class=\"loew\">[Lekach tob Schemini p. 52 אפופסין.]</span> — S. unten 451 פיפסון."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n1320",
+    "n1321"
+   ]
+  },
+  {
+   "id": "n6272",
+   "anchor": "apimlitis-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אפימליטיס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 15,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6272p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אפימליטיס</b> [Conj. bei Cook 23. — RG zu Menach. פולמוטוס = ממונה, zu Bb: שוטר].",
+     "html": "<b>אפימליטיס</b> <span class=\"loew\">[Conj. bei </span><abbr class=\"gab\" data-t=\"Cook, A Glossary of Aramaic Inscriptions\"><span class=\"loew\">Cook</span></abbr><span class=\"loew\"> 23. — RG zu Menach. פולמוטוס = ממונה, zu Bb: שוטר]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Cook": "Cook, A Glossary of Aramaic Inscriptions"
+   },
+   "to_entry": [
+    "n1362"
+   ]
+  },
+  {
+   "id": "n6273",
+   "anchor": "apinltrpus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אפינלטרפוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6273p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אפינלטרפוס</b> s. בילסופיס.",
+     "html": "<b>אפינלטרפוס</b> s. <a class=\"dref\" data-q=\"בילסופיס\">בילסופיס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "בילסופיס",
+     "hom": [],
+     "to": [],
+     "how": "none"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6274",
+   "anchor": "apltisn-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אפלטיסן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6274p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אפלטיסן</b> s. אפוטני.",
+     "html": "<b>אפלטיסן</b> s. <a class=\"dref\" data-q=\"אפוטני\">אפוטני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אפוטני",
+     "hom": [],
+     "to": [
+      "n1298"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6275",
+   "anchor": "apspsbauth-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אפספסבאות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6275p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אפספסבאות</b> s. פרוזבטיא.",
+     "html": "<b>אפספסבאות</b> s. <a class=\"dref\" data-q=\"פרוזבטיא\">פרוזבטיא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "פרוזבטיא",
+     "hom": [],
+     "to": [
+      "n5220"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6276",
+   "anchor": "aqsilaliauun-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אקסילאליאוון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 11,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6276p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>אקסילאליאוון</b> [Nachmani Kitissa 76ᵈ₁₂ gr. אקסיליאוליאין lat. ליניואלואי arab. عود الطيّب.]",
+     "html": "<b>אקסילאליאוון</b> <span class=\"loew\">[Nachmani Kitissa 76ᵈ₁₂ gr. אקסיליאוליאין lat. ליניואלואי arab. عود الطيّب.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6277",
+   "anchor": "arkth-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "ארכת"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 39,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6277p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ארכת</b> (worauf s. v. אוריכות verwiesen ist) bJoma 10ᵃ für ארך (Gen X, 10) Ms. M, Agg. אוריכות (J-Laut § 255) = <i>Ὀρχόη</i> Stadt in Babylonien; ־ות Neubild. § 328. S. Krauss in Monatsschr. XXXIX, 58; ib. XLII, 152.",
+     "html": "<b>ארכת</b> (worauf s. v. אוריכות verwiesen ist) <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Joma\">bJoma</abbr> <a class=\"dsrc\" data-sref=\"Yoma 10a\">10ᵃ</a> für ארך (Gen <a class=\"dsrc\" data-sref=\"Genesis 10:10\">X, 10</a>) <abbr class=\"gab\" data-t=\"Handschrift (Manuskript)\">Ms.</abbr> M, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> אוריכות (J-Laut § 255) = <i>Ὀρχόη</i> Stadt in Babylonien; ־ות <abbr class=\"gab\" data-t=\"Neubildung\">Neubild.</abbr> § 328. S. Krauss in <abbr class=\"gab\" data-t=\"Monatsschrift für Geschichte und Wissenschaft des Judenthums\">Monatsschr</abbr>. XXXIX, 58; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> XLII, 152."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "10ᵃ",
+     "Yoma 10a"
+    ],
+    [
+     "X, 10",
+     "Genesis 10:10"
+    ]
+   ],
+   "abbr": {
+    "bJoma": "Babylonischer Talmud, Traktat Joma",
+    "Ms.": "Handschrift (Manuskript)",
+    "Agg.": "Ausgaben",
+    "Neubild.": "Neubildung",
+    "Monatsschr": "Monatsschrift für Geschichte und Wissenschaft des Judenthums",
+    "ib.": "ibidem (ebenda)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6278",
+   "anchor": "arnqi-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "ארנקי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 19,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6278p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>ארנקי</b> [<i>ἀρνακίς</i>, Bedeutung stimmt nicht. — Kalla r. II n. 54. MV 316₁₉.₂₃. 33₁₉ Tam 119₅]. jPea 15ᶜ₇₄ ארנקילים?",
+     "html": "<b>ארנקי</b> <span class=\"loew\">[</span><i><span class=\"loew\">ἀρνακίς</span></i><span class=\"loew\">, Bedeutung stimmt nicht. — Kalla </span><abbr class=\"gab\" data-t=\"rabba, Wilna 1880\"><span class=\"loew\">r</span></abbr><span class=\"loew\">. II n. 54. </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 316₁₉.₂₃. 33₁₉ </span><abbr class=\"gab\" data-t=\"Responsen des Rabbenu Tam, Berlin 1898\"><span class=\"loew\">Tam</span></abbr><span class=\"loew\"> 119₅]</span>. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Pea\">jPea</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Peah 1:1:20\">15ᶜ₇₄</a> ארנקילים?"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "15ᶜ₇₄",
+     "Jerusalem Talmud Peah 1:1:20"
+    ]
+   ],
+   "abbr": {
+    "r": "rabba, Wilna 1880",
+    "MV": "Machzor Vitry, Berlin 1893–1896",
+    "Tam": "Responsen des Rabbenu Tam, Berlin 1898",
+    "jPea": "Jerusalemer Talmud (Jeruschalmi), Traktat Pea"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6279",
+   "anchor": "athbtqa-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אתבטקא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 15,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6279p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אתבטקא</b> Midr ha-gadol ms Gen IV, 12 (bei K. Suppl. s. v. פיטקרי) s. אפסתקיתיה.",
+     "html": "<b>אתבטקא</b> Midr ha-gadol ms Gen <a class=\"dsrc\" data-sref=\"Genesis 4:12\">IV, 12</a> (bei K. Suppl. s. v. פיטקרי) s. <a class=\"dref\" data-q=\"אפסתקיתיה\">אפסתקיתיה</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אפסתקיתיה",
+     "hom": [],
+     "to": [
+      "n1430"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "IV, 12",
+     "Genesis 4:12"
+    ]
+   ],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6280",
+   "anchor": "athlitis-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "אתליטיס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 8,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6280p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>אתליטיס</b>. Ag Beresch c. 8, 3 crmp. אמתליטין.",
+     "html": "<b>אתליטיס</b>. Ag Beresch c. 8, 3 crmp. אמתליטין."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n1692"
+   ]
+  },
+  {
+   "id": "n6281",
+   "anchor": "buqilta-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "בוקילטא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6281p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>בוקילטא</b> <i>buccellatum</i> Zwieback s. unter קנובקא.",
+     "html": "<b>בוקילטא</b> <i>buccellatum</i> Zwieback s. unter קנובקא."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6282",
+   "anchor": "buriq-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "בוריק"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 9,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6282p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>בוריק</b>? TBerach VII (VI), 6 p. 16 Ms. Wien.",
+     "html": "<b>בוריק</b>? <abbr class=\"gab\" data-t=\"Tosefta, Traktat Berachoth\">TBerach</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Berakhot 7\">VII (VI), 6</a> p. 16 <abbr class=\"gab\" data-t=\"Handschrift (Manuskript)\">Ms.</abbr> Wien."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "VII (VI), 6",
+     "Tosefta Berakhot 7"
+    ]
+   ],
+   "abbr": {
+    "TBerach": "Tosefta, Traktat Berachoth",
+    "Ms.": "Handschrift (Manuskript)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6283",
+   "anchor": "burthida-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "בורתידא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 15,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6283p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>בורתידא</b>. Jalk ψ LXXXVII, (§ 838 f. 117ᶜ) בבליקטיקא ed. Ven. כל קרקיא s. לקטקה.",
+     "html": "<b>בורתידא</b>. <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> LXXXVII, (§ 838 f. 117ᶜ) בבליקטיקא ed. <abbr class=\"gab\" data-t=\"Venediger Ausgabe\">Ven.</abbr> כל קרקיא s. <a class=\"dref\" data-q=\"לקטקה\">לקטקה</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "לקטקה",
+     "hom": [],
+     "to": [
+      "n3676"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "ψ": "Psalm (Tehillim)",
+    "Ven.": "Venediger Ausgabe"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6284",
+   "anchor": "biuia-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "ביויא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 22,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6284p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>ביויא</b>. Auch in Syntipas Cod. München bei Cassel, Mischle Sindbad ³ S. 409 kommt <i>βυζάνειν</i> vor; Cassel stellt deutsch. <i>Busen</i> dazu. [??]",
+     "html": "<b>ביויא</b>. Auch in Syntipas <abbr class=\"gab\" data-t=\"Codex\">Cod.</abbr> München bei Cassel, Mischle Sindbad ³ S. 409 kommt <i>βυζάνειν</i> vor; Cassel stellt deutsch. <i>Busen</i> dazu. <abbr class=\"gab\" data-t=\"unwahrscheinliche Identification (Löw, „Abkürzungen“)\"><span class=\"loew\">[??]</span></abbr>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Cod.": "Codex",
+    "[??]": "unwahrscheinliche Identification (Löw, „Abkürzungen“)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6285",
+   "anchor": "binithum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "ביניתום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 14,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6285p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>ביניתום</b> [l ms, Wehizhir u. Alf.; Ms. M. בינותים, Ms. Alf. ביניתיים. Nicht <i>Ἀβίαντος</i>.]",
+     "html": "<b>ביניתום</b> <span class=\"loew\">[l ms, Wehizhir u. Alf.; </span><abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\"><span class=\"loew\">Ms. M.</span></abbr><span class=\"loew\"> בינותים, </span><abbr class=\"gab\" data-t=\"Handschrift (Manuskript)\"><span class=\"loew\">Ms.</span></abbr><span class=\"loew\"> Alf. ביניתיים. Nicht </span><i><span class=\"loew\">Ἀβίαντος</span></i><span class=\"loew\">.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Ms. M.": "Handschrift München (s. D. S.)",
+    "Ms.": "Handschrift (Manuskript)"
+   },
+   "to_entry": [
+    "n1858"
+   ]
+  },
+  {
+   "id": "n6286",
+   "anchor": "bithum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "ביתום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 15,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6286p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>ביתום</b> [Sopher. III, 4 = MV 691₂]. Gen r 84, 18 ר' יהושע בן ב.",
+     "html": "<b>ביתום</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Traktat Sopherim\"><span class=\"loew\">Sopher</span></abbr><span class=\"loew\">. III, 4 = </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 691₂]</span>. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 84\">84, 18</a> ר' יהושע בן ב."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "84, 18",
+     "Bereshit Rabbah 84"
+    ]
+   ],
+   "abbr": {
+    "Sopher": "Traktat Sopherim",
+    "MV": "Machzor Vitry, Berlin 1893–1896",
+    "Gen r": "Genesis rabba (Midrasch Rabba)"
+   },
+   "to_entry": [
+    "n1879"
+   ]
+  },
+  {
+   "id": "n6287",
+   "anchor": "bsilium-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "בסיליום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 13,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6287p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>בסיליום</b>. Gen r c. 8, 9 [tr] auch Ms. Adler בסילוגום mit ג.",
+     "html": "<b>בסיליום</b>. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 8\">8, 9</a> <span class=\"loew\">[tr]</span> auch <abbr class=\"gab\" data-t=\"Ms. Adler: Handschrift aus Persien, Eigenthum des Herrn Elkan Adler in London, enthält ליקוטין zu den Rabboth\">Ms. Adler</abbr> בסילוגום mit ג."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "8, 9",
+     "Bereshit Rabbah 8"
+    ]
+   ],
+   "abbr": {
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Ms. Adler": "Ms. Adler: Handschrift aus Persien, Eigenthum des Herrn Elkan Adler in London, enthält ליקוטין zu den Rabboth"
+   },
+   "to_entry": [
+    "n1975"
+   ]
+  },
+  {
+   "id": "n6288",
+   "anchor": "bsim-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "בסים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 11,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6288p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>בסים</b> [MV 88₅. Abulw. WB 215 Bacher]. בססא nab. Cook 31.",
+     "html": "<b>בסים</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 88₅. Abulw. WB 215 Bacher]</span>. בססא nab. <abbr class=\"gab\" data-t=\"Cook, A Glossary of Aramaic Inscriptions\">Cook</abbr> 31."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "MV": "Machzor Vitry, Berlin 1893–1896",
+    "Cook": "Cook, A Glossary of Aramaic Inscriptions"
+   },
+   "to_entry": [
+    "n1977"
+   ]
+  },
+  {
+   "id": "n6289",
+   "anchor": "bqilum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "בקילום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 2,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6289p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>בקילום</b> [Falsch].",
+     "html": "<b>בקילום</b> <span class=\"loew\">[Falsch]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n1989"
+   ]
+  },
+  {
+   "id": "n6290",
+   "anchor": "bqlm-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "בקלם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 11,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6290p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>בקלם</b> [cod A בוקלסה, edd. א־, Ar. LA auch בוקלסה. Theodor.]",
+     "html": "<b>בקלם</b> <span class=\"loew\">[cod A בוקלסה, edd. א־, </span><abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\"><span class=\"loew\">Ar</span></abbr><span class=\"loew\">. LA auch בוקלסה. </span><abbr class=\"gab\" data-t=\"Theodor, in Monatsschrift XXXIX\"><span class=\"loew\">Theodor</span></abbr><span class=\"loew\">.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Theodor": "Theodor, in Monatsschrift XXXIX"
+   },
+   "to_entry": [
+    "n1991"
+   ]
+  },
+  {
+   "id": "n6291",
+   "anchor": "gurgum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "גורגום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 21,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6291p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>גורגום</b>. [Klotz (Berlin 1891, Heft 1) hat גודגיום, ms Provence: גודגום, ms Epstein richtig: גורגיום. Klotz in der Uebers. irrig: Godgīos.]",
+     "html": "<b>גורגום</b>. <span class=\"loew\">[Klotz (Berlin 1891, Heft 1) hat גודגיום, ms Provence: גודגום, ms Epstein richtig: גורגיום. Klotz in der Uebers. irrig: Godgīos.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n2074"
+   ]
+  },
+  {
+   "id": "n6292",
+   "anchor": "giuus-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "גיווס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 9,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6292p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>גיווס</b>. Midr Agada Gen XV, 10 גסקלנם mit נ.",
+     "html": "<b>גיווס</b>. Midr Agada Gen <a class=\"dsrc\" data-sref=\"Genesis 15:10\">XV, 10</a> גסקלנם mit נ."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XV, 10",
+     "Genesis 15:10"
+    ]
+   ],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6293",
+   "anchor": "gnimum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "גנימום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 25,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6293p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>גנימום</b> [MV 333₁₃ 342₂₃ aus Threni r.] Lies גנומם pl. acc. von γνώμη = Kennzeichen (לשון פרסי ist viell. wegen der Censur für רומי gesetzt).",
+     "html": "<b>גנימום</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 333₁₃ 342₂₃ aus Threni r.]</span> Lies גנומם pl. acc. von γνώμη = Kennzeichen (לשון פרסי ist viell. wegen der Censur für רומי gesetzt)."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "MV": "Machzor Vitry, Berlin 1893–1896"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6294",
+   "anchor": "gnisa-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "גניסא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 15,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6294p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>גניסא</b> palm. Cook 37. [מתגנסין MV 330₁₉ aus Gen r. — ناجنس ignobilis PSm 2259.]",
+     "html": "<b>גניסא</b> palm. <abbr class=\"gab\" data-t=\"Cook, A Glossary of Aramaic Inscriptions\">Cook</abbr> 37. <span class=\"loew\">[מתגנסין </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 330₁₉ aus </span><abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\"><span class=\"loew\">Gen r</span></abbr><span class=\"loew\">. — ناجنس ignobilis </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 2259.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Cook": "Cook, A Glossary of Aramaic Inscriptions",
+    "MV": "Machzor Vitry, Berlin 1893–1896",
+    "Gen r": "Genesis rabba (Midrasch Rabba)",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X"
+   },
+   "to_entry": [
+    "n2189-19"
+   ]
+  },
+  {
+   "id": "n6295",
+   "anchor": "gstra-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "גסטרא"
+   ],
+   "hom": "I",
+   "page": null,
+   "words": 5,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6295p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>גסטרא</b> I [ג' RTam 186.]",
+     "html": "<b>גסטרא</b> I <span class=\"loew\">[ג' RTam 186.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n2189-24"
+   ]
+  },
+  {
+   "id": "n6296",
+   "anchor": "gstra-add-2",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "גסטרא"
+   ],
+   "hom": "III",
+   "page": null,
+   "words": 5,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6296p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>גסטרא</b> III [Soph. 632 κάστρον].",
+     "html": "<b>גסטרא</b> III <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888\"><span class=\"loew\">Soph</span></abbr><span class=\"loew\">. 632 κάστρον]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Soph": "Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888"
+   },
+   "to_entry": [
+    "n2189-26"
+   ]
+  },
+  {
+   "id": "n6297",
+   "anchor": "dukum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דוכום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 71,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6297p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דוכום</b>. Levita im Tischbi: „Es wundert mich, dass wir דְכום mit dageschirtem כ lesen.“ Aber „gr. Wr. [sind] den Erweichungs- u Verhärtungsregeln nicht unterworfen“ (§ 47). Vgl. selbst ܐܦܣܣ bei Nöldeke Syr. Gramm. § 177 B 1. u. 2. Aufl. Später sogar häufig mit ק geschrieben, so im Ms. Adler u. Elia Kapsali bei Lattes p. 67 דוקסים. Dies auch gegen J. Löw zu דפוס (obzwar Levita hier <i>dĕφuŝ</i> schreibt.) [!!]",
+     "html": "<b>דוכום</b>. Levita im Tischbi: „Es wundert mich, dass wir דְכום mit dageschirtem כ lesen.“ Aber „gr. Wr. <span class=\"loew\">[sind]</span> den Erweichungs- u Verhärtungsregeln nicht unterworfen“ (§ 47). <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> selbst ܐܦܣܣ bei Nöldeke <abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> Gramm. § 177 B 1. u. 2. Aufl. Später sogar häufig mit ק geschrieben, so im <abbr class=\"gab\" data-t=\"Ms. Adler: Handschrift aus Persien, Eigenthum des Herrn Elkan Adler in London, enthält ליקוטין zu den Rabboth\">Ms. Adler</abbr> u. Elia Kapsali bei <abbr class=\"gab\" data-t=\"Lattes (s. Einleitung p. XLI)\">Lattes</abbr> p. 67 דוקסים. Dies auch gegen J. Löw zu דפוס (obzwar Levita hier <i>dĕφuŝ</i> schreibt.) <span class=\"loew\">[!!]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Vgl.": "vergleiche",
+    "Syr.": "syrisch",
+    "Ms. Adler": "Ms. Adler: Handschrift aus Persien, Eigenthum des Herrn Elkan Adler in London, enthält ליקוטין zu den Rabboth",
+    "Lattes": "Lattes (s. Einleitung p. XLI)"
+   },
+   "to_entry": [
+    "n2265"
+   ]
+  },
+  {
+   "id": "n6298",
+   "anchor": "dulm-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דולם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 13,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6298p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דולם</b>. [דלים MV 333₁₇ 342₂₄. Lekach tob Kitissa 30, 23 רולם. Bondi 57.]",
+     "html": "<b>דולם</b>. <span class=\"loew\">[דלים </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 333₁₇ 342₂₄. Lekach tob Kitissa 30, 23 רולם. </span><abbr class=\"gab\" data-t=\"Bondi, Or Esther, Dessau 1812 (s. Einl. p. XL)\"><span class=\"loew\">Bondi</span></abbr><span class=\"loew\"> 57.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "MV": "Machzor Vitry, Berlin 1893–1896",
+    "Bondi": "Bondi, Or Esther, Dessau 1812 (s. Einl. p. XL)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6299",
+   "anchor": "dupnh-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דופנה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 11,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6299p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>דופנה</b> Likkutim ed. Grünhut III, 11 (ד' של אנטוכיא) s. דפני.",
+     "html": "<b>דופנה</b> Likkutim ed. Grünhut III, 11 (ד' של אנטוכיא) s. <a class=\"dref\" data-q=\"דפני\">דפני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דפני",
+     "hom": [],
+     "to": [
+      "n2519"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6300",
+   "anchor": "dimum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דימום"
+   ],
+   "hom": "I",
+   "page": null,
+   "words": 11,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6300p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דימום</b> I [Kidd 63ᵃ conj. Lewy Spuren 86 n. 36 כמימום].",
+     "html": "<b>דימום</b> I <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Traktat Kidduschin\"><span class=\"loew\">Kidd</span></abbr><span class=\"loew\"> 63ᵃ conj. </span><abbr class=\"gab\" data-t=\"Lewy, H., Die semitischen Fremdwörter im Griechischen, Berlin 1895\"><span class=\"loew\">Lewy</span></abbr><span class=\"loew\"> Spuren 86 n. 36 כמימום]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Kidd": "Traktat Kidduschin",
+    "Lewy": "Lewy, H., Die semitischen Fremdwörter im Griechischen, Berlin 1895"
+   },
+   "to_entry": [
+    "n2420"
+   ]
+  },
+  {
+   "id": "n6301",
+   "anchor": "dimum-add-2",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דימום"
+   ],
+   "hom": "II",
+   "page": null,
+   "words": 12,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6301p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דימום</b> II [ist δίδυμος ganz verfehlt. Das kann nur ein Ortsname sein.]",
+     "html": "<b>דימום</b> II <span class=\"loew\">[ist δίδυμος ganz verfehlt. Das kann nur ein Ortsname sein.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n2421"
+   ]
+  },
+  {
+   "id": "n6302",
+   "anchor": "dimum-add-3",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דימום"
+   ],
+   "hom": "III",
+   "page": null,
+   "words": 12,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6302p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דימום</b> III [Gen r 79, 6 haben codd AP u. Ar. דימים!]",
+     "html": "<b>דימום</b> III <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\"><span class=\"loew\">Gen r</span></abbr><span class=\"loew\"> </span><a class=\"dsrc\" data-sref=\"Bereshit Rabbah 79\"><span class=\"loew\">79, 6</span></a><span class=\"loew\"> haben codd AP u. </span><abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\"><span class=\"loew\">Ar</span></abbr><span class=\"loew\">. דימים!]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "79, 6",
+     "Bereshit Rabbah 79"
+    ]
+   ],
+   "abbr": {
+    "Gen r": "Genesis rabba (Midrasch Rabba)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)"
+   },
+   "to_entry": [
+    "n2422"
+   ]
+  },
+  {
+   "id": "n6303",
+   "anchor": "dinmim-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דינמים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 10,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6303p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דינמים</b>: [דינמיט MV 321₃ 337₂₃. דינמום (דימום) 321₉] דימוט 327₂₅.",
+     "html": "<b>דינמים</b>: <span class=\"loew\">[דינמיט </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 321₃ 337₂₃. דינמום (דימום) 321₉]</span> דימוט 327₂₅."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "MV": "Machzor Vitry, Berlin 1893–1896"
+   },
+   "to_entry": [
+    "n2435"
+   ]
+  },
+  {
+   "id": "n6304",
+   "anchor": "disqim-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דיסקים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 12,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6304p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דיסקים</b> [Gen r 34, 9 די' cod A E, ed. V, J.]",
+     "html": "<b>דיסקים</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\"><span class=\"loew\">Gen r</span></abbr><span class=\"loew\"> </span><a class=\"dsrc\" data-sref=\"Bereshit Rabbah 34\"><span class=\"loew\">34, 9</span></a><span class=\"loew\"> די' cod A E, ed. V, J.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "34, 9",
+     "Bereshit Rabbah 34"
+    ]
+   ],
+   "abbr": {
+    "Gen r": "Genesis rabba (Midrasch Rabba)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6305",
+   "anchor": "diqrtum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דיקרטום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 17,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6305p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דיקרטום</b> Gen r 19, 1 ms. Adler דקרטום [cod A u. Ar. דיקרטים, P דקרטום, J¹ דיקרטום].",
+     "html": "<b>דיקרטום</b> <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 19\">19, 1</a> ms. Adler דקרטום <span class=\"loew\">[cod A u. </span><abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\"><span class=\"loew\">Ar</span></abbr><span class=\"loew\">. דיקרטים, P דקרטום, J¹ דיקרטום]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "19, 1",
+     "Bereshit Rabbah 19"
+    ]
+   ],
+   "abbr": {
+    "Gen r": "Genesis rabba (Midrasch Rabba)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)"
+   },
+   "to_entry": [
+    "n2481"
+   ]
+  },
+  {
+   "id": "n6306",
+   "anchor": "dmtiinum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דמטיינום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6306p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דמטיינום</b> [Neubauer Chron. I, 195 דמיטיאנום.]",
+     "html": "<b>דמטיינום</b> <span class=\"loew\">[Neubauer Chron. I, 195 דמיטיאנום.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n2504"
+   ]
+  },
+  {
+   "id": "n6307",
+   "anchor": "dmitrum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דמיטרום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6307p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>דמיטרום</b> s. פנפום.",
+     "html": "<b>דמיטרום</b> s. <a class=\"dref\" data-q=\"פנפום\">פנפום</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "פנפום",
+     "hom": [],
+     "to": [
+      "n5091"
+     ],
+     "how": "ס read as ם"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6308",
+   "anchor": "drumilum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "דרומילום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6308p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>דרומילום</b> [cod. A u. Ar. דרומלים.]",
+     "html": "<b>דרומילום</b> <span class=\"loew\">[cod. A u. </span><abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\"><span class=\"loew\">Ar</span></abbr><span class=\"loew\">. דרומלים.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)"
+   },
+   "to_entry": [
+    "n2540"
+   ]
+  },
+  {
+   "id": "n6309",
+   "anchor": "hdrniqum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "הדרניקום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 161,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6309p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>הדרניקום</b>. Es muss zugegeben werden, dass kein fertiges gr. Wort sich damit deckt. Ich schlage folgende Erkl. vor: <i>Herodes</i> wird bei Lagarde, On. sacr.¹ 176, 44 p. 205 erklärt: δερμάτινος ἐπίδοξος, 191, 63 p. 217 δέρματος δόξα, lat. 64, 17 p. 97 pelliceus gloriosus, 69, 3 p. 102 pellis gloria. Also steckt in Ἡρώδης der Begriff <i>Haut</i>; ἦρ, ἦρος = ἔαρ Blut s. Et. M. 165, 43; 437, 56; Ahrens Dial. II, 152. Einen Menschen von besonders <i>glänzender</i> Hautfarbe konnte man nach Herodes einen *Ἡρωδιανικός (vgl. Ἡρωδιακός, Ἡρωδιανός) nennen; lies הרדניקום (ר u. ד wechseln den Platz: ארדבלים für אדרבלים etc.). Aruch hat הגיחור והלווקן והברדניקום, also in der That neben λευκόν, wie von J. Löw oben S. 222 Z. 21 gefordert wird. Eigentlich sollte es ההרדניקום lauten (wie Aruch’s הב'), nur vermeiden die Agg. theils das eine, theils beide ה. [Ganz verfehlt, denn Onomasticon meint עור, wie jeder auf den ersten Blick sehen wird, der die Etymologien des Onom. kennt.]",
+     "html": "<b>הדרניקום</b>. Es muss zugegeben werden, dass kein fertiges gr. Wort sich damit deckt. Ich schlage folgende <abbr class=\"gab\" data-t=\"Erklärung\">Erkl.</abbr> vor: <i>Herodes</i> wird bei Lagarde, On. sacr.¹ 176, 44 p. 205 erklärt: δερμάτινος ἐπίδοξος, 191, 63 p. 217 δέρματος δόξα, lat. 64, 17 p. 97 pelliceus gloriosus, 69, 3 p. 102 pellis gloria. Also steckt in Ἡρώδης der Begriff <i>Haut</i>; ἦρ, ἦρος = ἔαρ Blut s. Et. M. 165, 43; 437, 56; Ahrens Dial. II, 152. Einen Menschen von besonders <i>glänzender</i> Hautfarbe konnte man nach Herodes einen *Ἡρωδιανικός (<abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> Ἡρωδιακός, Ἡρωδιανός) nennen; lies הרדניקום (ר u. ד wechseln den Platz: ארדבלים für אדרבלים etc.). <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr> hat הגיחור והלווקן והברדניקום, also in der That neben λευκόν, wie von J. Löw oben S. 222 Z. 21 gefordert wird. Eigentlich sollte es ההרדניקום lauten (wie <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr>’s הב'), nur vermeiden die <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> theils das eine, theils beide ה. <span class=\"loew\">[Ganz verfehlt, denn Onomasticon meint עור, wie jeder auf den ersten Blick sehen wird, der die Etymologien des Onom. kennt.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Erkl.": "Erklärung",
+    "vgl.": "vergleiche",
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Agg.": "Ausgaben"
+   },
+   "to_entry": [
+    "n2579"
+   ]
+  },
+  {
+   "id": "n6310",
+   "anchor": "hundqm-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "הונדקם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 55,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6310p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>הונדקם</b> [= חידקא = חרקא folgt auch daraus, dass für חרקא Derech E. zuta c. 1 in Cod. Bodl. 120 הוי רקה steht (Steinschneider-Festschrift S. 74) l. הונדקה. Das. Nr. 380 חרקה:] Vgl. auch M. Zs. Szemle XV, 145; XVI, 169. [Hechaluz IX, 57. חידקא Tam 85 n. 14. 209 Nr. 14. Vgl. ܚܪܩܐ אנטובין.]",
+     "html": "<b>הונדקם</b> <span class=\"loew\">[= חידקא = חרקא folgt auch daraus, dass für חרקא Derech E. zuta c. 1 in </span><abbr class=\"gab\" data-t=\"Codex\"><span class=\"loew\">Cod.</span></abbr><span class=\"loew\"> Bodl. 120 הוי רקה steht (Steinschneider-Festschrift S. 74) l. הונדקה. Das. Nr. 380 חרקה:]</span> <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> auch M. Zs. Szemle XV, 145; XVI, 169. <span class=\"loew\">[Hechaluz IX, 57. חידקא </span><abbr class=\"gab\" data-t=\"Responsen des Rabbenu Tam, Berlin 1898\"><span class=\"loew\">Tam</span></abbr><span class=\"loew\"> 85 n. 14. 209 Nr. 14. </span><abbr class=\"gab\" data-t=\"vergleiche\"><span class=\"loew\">Vgl.</span></abbr><span class=\"loew\"> ܚܪܩܐ אנטובין.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Cod.": "Codex",
+    "Vgl.": "vergleiche",
+    "Tam": "Responsen des Rabbenu Tam, Berlin 1898"
+   },
+   "to_entry": [
+    "n2598"
+   ]
+  },
+  {
+   "id": "n6311",
+   "anchor": "hmirm-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "המירם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 13,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6311p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>המירם</b> [S. מירם oben 338]. Mischle Sindbad³ ed. Cassel Z. 43 עמור geschrieben.",
+     "html": "<b>המירם</b> <span class=\"loew\">[S. מירם oben 338]</span>. Mischle Sindbad³ ed. Cassel Z. 43 עמור geschrieben."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n2669"
+   ]
+  },
+  {
+   "id": "n6312",
+   "anchor": "uisht-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "וישט"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 11,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6312p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>וישט</b> [gegen die Umbild. aus ἱστός verwahrt sich Fraenkel mit Recht.]",
+     "html": "<b>וישט</b> <span class=\"loew\">[gegen die Umbild. aus ἱστός verwahrt sich </span><abbr class=\"gab\" data-t=\"Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886\"><span class=\"loew\">Fraenkel</span></abbr><span class=\"loew\"> mit Recht.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Fraenkel": "Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6313",
+   "anchor": "chuggum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "חוגגום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6313p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>חוגגום</b> ἀγωγός [Brüll Fremdspr. Red. 20.]",
+     "html": "<b>חוגגום</b> ἀγωγός <span class=\"loew\">[Brüll Fremdspr. Red. 20.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n2851"
+   ]
+  },
+  {
+   "id": "n6314",
+   "anchor": "chumm-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "חומם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6314p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>חומם</b> [Fraenkel ZDMG LII, 296 ὠμοσάβανον?]",
+     "html": "<b>חומם</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886\"><span class=\"loew\">Fraenkel</span></abbr><span class=\"loew\"> </span><abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\"><span class=\"loew\">ZDMG</span></abbr><span class=\"loew\"> LII, 296 ὠμοσάβανον?]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Fraenkel": "Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886",
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft"
+   },
+   "to_entry": [
+    "n2859"
+   ]
+  },
+  {
+   "id": "n6315",
+   "anchor": "chbinai-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "חבינאי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 12,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6315p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>חבינאי</b> [Sifra Schemini 49ᵈ₁₁ zu l. mit RAbD u. Nachmani für חנינא.]",
+     "html": "<b>חבינאי</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\"><span class=\"loew\">Sifra</span></abbr><span class=\"loew\"> Schemini 49ᵈ₁₁ zu l. mit RAbD u. Nachmani für חנינא.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Sifra": "Sifre / Sifra (halachischer Midrasch)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6316",
+   "anchor": "chrsum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "חרסום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6316p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>חרסום</b> [REJ XXXVI, 198.]",
+     "html": "<b>חרסום</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\"><span class=\"loew\">REJ</span></abbr><span class=\"loew\"> XXXVI, 198.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "REJ": "Revue des Études Juives, Paris"
+   },
+   "to_entry": [
+    "n2908"
+   ]
+  },
+  {
+   "id": "n6317",
+   "anchor": "turnum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "טורנום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6317p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>טורנום</b> [Vgl. תרונתק.]",
+     "html": "<b>טורנום</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"vergleiche\"><span class=\"loew\">Vgl.</span></abbr><span class=\"loew\"> תרונתק.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Vgl.": "vergleiche"
+   },
+   "to_entry": [
+    "n2973",
+    "n2974"
+   ]
+  },
+  {
+   "id": "n6318",
+   "anchor": "tibiriaum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "טיביריאום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6318p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>טיביריאום</b> palmyr. טברים Cook 57.",
+     "html": "<b>טיביריאום</b> palmyr. טברים <abbr class=\"gab\" data-t=\"Cook, A Glossary of Aramaic Inscriptions\">Cook</abbr> 57."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Cook": "Cook, A Glossary of Aramaic Inscriptions"
+   },
+   "to_entry": [
+    "n2996"
+   ]
+  },
+  {
+   "id": "n6319",
+   "anchor": "titpa-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "טיטפא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 31,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6319p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>טיטפא</b>. ט' פליפלי Bote Midraschoth I, 25 etwa טיטראפלא *τετραπλῆ (vgl. ἑξαπλῆ) vierfach (von einem Engel, der den Gottesnamen trägt.) Vgl. ib. 30. 31 טוטרסי&quot;י etwa τέτταρες = τέσσαρες = vier.",
+     "html": "<b>טיטפא</b>. ט' פליפלי <abbr class=\"gab\" data-t=\"Bote Midraschoth I–IV, Jerusalem 1893–1897\">Bote Midraschoth</abbr> I, 25 etwa טיטראפלא *τετραπλῆ (<abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> ἑξαπλῆ) vierfach (von einem Engel, der den Gottesnamen trägt.) <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 30. 31 טוטרסי&quot;י etwa τέτταρες = τέσσαρες = vier."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Bote Midraschoth": "Bote Midraschoth I–IV, Jerusalem 1893–1897",
+    "vgl.": "vergleiche",
+    "Vgl.": "vergleiche",
+    "ib.": "ibidem (ebenda)"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6320",
+   "anchor": "tpri-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "טפרי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 8,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6320p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>טפרי</b> [<i>n. pr.</i>, REJ XVIII, 163] S. תפראי.",
+     "html": "<b>טפרי</b> <span class=\"loew\">[</span><i><span class=\"loew\">n. pr.</span></i><span class=\"loew\">, </span><abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\"><span class=\"loew\">REJ</span></abbr><span class=\"loew\"> XVIII, 163]</span> S. תפראי."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "REJ": "Revue des Études Juives, Paris"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6321",
+   "anchor": "trgun-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "טרגון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 11,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6321p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>טרגון</b> ein Engel (Bote Midraschoth I, 24) viell. = טריגון I.",
+     "html": "<b>טרגון</b> ein Engel (<abbr class=\"gab\" data-t=\"Bote Midraschoth I–IV, Jerusalem 1893–1897\">Bote Midraschoth</abbr> I, 24) viell. = טריגון I."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Bote Midraschoth": "Bote Midraschoth I–IV, Jerusalem 1893–1897"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6322",
+   "anchor": "triinum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "טריינום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 11,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6322p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>טריינום</b>. [„Verschmelzung“ etc. zu streichen.] Likkutim ed. Grünh. III, 17 טרוגיאנום.",
+     "html": "<b>טריינום</b>. <span class=\"loew\">[„Verschmelzung“ etc. zu streichen.]</span> Likkutim ed. Grünh. III, 17 טרוגיאנום."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {},
+   "to_entry": [
+    "n3144"
+   ]
+  },
+  {
+   "id": "n6323",
+   "anchor": "inim-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "ינים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 15,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6323p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ינים</b>. In ס' הישר Bileams Söhne אלינים u. רכטרום (l. ימברים). Steinscheider ZDMG IV, 150.",
+     "html": "<b>ינים</b>. In ס' הישר Bileams Söhne אלינים u. רכטרום (l. ימברים). Steinscheider <abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\">ZDMG</abbr> IV, 150."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft"
+   },
+   "to_entry": [
+    "n3245"
+   ]
+  },
+  {
+   "id": "n6324",
+   "anchor": "lbzbz-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "לבזבז"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 118,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6324p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>לבזבז</b> [Ich zweifle mit Krengel 7 an der Identification mit λαβίς. Für die Lesarten: Vocalis. לִיזְבֵּין Maim. Kel II, 7 Drnbg, ליזביז Maim Ukz II, 11 (auch aus T so citirt), Kel VIII, 9. XXV, 2. Mikw IV, 2. jPes 27ᵇ₂₇ T 571₆ (so l.) 588₃₅ 589₁ 688₂₃ pl. ליזביזין 587₆ (LA לישביזין) Maim Kel XVIII, 1, .— ליזבז T 576₂₂ 588₃₃₋₃₇ 589₃ 610₅.₁₈ (= RŠ) לזביז Haj (Maim. im Text, Haj im Comm. Kel II, 3) XXVII, 1, XXX, 1. לזבז Haj Kel II, 3 Text, Maim Kel XIX, 9 Text. — ליזויז Lowe bei Krengel (Lowe auch: לזויז, לזוזיז, לזוויז pl. ליזווזין). — לבזביז hat <i>b</i> und meist auch RŠimš.; jedenfalls ist es am schlechtesten bezeugt.]",
+     "html": "<b>לבזבז</b> <span class=\"loew\">[Ich zweifle mit </span><abbr class=\"gab\" data-t=\"Krengel, Das Hausgerät in der Mišnah I, 1898\"><span class=\"loew\">Krengel</span></abbr><span class=\"loew\"> 7 an der Identification mit λαβίς. Für die Lesarten: Vocalis. לִיזְבֵּין </span><abbr class=\"gab\" data-t=\"Maimonides\"><span class=\"loew\">Maim.</span></abbr><span class=\"loew\"> Kel II, 7 Drnbg, ליזביז Maim Ukz II, 11 (auch aus T so citirt), </span><a class=\"dsrc\" data-sref=\"Mishnah Kelim 8:9\"><span class=\"loew\">Kel VIII, 9</span></a><span class=\"loew\">. XXV, 2. Mikw IV, 2. </span><abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Pesachim\"><span class=\"loew\">jPes</span></abbr><span class=\"loew\"> </span><a class=\"dsrc\" data-sref=\"Jerusalem Talmud Pesachim 1:1:7\"><span class=\"loew\">27ᵇ₂₇</span></a><span class=\"loew\"> T 571₆ (so l.) 588₃₅ 589₁ 688₂₃ pl. ליזביזין 587₆ (LA לישביזין) Maim Kel XVIII, 1, .— ליזבז T 576₂₂ 588₃₃₋₃₇ 589₃ 610₅.₁₈ (= RŠ) לזביז Haj (</span><abbr class=\"gab\" data-t=\"Maimonides\"><span class=\"loew\">Maim.</span></abbr><span class=\"loew\"> im Text, Haj im Comm. </span><a class=\"dsrc\" data-sref=\"Mishnah Kelim 2:3\"><span class=\"loew\">Kel II, 3</span></a><span class=\"loew\">) XXVII, 1, XXX, 1. לזבז Haj </span><a class=\"dsrc\" data-sref=\"Mishnah Kelim 2:3\"><span class=\"loew\">Kel II, 3</span></a><span class=\"loew\"> Text, Maim Kel XIX, 9 Text. — ליזויז </span><abbr class=\"gab\" data-t=\"Lowe, The Mishna, Cambridge 1883\"><span class=\"loew\">Lowe</span></abbr><span class=\"loew\"> bei </span><abbr class=\"gab\" data-t=\"Krengel, Das Hausgerät in der Mišnah I, 1898\"><span class=\"loew\">Krengel</span></abbr><span class=\"loew\"> (</span><abbr class=\"gab\" data-t=\"Lowe, The Mishna, Cambridge 1883\"><span class=\"loew\">Lowe</span></abbr><span class=\"loew\"> auch: לזויז, לזוזיז, לזוויז pl. ליזווזין). — לבזביז hat </span><i><span class=\"loew\">b</span></i><span class=\"loew\"> und meist auch RŠimš.; jedenfalls ist es am schlechtesten bezeugt.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "Kel VIII, 9",
+     "Mishnah Kelim 8:9"
+    ],
+    [
+     "27ᵇ₂₇",
+     "Jerusalem Talmud Pesachim 1:1:7"
+    ],
+    [
+     "Kel II, 3",
+     "Mishnah Kelim 2:3"
+    ],
+    [
+     "Kel II, 3",
+     "Mishnah Kelim 2:3"
+    ]
+   ],
+   "abbr": {
+    "Krengel": "Krengel, Das Hausgerät in der Mišnah I, 1898",
+    "Maim.": "Maimonides",
+    "jPes": "Jerusalemer Talmud (Jeruschalmi), Traktat Pesachim",
+    "Lowe": "Lowe, The Mishna, Cambridge 1883"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6325",
+   "anchor": "luqum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "לוקום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6325p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>לוקום</b> [MV 320₃₀.] Cook sv: Lucius.",
+     "html": "<b>לוקום</b> <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 320₃₀.]</span> <abbr class=\"gab\" data-t=\"Cook, A Glossary of Aramaic Inscriptions\">Cook</abbr> sv: Lucius."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "MV": "Machzor Vitry, Berlin 1893–1896",
+    "Cook": "Cook, A Glossary of Aramaic Inscriptions"
+   },
+   "to_entry": [
+    "n3584"
+   ]
+  },
+  {
+   "id": "n6326",
+   "anchor": "lipqush-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "ליפקוש"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 12,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6326p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ליפקוש</b> ein Engel Bote Midraschoth I, 24 l. פילקוש = φύλαξ Wächter.",
+     "html": "<b>ליפקוש</b> ein Engel <abbr class=\"gab\" data-t=\"Bote Midraschoth I–IV, Jerusalem 1893–1897\">Bote Midraschoth</abbr> I, 24 l. פילקוש = φύλαξ Wächter."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Bote Midraschoth": "Bote Midraschoth I–IV, Jerusalem 1893–1897"
+   },
+   "to_entry": []
+  },
+  {
+   "id": "n6327",
+   "anchor": "maum-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "מאום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6327p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>מאום</b> jAz 44ᵈ₄₅ s. אמאום.",
+     "html": "<b>מאום</b> <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 5:1:8\">44ᵈ₄₅</a> s. <a class=\"dref\" data-q=\"אמאום\">אמאום</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אמאום",
+     "hom": [],
+     "to": [
+      "n0796"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "44ᵈ₄₅",
+     "Jerusalem Talmud Avodah Zarah 5:1:8"
+    ]
+   ],
+   "abbr": {
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara"
+   },
+   "to_entry": [
+    "n3684"
+   ]
+  },
+  {
+   "id": "n6328",
+   "anchor": "qiplauth-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "קיפלאות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6328p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>קיפלאות</b> s. כפלאות.",
+     "html": "<b>קיפלאות</b> s. <a class=\"dref\" data-q=\"כפלאות\">כפלאות</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "כפלאות",
+     "hom": [],
+     "to": [
+      "n3414"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {},
+   "to_entry": []
+  },
+  {
+   "id": "n6329",
+   "anchor": "qlmuzmsia-add",
+   "kind": "addendum",
+   "sign": "",
+   "heads": [
+    "קלמוזמסיא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 113,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6329p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>קלמוזמסיא</b>. Thatsächlich aber <i>zwei</i> Wörter, u. zwar קולמז (so mit ז, s. Lagarde, Proph. Chald. p. XXVII) + מסיא; ed. Basel קלמסמסיא (RDK z. St. קול משמשאי, womit jSabb 8ᵃ₆₀ קרקישיא zu vergleichen, lies קל[מס] מוסיא — מס wegen מוס ausgefallen —). Nun ist קולמז (oben S. 506ᵇ aus Trg Jerem VIII, 8 ed. Lag., ed. Basel auch hier קולמס) ganz deutlich κάλαμος, welches W. jede Art hohles Behältniss bedeuten kann; מסיא aber wäre μαζίον = μαζός oder μαστός Brust; also <i>Brustbehältniss, Brustpresse</i>, was doch קשרים Jes III, 20 gut sein kann; das wie קולמז lautende W. כומז wird ja in jSabb 8ᵇ טפוס של דדים gedeutet! Vgl. auch Band I, 307. [Unmöglich.]",
+     "html": "<b>קלמוזמסיא</b>. Thatsächlich aber <i>zwei</i> Wörter, u. zwar קולמז (so mit ז, s. Lagarde, Proph. Chald. p. XXVII) + מסיא; ed. Basel קלמסמסיא (<abbr class=\"gab\" data-t=\"Rabbi David Kimchi, Wörterbuch, Neapel 1490\">RDK</abbr> z. St. קול משמשאי, womit <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)\">jSabb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shabbat 6:1:11\">8ᵃ₆₀</a> קרקישיא zu vergleichen, lies קל[מס] מוסיא — מס wegen מוס ausgefallen —). Nun ist קולמז (oben S. 506ᵇ aus <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Jerem <a class=\"dsrc\" data-sref=\"Jeremiah 8:8\">VIII, 8</a> ed. <abbr class=\"gab\" data-t=\"Lagarde (Targum ed. Lagarde)\">Lag.</abbr>, ed. Basel auch hier קולמס) ganz deutlich κάλαμος, welches W. jede Art hohles Behältniss bedeuten kann; מסיא aber wäre μαζίον = μαζός oder μαστός Brust; also <i>Brustbehältniss, Brustpresse</i>, was doch קשרים Jes <a class=\"dsrc\" data-sref=\"Isaiah 3:20\">III, 20</a> gut sein kann; das wie קולמז lautende W. כומז wird ja in <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)\">jSabb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shabbat 6:2:10\">8ᵇ</a> טפוס של דדים gedeutet! <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> auch Band I, 307. <span class=\"loew\">[Unmöglich.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "8ᵃ₆₀",
+     "Jerusalem Talmud Shabbat 6:1:11"
+    ],
+    [
+     "VIII, 8",
+     "Jeremiah 8:8"
+    ],
+    [
+     "III, 20",
+     "Isaiah 3:20"
+    ],
+    [
+     "8ᵇ",
+     "Jerusalem Talmud Shabbat 6:2:10"
+    ]
+   ],
+   "abbr": {
+    "RDK": "Rabbi David Kimchi, Wörterbuch, Neapel 1490",
+    "jSabb": "Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Lag.": "Lagarde (Targum ed. Lagarde)",
+    "Vgl.": "vergleiche"
+   },
+   "to_entry": []
+  }
+ ]
+}

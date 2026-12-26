@@ -1,0 +1,2375 @@
+{
+ "letter": "20-resh",
+ "source": "Itkin, Samuel Krauss – digital edition (CC BY 4.0)",
+ "entries": [
+  {
+   "id": "n6029-02",
+   "anchor": "letter-resh",
+   "kind": "letter",
+   "sign": "",
+   "heads": [
+    "ר"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 66,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6029-02p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "ר reš, Transcription für <i>ϱ</i> u. <i>r</i> (§ 15), wechselt mit der Liquida <i>λ</i> u. <i>l</i> (§ 159), wird auch oft reducirt (§ 234).",
+     "html": "ר reš, Transcription für <i>ϱ</i> u. <i>r</i> (§ 15), wechselt mit der Liquida <i>λ</i> u. <i>l</i> (§ 159), wird auch oft reducirt (§ 234)."
+    },
+    {
+     "id": "n6029-02p2",
+     "part": "note",
+     "by": "both",
+     "text": "[Das gr. — <i>αϱιος</i> in חליטר, נחתומר, nach Analogie von פלטר, סנדלר. Syr. ܒܢܪܐ, ܒܩܡܪܐ, ܐܣܦܘܠܢܪܐ, ܐܠܦܪܐ, ܡܣܛܣܪܐ, ܐܣܦܓܠܪܐ, ܒܣܦܠܪܐ, ܩܢܛܢܪܐ, ܩܢܛܪܐ, ܩܪܐ, ܦܛܪܐ Geiger Lehrb. Spr. d. Mischna p. 48; Nöld. Syr. Gr. § 140]. Vgl. § 382 u. zu דייקלירא.",
+     "html": "<span class=\"loew\">[Das gr. — </span><i><span class=\"loew\">αϱιος</span></i><span class=\"loew\"> in חליטר, נחתומר, nach Analogie von פלטר, סנדלר. </span><abbr class=\"gab\" data-t=\"syrisch\"><span class=\"loew\">Syr.</span></abbr><span class=\"loew\"> ܒܢܪܐ, ܒܩܡܪܐ, ܐܣܦܘܠܢܪܐ, ܐܠܦܪܐ, ܡܣܛܣܪܐ, ܐܣܦܓܠܪܐ, ܒܣܦܠܪܐ, ܩܢܛܢܪܐ, ܩܢܛܪܐ, ܩܪܐ, ܦܛܪܐ Geiger Lehrb. Spr. d. Mischna p. 48; </span><abbr class=\"gab\" data-t=\"Nöldeke\"><span class=\"loew\">Nöld.</span></abbr><span class=\"loew\"> </span><abbr class=\"gab\" data-t=\"syrisch\"><span class=\"loew\">Syr.</span></abbr><span class=\"loew\"> Gr. § 140]</span>. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> § 382 u. zu דייקלירא."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Syr.": "syrisch",
+    "Nöld.": "Nöldeke",
+    "Vgl.": "vergleiche"
+   }
+  },
+  {
+   "id": "n6030",
+   "anchor": "raumtiqum",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ראומטיקום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 42,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6030p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ראומטיקום</b> <i>raßmatik¹oŝ</i> <i>m.</i> <i>ϱευματικός</i> rheumatisch. Lev r c. 19, 4 הרי הוא נעשה ר׳ (ed. Wilna crmp. דאומטיקום, Mussaf. ריומתקס, Aruch im Citat אירומתקום, als Schlagwort רמתיקום).",
+     "html": "<b>ראומטיקום</b> <i>raßmatik¹oŝ</i> <i>m.</i> <i>ϱευματικός</i> rheumatisch. <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 19\">19, 4</a> הרי הוא נעשה ר׳ (ed. Wilna crmp. דאומטיקום, Mussaf. ריומתקס, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr> im Citat אירומתקום, als Schlagwort רמתיקום)."
+    },
+    {
+     "id": "n6030p2",
+     "part": "note",
+     "by": "both",
+     "text": "Syr. ܪܘܡܛܐ pl. ܪܘܡܛܐ̈, s. ZDMG. XXXIX, 246. [BB transscrib. ܪܘܗܡܛܐ, erklärt ܪܘܡܛܐ 1876. 1887.]",
+     "html": "<abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܪܘܡܛܐ pl. ܪܘܡܛܐ̈, s. <abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\">ZDMG</abbr>. XXXIX, 246. <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> transscrib. ܪܘܗܡܛܐ, erklärt ܪܘܡܛܐ 1876. 1887.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "19, 4",
+     "Vayikra Rabbah 19"
+    ]
+   ],
+   "abbr": {
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Syr.": "syrisch",
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+    "BB": "Bar Bahlul, ed. Duval (syrisches Wörterbuch)"
+   }
+  },
+  {
+   "id": "n6031",
+   "anchor": "rathn",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ראתן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 226,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6031p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ראתן</b> <i>m.</i> volksetymol. Umbild. von <i>ῥυτόν</i> = <i>ῥυσόν</i> = <i>ῥοϊκόν</i> die Diarrhöe. TKethub VII, 11 p. 270₅ לבעלי ראתן, jK. 31ᵈ₂₉; Gen r c. 41, 2 (Jalk Gen § 69) nur ראתן etwa = <i>ῥοϊκός</i> = <i>ῥυτός</i> am Flusse leidend. Lev r c. 16, 1 בעל u. בעלי ר׳. bNidda 17ᵃ בעלי ר׳, bGitt 70ᵃ, bKethub 77ᵇ.",
+     "html": "<b>ראתן</b> <i>m.</i> volksetymol. Umbild. von <i>ῥυτόν</i> = <i>ῥυσόν</i> = <i>ῥοϊκόν</i> die Diarrhöe. <abbr class=\"gab\" data-t=\"Tosefta, Traktat Kethuboth\">TKethub</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Ketubot 7\">VII, 11</a> p. 270₅ לבעלי ראתן, jK. 31ᵈ₂₉; <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 41\">41, 2</a> (<abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 69\">Gen § 69</a>) nur ראתן etwa = <i>ῥοϊκός</i> = <i>ῥυτός</i> am Flusse leidend. <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 16\">16, 1</a> בעל u. בעלי ר׳. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nidda\">bNidda</abbr> <a class=\"dsrc\" data-sref=\"Niddah 17a\">17ᵃ</a> בעלי ר׳, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Gittin\">bGitt</abbr> <a class=\"dsrc\" data-sref=\"Gittin 70a\">70ᵃ</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Kethuboth\">bKethub</abbr> <a class=\"dsrc\" data-sref=\"Ketubot 77b\">77ᵇ</a>."
+    },
+    {
+     "id": "n6031p2",
+     "part": "note",
+     "by": "both",
+     "text": "<i>ῥοϊκός</i> = <i>ῥυσόν</i> Steph. Thes. VI, 2418; im Jüdischen die Bedeutung etwas specialisirt. Vgl. Bergel Medicin d. Talm. S. 50. [Was Bergel über ר׳ sagt, ist, wie das Meiste in seinen Büchern, unrichtig. Siehe die treffende Auseinandersetzung bei Kazenelson, שמות הנגעים in היקב 1894 S. 61 Anm. 35. Da die Beschreibung der Symptome Keth 77ᵇ mit den Angaben so hervorragender Dermatologen wie <i>Hebra</i> und <i>Kaposi</i> vollkommen übereinstimmt, muss man Kazenelson beipflichten, der ר׳ für <i>Lepra mutilans</i> erklärt. Benannt ist die Krankheit nach dem auffälligen Triefen der Augen: (דלפן עיניהו) <i>ῥυάς</i> (bei Galen vom Triefen der Augen). Mit Diarrhoe und Fluor hat diese Krankheit durchaus nichts zu thun. — Zu belegen in dieser Folge: TKethub VII, 270₅ j 31ᵈ₂₉ b 77ᵇ (bNidda 17ᵃ, Gitt 70ᵃ). Gen r c. 41, 2. (Jalk § 69, Raschi u. Lekach tob Gen. XII, 17). Lev r c. 16, 1. 2. Wenn Raschi sagt: שרץ יש לו במוחו, so folgt dies aus Abajs Schlussworten, nicht, wie K meint, דרמו דידבי. Kalla r. I n. 39.]",
+     "html": "<i>ῥοϊκός</i> = <i>ῥυσόν</i> <abbr class=\"gab\" data-t=\"Stephanus, Thesaurus, Paris 1831–1854\">Steph</abbr>. Thes. VI, 2418; im Jüdischen die Bedeutung etwas specialisirt. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> Bergel Medicin d. Talm. S. 50. <span class=\"loew\">[Was Bergel über ר׳ sagt, ist, wie das Meiste in seinen Büchern, unrichtig. Siehe die treffende Auseinandersetzung bei Kazenelson, שמות הנגעים in היקב 1894 S. 61 </span><abbr class=\"gab\" data-t=\"Anmerkung\"><span class=\"loew\">Anm.</span></abbr><span class=\"loew\"> 35. Da die Beschreibung der Symptome Keth 77ᵇ mit den Angaben so hervorragender Dermatologen wie </span><i><span class=\"loew\">Hebra</span></i><span class=\"loew\"> und </span><i><span class=\"loew\">Kaposi</span></i><span class=\"loew\"> vollkommen übereinstimmt, muss man Kazenelson beipflichten, der ר׳ für </span><i><span class=\"loew\">Lepra mutilans</span></i><span class=\"loew\"> erklärt. Benannt ist die Krankheit nach dem auffälligen Triefen der Augen: (דלפן עיניהו) </span><i><span class=\"loew\">ῥυάς</span></i><span class=\"loew\"> (bei Galen vom Triefen der Augen). Mit Diarrhoe und Fluor hat diese Krankheit durchaus nichts zu thun. — Zu belegen in dieser Folge: </span><abbr class=\"gab\" data-t=\"Tosefta, Traktat Kethuboth\"><span class=\"loew\">TKethub</span></abbr><span class=\"loew\"> </span><a class=\"dsrc\" data-sref=\"Tosefta Ketubot 7\"><span class=\"loew\">VII, 27</span></a><span class=\"loew\">0₅ j 31ᵈ₂₉ b 77ᵇ (</span><abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nidda\"><span class=\"loew\">bNidda</span></abbr><span class=\"loew\"> </span><a class=\"dsrc\" data-sref=\"Niddah 17a\"><span class=\"loew\">17ᵃ</span></a><span class=\"loew\">, </span><abbr class=\"gab\" data-t=\"Traktat Gittin\"><span class=\"loew\">Gitt</span></abbr><span class=\"loew\"> 70ᵃ). </span><abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\"><span class=\"loew\">Gen r c.</span></abbr><span class=\"loew\"> </span><a class=\"dsrc\" data-sref=\"Bereshit Rabbah 41\"><span class=\"loew\">41, 2</span></a><span class=\"loew\">. (</span><abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\"><span class=\"loew\">Jalk</span></abbr><span class=\"loew\"> § 69, Raschi u. Lekach tob Gen. </span><a class=\"dsrc\" data-sref=\"Genesis 12:17\"><span class=\"loew\">XII, 17</span></a><span class=\"loew\">). </span><abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\"><span class=\"loew\">Lev r c.</span></abbr><span class=\"loew\"> </span><a class=\"dsrc\" data-sref=\"Vayikra Rabbah 16\"><span class=\"loew\">16, 1</span></a><span class=\"loew\">. 2. Wenn Raschi sagt: שרץ יש לו במוחו, so folgt dies aus Abajs Schlussworten, nicht, wie K meint, דרמו דידבי. Kalla </span><abbr class=\"gab\" data-t=\"rabba, Wilna 1880\"><span class=\"loew\">r</span></abbr><span class=\"loew\">. I n. 39.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "VII, 11",
+     "Tosefta Ketubot 7"
+    ],
+    [
+     "41, 2",
+     "Bereshit Rabbah 41"
+    ],
+    [
+     "Gen § 69",
+     "Yalkut Shimoni on Torah 69"
+    ],
+    [
+     "16, 1",
+     "Vayikra Rabbah 16"
+    ],
+    [
+     "17ᵃ",
+     "Niddah 17a"
+    ],
+    [
+     "70ᵃ",
+     "Gittin 70a"
+    ],
+    [
+     "77ᵇ",
+     "Ketubot 77b"
+    ],
+    [
+     "VII, 27",
+     "Tosefta Ketubot 7"
+    ],
+    [
+     "17ᵃ",
+     "Niddah 17a"
+    ],
+    [
+     "41, 2",
+     "Bereshit Rabbah 41"
+    ],
+    [
+     "XII, 17",
+     "Genesis 12:17"
+    ],
+    [
+     "16, 1",
+     "Vayikra Rabbah 16"
+    ]
+   ],
+   "abbr": {
+    "TKethub": "Tosefta, Traktat Kethuboth",
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "bNidda": "Babylonischer Talmud, Traktat Nidda",
+    "bGitt": "Babylonischer Talmud, Traktat Gittin",
+    "bKethub": "Babylonischer Talmud, Traktat Kethuboth",
+    "Steph": "Stephanus, Thesaurus, Paris 1831–1854",
+    "Vgl.": "vergleiche",
+    "Anm.": "Anmerkung",
+    "Gitt": "Traktat Gittin",
+    "r": "rabba, Wilna 1880"
+   }
+  },
+  {
+   "id": "n6032",
+   "anchor": "rdiuni",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רדיוני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6032p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רדיוני</b> s. דידיוני.",
+     "html": "<b>רדיוני</b> s. <a class=\"dref\" data-q=\"דידיוני\">דידיוני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דידיוני",
+     "hom": [],
+     "to": [
+      "n2355"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6033",
+   "anchor": "rhun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רהון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6033p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רהון</b> s. הרהון.",
+     "html": "<b>רהון</b> s. <a class=\"dref\" data-q=\"הרהון\">הרהון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "הרהון",
+     "hom": [],
+     "to": [
+      "n2703"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6034",
+   "anchor": "rhtun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רהטון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 299,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6034p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>רהטון</b> <i>m.</i>, volksetymol. Umbild. von <i>ἄριθμος</i> [??] = <i>numerus</i> ein Corps Soldaten. bBerach 32ᵇ die Welt der Gestirne nach Muster eines römischen Heerlagers beschrieben: 30 Heere (חיל), 30 Lager (גסטרא = <i>castra</i>), 30 Legionen (לגיון), 30 Cohorten (קרטון), 30 Corps (רהטון).",
+     "html": "<b>רהטון</b> <i>m.</i>, volksetymol. Umbild. von <i>ἄριθμος</i> <abbr class=\"gab\" data-t=\"unwahrscheinliche Identification (Löw, „Abkürzungen“)\"><span class=\"loew\">[??]</span></abbr> = <i>numerus</i> ein Corps Soldaten. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Berachoth\">bBerach</abbr> <a class=\"dsrc\" data-sref=\"Berakhot 32b\">32ᵇ</a> die Welt der Gestirne nach Muster eines römischen Heerlagers beschrieben: 30 Heere (חיל), 30 Lager (גסטרא = <i>castra</i>), 30 Legionen (לגיון), 30 Cohorten (קרטון), 30 Corps (רהטון)."
+    },
+    {
+     "id": "n6034p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "Ueber <i>ἄριθμος</i> = <i>numerus</i> (vgl. נומירון) s. Waddington no. 1906 p. 455 zu einer Inschrift aus Bostra, aus welcher hervorgeht, dass <i>ἄριθμος</i> ein Theil des <i>κάστρον</i> war; ob grösser als <i>cohors</i> oder nicht, ist unentschieden. Da <i>cohors</i> in Form von קרטון (s. d. W.) auch sonst vorkommt u. ganz regelmässig zu gr. <i>κόρτης</i> wurde, so ist es bedenklich anzunehmen, dass dieses W. im Jüdischen unter der Doppelform רהטון u. קרטון gebräuchlich gewesen wäre (Bacher, Ag. der pal. Am. I, 396 Anm. 3; Perles in Monatsschrift 1892 S. 111); vielmehr ist die Zerlegung des römischen Heeres in <i>viele</i> Bestandtheile gewiss mit beabsichtigt. Bei dieser Zerlegung ist, wie die Zahl 30 andeutet, die alte Eintheilung der Legionen in 30 Manipeln massgebend gewesen; die Eintheilung in 10 Cohorten mit 6 Centurien zu 100 Mann scheint den Juden nicht bekannt gewesen zu sein (s. Forbiger I, III, 261; Marq. Staatsverw. II, 334). Die Ermittelung des Wortes ist auch dadurch erschwert, dass die Reihenfolge der aufgezählten Bestandtheile keine verlässliche ist, s. Dikduke Sopherim z. St.; doch dürfte die oben gegebene Reihenfolge so ziemlich das Richtige treffen (s. Bacher, a. a. O.; in יוצר לשבת נחמו, deutscher Ritus, erstes Stück, heisst es: קרטון לגיון רהטון). Bei Identificirung von רהטון mit <i>ἄριθμος</i> siehe in Betreff der Aphärese § 226, der Reduction des M-Lautes § 236, sonst noch § 337. Möglicherweise ursprüngl. הרטמון (מ׳ neben ט׳ fiel aus), dann volksetymologisch wegen רהטיא Trg Jud. V, 28, רהטונין I Esth VIII, 14. Die Ableitung von <i>ῥοῦττα</i> (Sachs I, 112, L. IV, 431ᵃ, K. VII, 260ᵇ) ist unzutreffend.",
+     "html": "Ueber <i>ἄριθμος</i> = <i>numerus</i> (<abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> נומירון) s. <abbr class=\"gab\" data-t=\"Waddington, Inscriptions Grecques et Latines de la Syrie, Paris 1870\">Waddington</abbr> no. 1906 p. 455 zu einer Inschrift aus Bostra, aus welcher hervorgeht, dass <i>ἄριθμος</i> ein Theil des <i>κάστρον</i> war; ob grösser als <i>cohors</i> oder nicht, ist unentschieden. Da <i>cohors</i> in Form von קרטון (s. d. W.) auch sonst vorkommt u. ganz regelmässig zu gr. <i>κόρτης</i> wurde, so ist es bedenklich anzunehmen, dass dieses W. im Jüdischen unter der Doppelform רהטון u. קרטון gebräuchlich gewesen wäre (Bacher, <abbr class=\"gab\" data-t=\"Agadath Bereschith, Warschau 1876\">Ag.</abbr> der pal. Am. <a class=\"dsrc\" data-sref=\"Amos 1:396\">I, 396</a> <abbr class=\"gab\" data-t=\"Anmerkung\">Anm.</abbr> 3; <abbr class=\"gab\" data-t=\"Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde\">Perles</abbr> in <abbr class=\"gab\" data-t=\"Monatsschrift für Geschichte und Wissenschaft des Judenthums\">Monatsschrift</abbr> 1892 S. 111); vielmehr ist die Zerlegung des römischen Heeres in <i>viele</i> Bestandtheile gewiss mit beabsichtigt. Bei dieser Zerlegung ist, wie die Zahl 30 andeutet, die alte Eintheilung der Legionen in 30 Manipeln massgebend gewesen; die Eintheilung in 10 Cohorten mit 6 Centurien zu 100 Mann scheint den Juden nicht bekannt gewesen zu sein (s. <abbr class=\"gab\" data-t=\"Forbiger, A., Hellas und Rom, Leipzig 1874\">Forbiger</abbr> I, III, 261; Marq. Staatsverw. II, 334). Die Ermittelung des Wortes ist auch dadurch erschwert, dass die Reihenfolge der aufgezählten Bestandtheile keine verlässliche ist, s. <abbr class=\"gab\" data-t=\"Dikduke Sopherim, auch Variae lectiones etc. (Rabbinowitz)\">Dikduke Sopherim</abbr> z. St.; doch dürfte die oben gegebene Reihenfolge so ziemlich das Richtige treffen (s. Bacher, a. a. O.; in יוצר לשבת נחמו, deutscher Ritus, erstes Stück, heisst es: קרטון לגיון רהטון). Bei Identificirung von רהטון mit <i>ἄριθμος</i> siehe in Betreff der Aphärese § 226, der Reduction des M-Lautes § 236, sonst noch § 337. Möglicherweise ursprüngl. הרטמון (מ׳ neben ט׳ fiel aus), dann volksetymologisch wegen רהטיא <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Jud. V, 28, רהטונין I Esth <a class=\"dsrc\" data-sref=\"Esther 8:14\">VIII, 14</a>. Die Ableitung von <i>ῥοῦττα</i> (<abbr class=\"gab\" data-t=\"Sachs, M., Beiträge zur Sprach- und Alterthumsforschung, Berlin 1852, 1854\">Sachs</abbr> I, 112, <abbr class=\"gab\" data-t=\"Levy, Neuhebräisches und Chaldäisches Wörterbuch\">L</abbr>. IV, 431ᵃ, <abbr class=\"gab\" data-t=\"Kohut (Aruch completum)\">K</abbr>. VII, 260ᵇ) ist unzutreffend."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "32ᵇ",
+     "Berakhot 32b"
+    ],
+    [
+     "I, 396",
+     "Amos 1:396"
+    ],
+    [
+     "VIII, 14",
+     "Esther 8:14"
+    ]
+   ],
+   "abbr": {
+    "[??]": "unwahrscheinliche Identification (Löw, „Abkürzungen“)",
+    "bBerach": "Babylonischer Talmud, Traktat Berachoth",
+    "vgl.": "vergleiche",
+    "Waddington": "Waddington, Inscriptions Grecques et Latines de la Syrie, Paris 1870",
+    "Ag.": "Agadath Bereschith, Warschau 1876",
+    "Anm.": "Anmerkung",
+    "Perles": "Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde",
+    "Monatsschrift": "Monatsschrift für Geschichte und Wissenschaft des Judenthums",
+    "Forbiger": "Forbiger, A., Hellas und Rom, Leipzig 1874",
+    "Dikduke Sopherim": "Dikduke Sopherim, auch Variae lectiones etc. (Rabbinowitz)",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Sachs": "Sachs, M., Beiträge zur Sprach- und Alterthumsforschung, Berlin 1852, 1854",
+    "L": "Levy, Neuhebräisches und Chaldäisches Wörterbuch",
+    "K": "Kohut (Aruch completum)"
+   }
+  },
+  {
+   "id": "n6035",
+   "anchor": "rhtni",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רהטני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 266,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6035p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>רהטני</b> <i>rhitni, m.</i>, <i>ῥυκάνη</i> ein Werkzeug zum Drechseln, der Hobel. TBk XI, 15 ומתחת הר׳, bBk 119ᵃ; bSabb 97ᵃ; TKelim bb II, 2 ברהיטני. 2) ein Werkzeug zum Abrasiren [Ausrupfen] der Haare. Sifra במלקט קדושים Per. 6 p. 90ᶜ וברהיטני, MMakk III, 5 TM. IV, 10. [Hal. ged. 630₆].",
+     "html": "<b>רהטני</b> <i>rhitni, m.</i>, <i>ῥυκάνη</i> ein Werkzeug zum Drechseln, der Hobel. <abbr class=\"gab\" data-t=\"Tosefta, Traktat Baba kamma\">TBk</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Bava Kamma 11\">XI, 15</a> ומתחת הר׳, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba kamma\">bBk</abbr> <a class=\"dsrc\" data-sref=\"Bava Kamma 119a\">119ᵃ</a>; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 97a\">97ᵃ</a>; <abbr class=\"gab\" data-t=\"Tosefta, Traktat Kelim bb\">TKelim bb</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Kelim Bava Batra 2\">II, 2</a> ברהיטני. 2) ein Werkzeug zum Abrasiren <span class=\"loew\">[Ausrupfen]</span> der Haare. <abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifra</abbr> במלקט קדושים Per. 6 p. 90ᶜ וברהיטני, <abbr class=\"gab\" data-t=\"Mischna, Traktat Makkoth\">MMakk</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Makkot 3:5\">III, 5</a> TM. IV, 10. <span class=\"loew\">[Hal. ged. 630₆]</span>."
+    },
+    {
+     "id": "n6035p2",
+     "part": "note",
+     "by": "both",
+     "text": "§ 181 u. Note dazu. [<i>Zum Drechseln dient der Hobel nicht!</i> TBk 371₆: Werkzeuge des Zimmermanns: 1) Axt, 2) Säge, 3) Bohrer, 4) Klamme: רהיטני. Haj Gaon. (Ar. נגוסטר) = צוצפתא منقاش volsella, pincette, ܨܘ̈ܨܦܬܐ (dazu צבת!) BB 1661 = ܡܠܩܛܬܐ, منقاش. Kneipzängelchen zum Ausrupfen der Haare (Fl zu L). Dies ist die richtige Bedeutung und <i>ῥυκάνη</i>, das ja mischnisch als רוקני erscheint, ganz ausgeschlossen. منقاش BB 1049 [unleserlich], 1665 sv ܨܒܬܐ (ms. Berlin f. 889 [unleserlich]), 1096 ܡܠܩܛܐ, wo auch die Zeichnung, die auch PSm wiedergiebt. Wenn רהיטני griechisch ist, was ja möglich ist, so dürfte es <i>ἀθερίνη</i> sein. <i>Ἀθήρ</i>, Hachel an der Ähre, Lanzenspitze; <i>ἀθερίνη</i> ein grätiger Fisch. Die Pincette müsste nach der Form ihrer beiden Hälften *<i>ἀθερίνη</i> geheissen haben. Vgl. <i>ἀθερολόγιον</i>, Pincette. An den Stellen, wo es als Werkzeug des Zimmermanns erscheint, wird es Krampe, die Eisenklammer bedeuten, mit der die zu bearbeitenden Balken fixirt werden und die in in zwei rechtwinklig umgebogene Spitzen ausläuft, wie die Pincette. Axt, Säge, Bohrer — zum Anbohren der auf dem Sägegerüste liegenden Stämme, wenn man die Kransäge ansetzen will — und Klammern sind ja noch jetzt die wichtigsten Zimmerwerkzeuge.] Trotz §§ 181. 233 gebe ich <i>ῥυκάνη</i> auf. Ich setze <i>ῥατάνα</i> = <i>tudicula</i> (etwa Bohrer). Per <i>τορίνη</i> exp. Hesych. Aeolica forma <i>βρατάνα</i> ap. eund. Steph. Thes. VI, 2344.",
+     "html": "§ 181 u. Note dazu. <span class=\"loew\">[</span><i><span class=\"loew\">Zum Drechseln dient der Hobel nicht!</span></i><span class=\"loew\"> TBk 371₆: Werkzeuge des Zimmermanns: 1) Axt, 2) Säge, 3) Bohrer, 4) Klamme: רהיטני. Haj </span><abbr class=\"gab\" data-t=\"Gaonen-Gutachten: 1) Harkavy 2) Joel Müller 3) Lyck\"><span class=\"loew\">Gaon.</span></abbr><span class=\"loew\"> (</span><abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\"><span class=\"loew\">Ar</span></abbr><span class=\"loew\">. נגוסטר) = צוצפתא منقاش volsella, pincette, ܨܘ̈ܨܦܬܐ (dazu צבת!) </span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 1661 = ܡܠܩܛܬܐ, منقاش. Kneipzängelchen zum Ausrupfen der Haare (Fl zu L). Dies ist die richtige Bedeutung und </span><i><span class=\"loew\">ῥυκάνη</span></i><span class=\"loew\">, das ja mischnisch als רוקני erscheint, ganz ausgeschlossen. منقاش </span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 1049 [unleserlich], 1665 sv ܨܒܬܐ (ms. Berlin f. 889 [unleserlich]), 1096 ܡܠܩܛܐ, wo auch die Zeichnung, die auch </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> wiedergiebt. Wenn רהיטני griechisch ist, was ja möglich ist, so dürfte es </span><i><span class=\"loew\">ἀθερίνη</span></i><span class=\"loew\"> sein. </span><i><span class=\"loew\">Ἀθήρ</span></i><span class=\"loew\">, Hachel an der Ähre, Lanzenspitze; </span><i><span class=\"loew\">ἀθερίνη</span></i><span class=\"loew\"> ein grätiger Fisch. Die Pincette müsste nach der Form ihrer beiden Hälften *</span><i><span class=\"loew\">ἀθερίνη</span></i><span class=\"loew\"> geheissen haben. </span><abbr class=\"gab\" data-t=\"vergleiche\"><span class=\"loew\">Vgl.</span></abbr><span class=\"loew\"> </span><i><span class=\"loew\">ἀθερολόγιον</span></i><span class=\"loew\">, Pincette. An den Stellen, wo es als Werkzeug des Zimmermanns erscheint, wird es Krampe, die Eisenklammer bedeuten, mit der die zu bearbeitenden Balken fixirt werden und die in in zwei rechtwinklig umgebogene Spitzen ausläuft, wie die Pincette. Axt, Säge, Bohrer — zum Anbohren der auf dem Sägegerüste liegenden Stämme, wenn man die Kransäge ansetzen will — und Klammern sind ja noch jetzt die wichtigsten Zimmerwerkzeuge.]</span> Trotz §§ 181. 233 gebe ich <i>ῥυκάνη</i> auf. Ich setze <i>ῥατάνα</i> = <i>tudicula</i> (etwa Bohrer). Per <i>τορίνη</i> exp. Hesych. Aeolica forma <i>βρατάνα</i> ap. eund. <abbr class=\"gab\" data-t=\"Stephanus, Thesaurus, Paris 1831–1854\">Steph</abbr>. Thes. VI, 2344."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XI, 15",
+     "Tosefta Bava Kamma 11"
+    ],
+    [
+     "119ᵃ",
+     "Bava Kamma 119a"
+    ],
+    [
+     "97ᵃ",
+     "Shabbat 97a"
+    ],
+    [
+     "II, 2",
+     "Tosefta Kelim Bava Batra 2"
+    ],
+    [
+     "III, 5",
+     "Mishnah Makkot 3:5"
+    ]
+   ],
+   "abbr": {
+    "TBk": "Tosefta, Traktat Baba kamma",
+    "bBk": "Babylonischer Talmud, Traktat Baba kamma",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "TKelim bb": "Tosefta, Traktat Kelim bb",
+    "Sifra": "Sifre / Sifra (halachischer Midrasch)",
+    "MMakk": "Mischna, Traktat Makkoth",
+    "Gaon.": "Gaonen-Gutachten: 1) Harkavy 2) Joel Müller 3) Lyck",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "BB": "Bar Bahlul, ed. Duval (syrisches Wörterbuch)",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "Vgl.": "vergleiche",
+    "Steph": "Stephanus, Thesaurus, Paris 1831–1854"
+   }
+  },
+  {
+   "id": "n6036",
+   "anchor": "rudus",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רודוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 31,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6036p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רודוס</b> <i>rodos, m.</i> n. pr. einer Stadt in Phoenicien: <i>Ἄραδος</i>. jMeg 71ᵇ₆₁ רודוס; jJebam 9ᵇ₇₃ ברודוס, in jKidd 66ᵇ₁₇ crmp. בדרום. Vgl. אנטרדס u. לטוסא.",
+     "html": "<b>רודוס</b> <i>rodos, m.</i> n. pr. einer Stadt in Phoenicien: <i>Ἄραδος</i>. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Megilla\">jMeg</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Megillah 1:7:2\">71ᵇ₆₁</a> רודוס; <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Jebamoth\">jJebam</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Yevamot 8:2:2\">9ᵇ₇₃</a> ברודוס, in <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Kidduschin\">jKidd</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Kiddushin 4:10:3\">66ᵇ₁₇</a> crmp. בדרום. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> אנטרדס u. לטוסא."
+    },
+    {
+     "id": "n6036p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "S. Krauss in Monatsschrift XXXIX, 62.",
+     "html": "S. Krauss in <abbr class=\"gab\" data-t=\"Monatsschrift für Geschichte und Wissenschaft des Judenthums\">Monatsschrift</abbr> XXXIX, 62."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "71ᵇ₆₁",
+     "Jerusalem Talmud Megillah 1:7:2"
+    ],
+    [
+     "9ᵇ₇₃",
+     "Jerusalem Talmud Yevamot 8:2:2"
+    ],
+    [
+     "66ᵇ₁₇",
+     "Jerusalem Talmud Kiddushin 4:10:3"
+    ]
+   ],
+   "abbr": {
+    "jMeg": "Jerusalemer Talmud (Jeruschalmi), Traktat Megilla",
+    "jJebam": "Jerusalemer Talmud (Jeruschalmi), Traktat Jebamoth",
+    "jKidd": "Jerusalemer Talmud (Jeruschalmi), Traktat Kidduschin",
+    "Vgl.": "vergleiche",
+    "Monatsschrift": "Monatsschrift für Geschichte und Wissenschaft des Judenthums"
+   }
+  },
+  {
+   "id": "n6037",
+   "anchor": "rudsiuth",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רודסיות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6037p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רודסיות</b> s. הרדסיאות.",
+     "html": "<b>רודסיות</b> s. <a class=\"dref\" data-q=\"הרדסיאות\">הרדסיאות</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "הרדסיאות",
+     "hom": [],
+     "to": [
+      "n2700"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6038",
+   "anchor": "ruma",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רומא",
+    "רומה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6038p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רומא</b> u. <b>רומה</b> s. רומי.",
+     "html": "<b>רומא</b> u. <b>רומה</b> s. <a class=\"dref\" data-q=\"רומי\">רומי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "רומי",
+     "hom": [],
+     "to": [
+      "n6043",
+      "n6044",
+      "n6045"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6039",
+   "anchor": "rumu",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רומו"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6039p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רומו</b> s. רומוס.",
+     "html": "<b>רומו</b> s. <a class=\"dref\" data-q=\"רומוס\">רומוס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "רומוס",
+     "hom": [],
+     "to": [
+      "n6042"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6040",
+   "anchor": "rumulu",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רומולו"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6040p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רומולו</b> s. רומולוס.",
+     "html": "<b>רומולו</b> s. <a class=\"dref\" data-q=\"רומולוס\">רומולוס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "רומולוס",
+     "hom": [],
+     "to": [
+      "n6041"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6041",
+   "anchor": "rumulus",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רומולוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 55,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6041p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רומולוס</b> <i>rōmuloŝ, n. pr.</i> des einen Gründers von Rom: <i>Ῥωμύλος</i> = <i>Romulus</i>. Sifre Dt § 52 p. 86ᵃ רמולו ורומולו l. רומו ורומולו. jAz 39ᶜ₄₂ רומס ורומילוס, Midr ψ X, 6, ib. XVII, 14, Cant r zu I, 6, Esth r zu I, 9 c. 3, 2; Gen r c. 49, 9. S. auch ארמילוס.",
+     "html": "<b>רומולוס</b> <i>rōmuloŝ, n. pr.</i> des einen Gründers von Rom: <i>Ῥωμύλος</i> = <i>Romulus</i>. <a class=\"dsrc\" data-sref=\"Sifrei Devarim 52\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Dt § 52</a> p. 86ᵃ רמולו ורומולו l. רומו ורומולו. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 1:1:11\">39ᶜ₄₂</a> רומס ורומילוס, <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 10\">X, 6</a>, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> XVII, 14, <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu I, 6, <abbr class=\"gab\" data-t=\"Esther rabba\">Esth r</abbr> zu I, 9 c. 3, 2; <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 49\">49, 9</a>. S. auch ארמילוס."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "Sifre Dt § 52",
+     "Sifrei Devarim 52"
+    ],
+    [
+     "39ᶜ₄₂",
+     "Jerusalem Talmud Avodah Zarah 1:1:11"
+    ],
+    [
+     "X, 6",
+     "Midrash Tehillim 10"
+    ],
+    [
+     "49, 9",
+     "Bereshit Rabbah 49"
+    ]
+   ],
+   "abbr": {
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara",
+    "Midr ψ": "Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891",
+    "ib.": "ibidem (ebenda)",
+    "Cant r": "Canticum rabba (Hohelied)",
+    "Esth r": "Esther rabba",
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)"
+   }
+  },
+  {
+   "id": "n6042",
+   "anchor": "rumus",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רומוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 28,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6042p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רומוס</b> <i>rōmos, n. pr.</i> des einen Gründers von Rom: <i>Ῥῶμος</i>, bei lat. Schriftstellern <i>Remus</i>. S. רומולוס.",
+     "html": "<b>רומוס</b> <i>rōmos, n. pr.</i> des einen Gründers von Rom: <i>Ῥῶμος</i>, bei lat. Schriftstellern <i>Remus</i>. S. רומולוס."
+    },
+    {
+     "id": "n6042p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "<i>Ῥῶμος καὶ Ῥωμύλος</i> Dionys. l. I c. 71 u. Plutarch de Romulo.",
+     "html": "<i>Ῥῶμος καὶ Ῥωμύλος</i> Dionys. l. I c. 71 u. Plutarch de Romulo."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6043",
+   "anchor": "rumi",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רומי"
+   ],
+   "hom": "I",
+   "page": null,
+   "words": 519,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6043p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>רומי</b> I, <i>rōmi, n. pr.</i> der bekannten Hauptstadt der alten Welt: <i>Ῥώμη</i> = <i>Roma</i>. jAz 39ᶜ₄₁, Cant r zu I, 6, Sifre Dt § 52 p. 86ᵃ, vgl. bSabb 56ᵇ u. bSanh 21ᵇ. jTaan 74ᵃ₁₁ משא ר׳ (nicht דומי). Ib. Z. 14 בכרך הגדול שברומי. bMeg 6ᵇ mss כרך גדול שבר׳ (En Jakob של ארם, ed. Vened. של ר׳; fehlt in Agg.). Lev r c. 6 Ende של רומי, in Tanch בא 4 שבקפוטקיא. Gen r c. 70, 8 מלכות ר׳. Pesikta 104ᶜ בני ר׳, Ex r c. 12, 3. bMakk 24ᵃ. Gen r c. 10, 7; ib. c. 83, 4 ברומי. Pesikta r c. 17 p. 90ᵃ. (Ex r c. 9, 13) T. B. וארא 15 על שפת רומי, Jalk Ex § 182, Jalk Jes § 291 (nur עיר). Deut r c. 1, 16 עיר מצור זו ר׳. Kohel r zu V, 7. Sifre Num § 115 p. 35ᵇ u. ö. In bPesach 119ᵃ בעיר (fehlt 118ᵇ) aus Censurrücksichten statt ברומי, so auch in bTaan 18ᵇ (vgl. Sifra אמור Per. 9 p. 99ᵈ) u. ö. Trg Jes XXXIV, 9 דרומי, ib. LIV, 1 מבני רומי; ψ CVIII, 11; Ezech XXXIX, 16, Micha VII, 8. 10. Trg I Sam II, 5, Thr IV, 22. Trg II Esth I, 1. Trg j I Num XXIV, 19 רומי (Levita, Agg. קושטנטיני), Vers 24 hat j I מן דאיטליא, j II מן דרומאי. j II Ex XII, 42 רומי (Levita, Agg. רומא). [רומי הרשעה B. hamidrasch VI, 22. רומי ארום הרשעה 24.] TErub IV (III), 17 ברומה, ברומא, richtiger ed. Zuckerm. p. 143 בדרומא. Das W. wurde aus Censurrücksichten vielfach unterdrückt und durch andere ersetzt. bSanh 98ᵃ vom Messias אפיתחא דקרתא l. דרומא, vgl. Ag. Beresch c. 23 שערי רומי, nach dem Comm. in Palaestina. bJoma 10ᵃ „Zerstörer des zweiten Tempels“ Ms. M. רומי. Ib. 19ᵇ unten בנהרדעא, richtiger, wie En Jakob, ברומי (in D. S nicht angegeben). — Pirke di RE c. 38 f. 21ᵃ Prag: אלוף מגדיאל אלוף עירם זה ר׳, also ist nicht <i>Magdiel</i> = Rom, sondern <i>Iram (urbs)</i>; zu übersetzen: Stamm M., das ist Stamm I. = Rom; vgl. Trg j Gen XXXVI, 43. Nachmani zur St. jedoch (aus Pirke di RE!), wie schon Raschi: M. das ist Rom. Auch nach Gen r c. 83, 4 (Jalk Gen § 40 f. 42ᶜ) ist <i>I.</i> = Rom (Zunz, Syn. Poesie 441).",
+     "html": "<b>רומי</b> I, <i>rōmi, n. pr.</i> der bekannten Hauptstadt der alten Welt: <i>Ῥώμη</i> = <i>Roma</i>. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 1:1:11\">39ᶜ₄₁</a>, <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu I, 6, <a class=\"dsrc\" data-sref=\"Sifrei Devarim 52\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Dt § 52</a> p. 86ᵃ, <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 56b\">56ᵇ</a> u. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sanhedrin\">bSanh</abbr> <a class=\"dsrc\" data-sref=\"Sanhedrin 21b\">21ᵇ</a>. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Taanith\">jTaan</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Taanit\">74ᵃ₁₁</a> משא ר׳ (nicht דומי). <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">Ib.</abbr> Z. 14 בכרך הגדול שברומי. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Megilla\">bMeg</abbr> <a class=\"dsrc\" data-sref=\"Megillah 6b\">6ᵇ</a> mss כרך גדול שבר׳ (<abbr class=\"gab\" data-t=\"En Jacob (Jakob), Wilna (Romm) 1879\">En Jakob</abbr> של ארם, ed. Vened. של ר׳; fehlt in <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>). <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 6\">6</a> Ende של רומי, in <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> בא 4 שבקפוטקיא. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 70\">70, 8</a> מלכות ר׳. <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 104ᶜ בני ר׳, <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 12\">12, 3</a>. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Makkoth\">bMakk</abbr> <a class=\"dsrc\" data-sref=\"Makkot 24a\">24ᵃ</a>. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 10\">10, 7</a>; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> c. 83, 4 ברומי. <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 17 p. 90ᵃ. (<abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 9\">9, 13</a>) T. B. וארא 15 על שפת רומי, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 182\">Ex § 182</a>, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 423\">Jes § 291</a> (nur עיר). <abbr class=\"gab\" data-t=\"Deuteronomium rabba (Midrasch Rabba)\"><a class=\"dsrc\" data-sref=\"Devarim Rabbah 1\">Deut r c. 1</a>,</abbr> <a class=\"dsrc\" data-sref=\"Devarim Rabbah 1\">16</a> עיר מצור זו ר׳. Kohel r zu V, 7. <a class=\"dsrc\" data-sref=\"Sifrei Bamidbar 115\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Num § 115</a> p. 35ᵇ u. ö. In <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Pesachim\">bPesach</abbr> <a class=\"dsrc\" data-sref=\"Pesachim 119a\">119ᵃ</a> בעיר (fehlt 118ᵇ) aus Censurrücksichten statt ברומי, so auch in <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Taanith\">bTaan</abbr> <a class=\"dsrc\" data-sref=\"Taanit 18b\">18ᵇ</a> (<abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifra</abbr> אמור Per. 9 p. 99ᵈ) u. ö. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Jes <a class=\"dsrc\" data-sref=\"Isaiah 34:9\">XXXIV, 9</a> דרומי, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> LIV, 1 מבני רומי; <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> <a class=\"dsrc\" data-sref=\"Psalms 108:11\">CVIII, 11</a>; Ezech <a class=\"dsrc\" data-sref=\"Ezekiel 39:16\">XXXIX, 16</a>, Micha <a class=\"dsrc\" data-sref=\"Micah 7:8\">VII, 8</a>. <a class=\"dsrc\" data-sref=\"Micah 7:10\">10</a>. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> I Sam <a class=\"dsrc\" data-sref=\"I Samuel 2:5\">II, 5</a>, Thr <a class=\"dsrc\" data-sref=\"Lamentations 4:22\">IV, 22</a>. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> II Esth <a class=\"dsrc\" data-sref=\"Esther 1:1\">I, 1</a>. <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> I Num <a class=\"dsrc\" data-sref=\"Numbers 24:19\">XXIV, 19</a> רומי (Levita, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> קושטנטיני), Vers 24 hat j I מן דאיטליא, j II מן דרומאי. j II Ex <a class=\"dsrc\" data-sref=\"Exodus 12:42\">XII, 42</a> רומי (Levita, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> רומא). <span class=\"loew\">[רומי הרשעה B. hamidrasch VI, 22. רומי ארום הרשעה 24.]</span> <abbr class=\"gab\" data-t=\"Tosefta, Traktat Erubin\">TErub</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Eruvin 4\">IV (III), 17</a> ברומה, ברומא, richtiger ed. <abbr class=\"gab\" data-t=\"Zuckermandel (Tosefta, ed. Zuckermandel, Pasewalk 1881)\">Zuckerm.</abbr> p. 143 בדרומא. Das W. wurde aus Censurrücksichten vielfach unterdrückt und durch andere ersetzt. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sanhedrin\">bSanh</abbr> <a class=\"dsrc\" data-sref=\"Sanhedrin 98a\">98ᵃ</a> vom Messias אפיתחא דקרתא l. דרומא, <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Agadath Bereschith, Warschau 1876\">Ag.</abbr> Beresch c. 23 שערי רומי, nach dem Comm. in Palaestina. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Joma\">bJoma</abbr> <a class=\"dsrc\" data-sref=\"Yoma 10a\">10ᵃ</a> „Zerstörer des zweiten Tempels“ <abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\">Ms. M.</abbr> רומי. <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">Ib.</abbr> 19ᵇ unten בנהרדעא, richtiger, wie <abbr class=\"gab\" data-t=\"En Jacob (Jakob), Wilna (Romm) 1879\">En Jakob</abbr>, ברומי (in D. S nicht angegeben). — Pirke di RE c. 38 f. 21ᵃ Prag: אלוף מגדיאל אלוף עירם זה ר׳, also ist nicht <i>Magdiel</i> = Rom, sondern <i>Iram (urbs)</i>; zu übersetzen: Stamm M., das ist Stamm I. = Rom; <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> Gen <a class=\"dsrc\" data-sref=\"Genesis 36:43\">XXXVI, 43</a>. Nachmani zur St. jedoch (aus Pirke di RE!), wie schon Raschi: M. das ist Rom. Auch nach <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 83\">83, 4</a> (<abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 40\">Gen § 40</a> f. 42ᶜ) ist <i>I.</i> = Rom (Zunz, Syn. Poesie 441)."
+    },
+    {
+     "id": "n6043p2",
+     "part": "note",
+     "by": "both",
+     "text": "[Z. B. ארם O. di REliezer XXX = Kaftor wa-Pherach 34ᵇ₁ רומי. Eine Stadt רומי in Palästina: 47ᵇ Edelmann, I, 293 Luncz.] Mehreres über Rom im Talmud s. bei Bacher in REJ. XXXIII, 187—196; nur ist selbst aus Bachers Zusammenstellung (S. 191 N. 1) ersichtlich, dass כרך של ר׳ (so auch Levita im Tischbi s. v. כרך) besser bezeugt ist, als שברומי, was von B. gegen den klaren Sinn acceptirt wird. Zu bMeg 6ᵇ sagt auch Rabbinowitz, dass ein Ms. של ר׳ habe, und dass es so richtig sei. Vgl. Gen r c. 91, 6 (Midr Ag I, 98, ib. 110) כרך גדול של שכם. Ps-Raschi Gen r c. 83 aus Bar. di RJG עיר הגדולה. רומי bedeutet nie <i>Italien</i>, sondern die Stadt Rom. [ܪܗܘܡܝܐ, ܪܘܡܝܐ, ܪܘܡܝ, ܪܗܘܡܝ.]",
+     "html": "<span class=\"loew\">[Z. B. ארם O. di REliezer XXX = </span><abbr class=\"gab\" data-t=\"Kaftor wa-Pherach (כפתור ופרח), ed. Edelmann, Berlin 1852\"><span class=\"loew\">Kaftor wa-Pherach</span></abbr><span class=\"loew\"> 34ᵇ₁ רומי. Eine Stadt רומי in Palästina: 47ᵇ Edelmann, I, 293 Luncz.]</span> Mehreres über Rom im Talmud s. bei Bacher in <abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\">REJ</abbr>. XXXIII, 187—196; nur ist selbst aus Bachers Zusammenstellung (S. 191 N. 1) ersichtlich, dass כרך של ר׳ (so auch Levita im Tischbi s. v. כרך) besser bezeugt ist, als שברומי, was von B. gegen den klaren Sinn acceptirt wird. Zu <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Megilla\">bMeg</abbr> <a class=\"dsrc\" data-sref=\"Megillah 6b\">6ᵇ</a> sagt auch <abbr class=\"gab\" data-t=\"Rabbinowitz (s. D. S.)\">Rabbinowitz</abbr>, dass ein <abbr class=\"gab\" data-t=\"Handschrift (Manuskript)\">Ms.</abbr> של ר׳ habe, und dass es so richtig sei. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 91\">91, 6</a> (<abbr class=\"gab\" data-t=\"Midrasch Agada, ed. Buber, Wien 1894\">Midr Ag</abbr> I, 98, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 110) כרך גדול של שכם. Ps-Raschi <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 83\">83</a> aus Bar. di RJG עיר הגדולה. רומי bedeutet nie <i>Italien</i>, sondern die Stadt Rom. <span class=\"loew\">[ܪܗܘܡܝܐ, ܪܘܡܝܐ, ܪܘܡܝ, ܪܗܘܡܝ.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "39ᶜ₄₁",
+     "Jerusalem Talmud Avodah Zarah 1:1:11"
+    ],
+    [
+     "Sifre Dt § 52",
+     "Sifrei Devarim 52"
+    ],
+    [
+     "56ᵇ",
+     "Shabbat 56b"
+    ],
+    [
+     "21ᵇ",
+     "Sanhedrin 21b"
+    ],
+    [
+     "74ᵃ₁₁",
+     "Jerusalem Talmud Taanit"
+    ],
+    [
+     "6ᵇ",
+     "Megillah 6b"
+    ],
+    [
+     "6",
+     "Vayikra Rabbah 6"
+    ],
+    [
+     "70, 8",
+     "Bereshit Rabbah 70"
+    ],
+    [
+     "12, 3",
+     "Shemot Rabbah 12"
+    ],
+    [
+     "24ᵃ",
+     "Makkot 24a"
+    ],
+    [
+     "10, 7",
+     "Bereshit Rabbah 10"
+    ],
+    [
+     "9, 13",
+     "Shemot Rabbah 9"
+    ],
+    [
+     "Ex § 182",
+     "Yalkut Shimoni on Torah 182"
+    ],
+    [
+     "Jes § 291",
+     "Yalkut Shimoni on Nach 423"
+    ],
+    [
+     "Deut r c. 1",
+     "Devarim Rabbah 1"
+    ],
+    [
+     "16",
+     "Devarim Rabbah 1"
+    ],
+    [
+     "Sifre Num § 115",
+     "Sifrei Bamidbar 115"
+    ],
+    [
+     "119ᵃ",
+     "Pesachim 119a"
+    ],
+    [
+     "18ᵇ",
+     "Taanit 18b"
+    ],
+    [
+     "XXXIV, 9",
+     "Isaiah 34:9"
+    ],
+    [
+     "CVIII, 11",
+     "Psalms 108:11"
+    ],
+    [
+     "XXXIX, 16",
+     "Ezekiel 39:16"
+    ],
+    [
+     "VII, 8",
+     "Micah 7:8"
+    ],
+    [
+     "10",
+     "Micah 7:10"
+    ],
+    [
+     "II, 5",
+     "I Samuel 2:5"
+    ],
+    [
+     "IV, 22",
+     "Lamentations 4:22"
+    ],
+    [
+     "I, 1",
+     "Esther 1:1"
+    ],
+    [
+     "XXIV, 19",
+     "Numbers 24:19"
+    ],
+    [
+     "XII, 42",
+     "Exodus 12:42"
+    ],
+    [
+     "IV (III), 17",
+     "Tosefta Eruvin 4"
+    ],
+    [
+     "98ᵃ",
+     "Sanhedrin 98a"
+    ],
+    [
+     "10ᵃ",
+     "Yoma 10a"
+    ],
+    [
+     "XXXVI, 43",
+     "Genesis 36:43"
+    ],
+    [
+     "83, 4",
+     "Bereshit Rabbah 83"
+    ],
+    [
+     "Gen § 40",
+     "Yalkut Shimoni on Torah 40"
+    ],
+    [
+     "6ᵇ",
+     "Megillah 6b"
+    ],
+    [
+     "91, 6",
+     "Bereshit Rabbah 91"
+    ],
+    [
+     "83",
+     "Bereshit Rabbah 83"
+    ]
+   ],
+   "abbr": {
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara",
+    "Cant r": "Canticum rabba (Hohelied)",
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "vgl.": "vergleiche",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "bSanh": "Babylonischer Talmud, Traktat Sanhedrin",
+    "jTaan": "Jerusalemer Talmud (Jeruschalmi), Traktat Taanith",
+    "Ib.": "ibidem (ebenda)",
+    "bMeg": "Babylonischer Talmud, Traktat Megilla",
+    "En Jakob": "En Jacob (Jakob), Wilna (Romm) 1879",
+    "Agg.": "Ausgaben",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "Ex r c.": "Exodus rabba (Midrasch Rabba)",
+    "bMakk": "Babylonischer Talmud, Traktat Makkoth",
+    "ib.": "ibidem (ebenda)",
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Deut r c. 1,": "Deuteronomium rabba (Midrasch Rabba)",
+    "bPesach": "Babylonischer Talmud, Traktat Pesachim",
+    "bTaan": "Babylonischer Talmud, Traktat Taanith",
+    "Sifra": "Sifre / Sifra (halachischer Midrasch)",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "ψ": "Psalm (Tehillim)",
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)",
+    "TErub": "Tosefta, Traktat Erubin",
+    "Zuckerm.": "Zuckermandel (Tosefta, ed. Zuckermandel, Pasewalk 1881)",
+    "Ag.": "Agadath Bereschith, Warschau 1876",
+    "bJoma": "Babylonischer Talmud, Traktat Joma",
+    "Ms. M.": "Handschrift München (s. D. S.)",
+    "Kaftor wa-Pherach": "Kaftor wa-Pherach (כפתור ופרח), ed. Edelmann, Berlin 1852",
+    "REJ": "Revue des Études Juives, Paris",
+    "Rabbinowitz": "Rabbinowitz (s. D. S.)",
+    "Ms.": "Handschrift (Manuskript)",
+    "Vgl.": "vergleiche",
+    "Midr Ag": "Midrasch Agada, ed. Buber, Wien 1894"
+   }
+  },
+  {
+   "id": "n6044",
+   "anchor": "rumi-2",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רומי"
+   ],
+   "hom": "II",
+   "page": null,
+   "words": 106,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6044p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רומי</b> II, pl. רומיים, aram. רומאה, pl. רומאי, <i>n. gent.</i> von רומי I: der Römer. A) Hebr. Pesikta r c. 17 p. 90ᵃ רומיים. bPesach 119ᵃ רומיים. jTerum 46ᶜ₁₁ רומי ועיר. Cant r zu I, 6 רומי בבלון. B) Aram. bBerach 62ᵇ ההוא רומאה, ib. 56ᵃ רומאי, ib. לבי רומאי. bAz 11ᵃ. jErub 21ᵇ₃₆ u. ö. bKethub 61ᵇ רומאה. Trg Habak III, 17 רומאי, Thr I, 19, ib. IV, 17; ib. V, 11 רומאי (ed. Vened. u. Lag., in einigen Agg. ארמאי). Trg O Num XXIV, 24 מרומאי, j II מן דרומאי. S. auch ארמי, ארמיניא.",
+     "html": "<b>רומי</b> II, pl. רומיים, aram. רומאה, pl. רומאי, <i>n. gent.</i> von רומי I: der Römer. A) <abbr class=\"gab\" data-t=\"hebräisch\">Hebr.</abbr> <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 17 p. 90ᵃ רומיים. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Pesachim\">bPesach</abbr> <a class=\"dsrc\" data-sref=\"Pesachim 119a\">119ᵃ</a> רומיים. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth\">jTerum</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Terumot 8:4:15\">46ᶜ₁₁</a> רומי ועיר. <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu I, 6 רומי בבלון. B) <abbr class=\"gab\" data-t=\"aramäisch\">Aram.</abbr> <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Berachoth\">bBerach</abbr> <a class=\"dsrc\" data-sref=\"Berakhot 62b\">62ᵇ</a> ההוא רומאה, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 56ᵃ רומאי, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> לבי רומאי. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Aboda Zara\">bAz</abbr> <a class=\"dsrc\" data-sref=\"Avodah Zarah 11a\">11ᵃ</a>. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Erubin\">jErub</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Eruvin 3:5:2\">21ᵇ₃₆</a> u. ö. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Kethuboth\">bKethub</abbr> <a class=\"dsrc\" data-sref=\"Ketubot 61b\">61ᵇ</a> רומאה. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Habak III, 17 רומאי, Thr <a class=\"dsrc\" data-sref=\"Lamentations 1:19\">I, 19</a>, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> IV, 17; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> V, 11 רומאי (ed. Vened. u. <abbr class=\"gab\" data-t=\"Lagarde (Targum ed. Lagarde)\">Lag.</abbr>, in einigen <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> ארמאי). <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> O Num <a class=\"dsrc\" data-sref=\"Numbers 24:24\">XXIV, 24</a> מרומאי, j II מן דרומאי. S. auch ארמי, ארמיניא."
+    },
+    {
+     "id": "n6044p2",
+     "part": "note",
+     "by": "both",
+     "text": "ארהומיא Cook 25 Römer, pl. [pal. syr. ܪܘܡܝܐ, syr. ܪ̈ܗܘܡܝܐ.]",
+     "html": "ארהומיא <abbr class=\"gab\" data-t=\"Cook, A Glossary of Aramaic Inscriptions\">Cook</abbr> 25 Römer, pl. <span class=\"loew\">[pal. syr. ܪܘܡܝܐ, syr. ܪ̈ܗܘܡܝܐ.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "119ᵃ",
+     "Pesachim 119a"
+    ],
+    [
+     "46ᶜ₁₁",
+     "Jerusalem Talmud Terumot 8:4:15"
+    ],
+    [
+     "62ᵇ",
+     "Berakhot 62b"
+    ],
+    [
+     "11ᵃ",
+     "Avodah Zarah 11a"
+    ],
+    [
+     "21ᵇ₃₆",
+     "Jerusalem Talmud Eruvin 3:5:2"
+    ],
+    [
+     "61ᵇ",
+     "Ketubot 61b"
+    ],
+    [
+     "I, 19",
+     "Lamentations 1:19"
+    ],
+    [
+     "XXIV, 24",
+     "Numbers 24:24"
+    ]
+   ],
+   "abbr": {
+    "Hebr.": "hebräisch",
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)",
+    "bPesach": "Babylonischer Talmud, Traktat Pesachim",
+    "jTerum": "Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth",
+    "Cant r": "Canticum rabba (Hohelied)",
+    "Aram.": "aramäisch",
+    "bBerach": "Babylonischer Talmud, Traktat Berachoth",
+    "ib.": "ibidem (ebenda)",
+    "bAz": "Babylonischer Talmud, Traktat Aboda Zara",
+    "jErub": "Jerusalemer Talmud (Jeruschalmi), Traktat Erubin",
+    "bKethub": "Babylonischer Talmud, Traktat Kethuboth",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Lag.": "Lagarde (Targum ed. Lagarde)",
+    "Agg.": "Ausgaben",
+    "Cook": "Cook, A Glossary of Aramaic Inscriptions"
+   }
+  },
+  {
+   "id": "n6045",
+   "anchor": "rumi-3",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רומי"
+   ],
+   "hom": "III",
+   "page": null,
+   "words": 42,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6045p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רומי</b> III, <i>f.</i> רומית, aram. רומיתא, <i>Adj.</i>, gebildet von רומי I: römisch. A) Hebr. Sifre Num § 124 p. 43ᵃ אזוב רומית. jSota 21ᶜ₁₃ רומי לקרב. B) Aram. bBb 11ᵇ u. bMk 23ᵃ רומיתא. bSabb 110ᵇ היגתא רומיתא gehört viell. ebenfalls hierher.",
+     "html": "<b>רומי</b> III, <i>f.</i> רומית, aram. רומיתא, <i><abbr class=\"gab\" data-t=\"Adjektiv\">Adj.</abbr></i>, gebildet von רומי I: römisch. A) <abbr class=\"gab\" data-t=\"hebräisch\">Hebr.</abbr> <a class=\"dsrc\" data-sref=\"Sifrei Bamidbar 124\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Num § 124</a> p. 43ᵃ אזוב רומית. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sota\">jSota</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sotah 7:1:7\">21ᶜ₁₃</a> רומי לקרב. B) <abbr class=\"gab\" data-t=\"aramäisch\">Aram.</abbr> <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba bathra\">bBb</abbr> <a class=\"dsrc\" data-sref=\"Bava Batra 11b\">11ᵇ</a> u. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Moed katan\">bMk</abbr> <a class=\"dsrc\" data-sref=\"Moed Katan 23a\">23ᵃ</a> רומיתא. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 110b\">110ᵇ</a> היגתא רומיתא gehört viell. ebenfalls hierher."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "Sifre Num § 124",
+     "Sifrei Bamidbar 124"
+    ],
+    [
+     "21ᶜ₁₃",
+     "Jerusalem Talmud Sotah 7:1:7"
+    ],
+    [
+     "11ᵇ",
+     "Bava Batra 11b"
+    ],
+    [
+     "23ᵃ",
+     "Moed Katan 23a"
+    ],
+    [
+     "110ᵇ",
+     "Shabbat 110b"
+    ]
+   ],
+   "abbr": {
+    "Adj.": "Adjektiv",
+    "Hebr.": "hebräisch",
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "jSota": "Jerusalemer Talmud (Jeruschalmi), Traktat Sota",
+    "Aram.": "aramäisch",
+    "bBb": "Babylonischer Talmud, Traktat Baba bathra",
+    "bMk": "Babylonischer Talmud, Traktat Moed katan",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)"
+   }
+  },
+  {
+   "id": "n6046",
+   "anchor": "rumnus",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רומנוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 48,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6046p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רומנוס</b> <i>rōmānoŝ, n. pr.</i> eines Mannes: <i>Ῥωμανός</i> = <i>Romanus</i>. jBikk 64ᵃ₃₄ רומי׳, jSabb 6ᶜ₄₂ ר׳ רומנוס, jMeg 72ᵇ₄₉, bJebam 60ᵇ, jJ. 9ᵇ₇₃, bNedar 38ᵃ; jKidd 66ᵇ₁₈ רומינוס. bSabb 47ᵃ ר׳ רומנוס (Ms. M. מרינוס). S. ארמניוס.",
+     "html": "<b>רומנוס</b> <i>rōmānoŝ, n. pr.</i> eines Mannes: <i>Ῥωμανός</i> = <i>Romanus</i>. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Bikkurim\">jBikk</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Bikkurim 1:4:2\">64ᵃ₃₄</a> רומי׳, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)\">jSabb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shabbat 3:7:7\">6ᶜ₄₂</a> ר׳ רומנוס, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Megilla\">jMeg</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Megillah 1:10:8\">72ᵇ₄₉</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Jebamoth\">bJebam</abbr> <a class=\"dsrc\" data-sref=\"Yevamot 60b\">60ᵇ</a>, jJ. 9ᵇ₇₃, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nedarim\">bNedar</abbr> <a class=\"dsrc\" data-sref=\"Nedarim 38a\">38ᵃ</a>; <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Kidduschin\">jKidd</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Kiddushin 4:10:3\">66ᵇ₁₈</a> רומינוס. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 47a\">47ᵃ</a> ר׳ רומנוס (<abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\">Ms. M.</abbr> מרינוס). S. ארמניוס."
+    },
+    {
+     "id": "n6046p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "<i>Romanus</i> s. auch bei Berliner, Gesch. d. Juden in Rom, I, 84.",
+     "html": "<i>Romanus</i> s. auch bei Berliner, <abbr class=\"gab\" data-t=\"Geschichte\">Gesch.</abbr> d. Juden in Rom, I, 84."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "64ᵃ₃₄",
+     "Jerusalem Talmud Bikkurim 1:4:2"
+    ],
+    [
+     "6ᶜ₄₂",
+     "Jerusalem Talmud Shabbat 3:7:7"
+    ],
+    [
+     "72ᵇ₄₉",
+     "Jerusalem Talmud Megillah 1:10:8"
+    ],
+    [
+     "60ᵇ",
+     "Yevamot 60b"
+    ],
+    [
+     "38ᵃ",
+     "Nedarim 38a"
+    ],
+    [
+     "66ᵇ₁₈",
+     "Jerusalem Talmud Kiddushin 4:10:3"
+    ],
+    [
+     "47ᵃ",
+     "Shabbat 47a"
+    ]
+   ],
+   "abbr": {
+    "jBikk": "Jerusalemer Talmud (Jeruschalmi), Traktat Bikkurim",
+    "jSabb": "Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)",
+    "jMeg": "Jerusalemer Talmud (Jeruschalmi), Traktat Megilla",
+    "bJebam": "Babylonischer Talmud, Traktat Jebamoth",
+    "bNedar": "Babylonischer Talmud, Traktat Nedarim",
+    "jKidd": "Jerusalemer Talmud (Jeruschalmi), Traktat Kidduschin",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "Ms. M.": "Handschrift München (s. D. S.)",
+    "Gesch.": "Geschichte"
+   }
+  },
+  {
+   "id": "n6047",
+   "anchor": "rumnia",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רומניא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 32,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6047p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רומניא</b> <i>rōmanijā, n. pr.</i> eines Landes, viell. <i>Ῥωμανία</i>, vgl. ארמניא. Num r c. 22, 8 ר׳ אבא מרומניא; möglich jedoch, dass nur ein Ort gemeint ist, vgl. Tanch מטות 6 סנגוריא (סרונגיא).",
+     "html": "<b>רומניא</b> <i>rōmanijā, n. pr.</i> eines Landes, viell. <i>Ῥωμανία</i>, <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> ארמניא. <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 22\">22, 8</a> ר׳ אבא מרומניא; möglich jedoch, dass nur ein Ort gemeint ist, <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> מטות 6 סנגוריא (סרונגיא)."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "22, 8",
+     "Bamidbar Rabbah 22"
+    ]
+   ],
+   "abbr": {
+    "vgl.": "vergleiche",
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)"
+   }
+  },
+  {
+   "id": "n6048",
+   "anchor": "runqa",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רונקא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6048p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רונקא</b> s. ריקני.",
+     "html": "<b>רונקא</b> s. <a class=\"dref\" data-q=\"ריקני\">ריקני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ריקני",
+     "hom": [],
+     "to": [
+      "n6058"
+     ],
+     "how": "same consonants"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6049",
+   "anchor": "runqi",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רונקי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 36,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6049p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רונקי</b>? MKelim II, 5 הרונקי LA הרומקי, in TK. bk II, 5 p. 571 steht dafür הרוקמי; ib. bm V, 6 p. 884 הרוקי.",
+     "html": "<b>רונקי</b>? <abbr class=\"gab\" data-t=\"Mischna, Traktat Kelim\">MKelim</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Kelim 2:5\">II, 5</a> הרונקי LA הרומקי, in <abbr class=\"gab\" data-t=\"Tosefta, Traktat Kelim bk\">TK. bk</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Kelim Bava Kamma 2\">II, 5</a> p. 571 steht dafür הרוקמי; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> <abbr class=\"gab\" data-t=\"baba mezia (in T Kelim)\">bm</abbr> V, 6 p. 884 הרוקי."
+    },
+    {
+     "id": "n6049p2",
+     "part": "note",
+     "by": "both",
+     "text": "Maimuni z. St. sagt ausdrücklich, das W. sei griechisch. [Maim. Drnbg הרונקֵי.]",
+     "html": "Maimuni z. St. sagt ausdrücklich, das W. sei griechisch. <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Maimonides\"><span class=\"loew\">Maim.</span></abbr><span class=\"loew\"> Drnbg הרונקֵי.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "II, 5",
+     "Mishnah Kelim 2:5"
+    ],
+    [
+     "II, 5",
+     "Tosefta Kelim Bava Kamma 2"
+    ]
+   ],
+   "abbr": {
+    "MKelim": "Mischna, Traktat Kelim",
+    "TK. bk": "Tosefta, Traktat Kelim bk",
+    "ib.": "ibidem (ebenda)",
+    "bm": "baba mezia (in T Kelim)",
+    "Maim.": "Maimonides"
+   }
+  },
+  {
+   "id": "n6050",
+   "anchor": "runqin",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רונקין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 24,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6050p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>רונקין</b> bei Aruch aus Sifre Dt § 234: אין הרונקין חייבין בציצית, scheint נרויקון <i>Νερβικόν</i> zu sein, s. ארביקה. [Sifre u. Jalk dafür תקרקים?.]",
+     "html": "<b>רונקין</b> bei <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr> aus <a class=\"dsrc\" data-sref=\"Sifrei Devarim 234\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Dt § 234</a>: אין הרונקין חייבין בציצית, scheint נרויקון <i>Νερβικόν</i> zu sein, s. <a class=\"dref\" data-q=\"ארביקה\">ארביקה</a>. <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\"><span class=\"loew\">Sifre</span></abbr><span class=\"loew\"> u. </span><abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\"><span class=\"loew\">Jalk</span></abbr><span class=\"loew\"> dafür תקרקים?.]</span>"
+    }
+   ],
+   "xref": [
+    {
+     "q": "ארביקה",
+     "hom": [],
+     "to": [
+      "n1559"
+     ],
+     "how": "same consonants"
+    }
+   ],
+   "refs": [
+    [
+     "Sifre Dt § 234",
+     "Sifrei Devarim 234"
+    ]
+   ],
+   "abbr": {
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig"
+   }
+  },
+  {
+   "id": "n6051",
+   "anchor": "rupa",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רופא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6051p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רופא</b> s. רופוס.",
+     "html": "<b>רופא</b> s. <a class=\"dref\" data-q=\"רופוס\">רופוס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "רופוס",
+     "hom": [],
+     "to": [
+      "n6052"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6052",
+   "anchor": "rupus",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רופוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 42,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6052p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רופוס</b> <i>rūφoŝ</i>, 1) <i>n. pr.</i> eines römischen Feldherrn: <i>Rufus</i>. S. טורנוס II. 2) <i>n. pr.</i> eines Hundes, s. רופינא. 3) im Allgemeinen ein Mannsname. Cant r zu IV, 12 רופוס, Lev r c. 32, 5 רופא.",
+     "html": "<b>רופוס</b> <i>rūφoŝ</i>, 1) <i>n. pr.</i> eines römischen Feldherrn: <i>Rufus</i>. S. טורנוס II. 2) <i>n. pr.</i> eines Hundes, s. <a class=\"dref\" data-q=\"רופינא\">רופינא</a>. 3) im Allgemeinen ein Mannsname. <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu IV, 12 רופוס, <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 32\">32, 5</a> רופא."
+    },
+    {
+     "id": "n6052p2",
+     "part": "note",
+     "by": "loew",
+     "text": "[ܪܘܦܘܣ PSm 3869 syr. pal. syr.]",
+     "html": "<span class=\"loew\">[ܪܘܦܘܣ </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 3869 syr. pal. syr.]</span>"
+    }
+   ],
+   "xref": [
+    {
+     "q": "רופינא",
+     "hom": [],
+     "to": [
+      "n6055"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "32, 5",
+     "Vayikra Rabbah 32"
+    ]
+   ],
+   "abbr": {
+    "Cant r": "Canticum rabba (Hohelied)",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X"
+   }
+  },
+  {
+   "id": "n6053",
+   "anchor": "rupitun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רופיטון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 29,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6053p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>רופיטון</b> <i>roφītōn, Adj.</i>, <i>ῥοφητόν</i> ein schlürfbares Ei. jNedar 39ᶜ₅₈ ר׳ Erklär. von טרומיטא (s. d. W.) [und die Bemerk. dort: weiches Ei.]",
+     "html": "<b>רופיטון</b> <i>roφītōn, <abbr class=\"gab\" data-t=\"Adjektiv\">Adj.</abbr></i>, <i>ῥοφητόν</i> ein schlürfbares Ei. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Nedarim\">jNedar</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Nedarim 6:1:2\">39ᶜ₅₈</a> ר׳ Erklär. von טרומיטא (s. d. W.) <span class=\"loew\">[und die Bemerk. dort: weiches Ei.]</span>"
+    },
+    {
+     "id": "n6053p2",
+     "part": "note",
+     "by": "loew",
+     "text": "[PSm 3953 ܪܦܝܬܐ = <i>τρομητή</i>. Maarich 98.]",
+     "html": "<span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 3953 ܪܦܝܬܐ = </span><i><span class=\"loew\">τρομητή</span></i><span class=\"loew\">. Maarich 98.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "39ᶜ₅₈",
+     "Jerusalem Talmud Nedarim 6:1:2"
+    ]
+   ],
+   "abbr": {
+    "Adj.": "Adjektiv",
+    "jNedar": "Jerusalemer Talmud (Jeruschalmi), Traktat Nedarim",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X"
+   }
+  },
+  {
+   "id": "n6054",
+   "anchor": "rupil",
+   "kind": "entry",
+   "sign": "*",
+   "heads": [
+    "רופיל"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 69,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6054p1",
+     "part": "main",
+     "by": "both",
+     "text": "*<b>רופיל</b> <i>ruφīl, m.</i>, aram. רופילא, <i>pl.</i> רופילין (רופלין), <i>rufilus</i> od. <i>rufulus</i> Militärtribun. bBm 49ᵇ דבי פרזק רופילא (viell. Eigenname). bSchebuoth 6ᵇ מלכא רופילא אלקפטא, in jSch. 32ᵈ steht dafür רב חיליה. Trg Ruth I, 2 רופילין (ed. Lag. רופלין). Trg I Esth IX, 6. 12 רופילין. Ex r c. 37, 2 קומים ורפוסא Rufus = Rufilus; möglich jedoch crmp. aus פרפוסיטא <i>praepositus</i> Vorgesetzter. Vgl. לופר I. [u. Nachtr. dazu.]",
+     "html": "*<b>רופיל</b> <i>ruφīl, m.</i>, aram. רופילא, <i>pl.</i> רופילין (רופלין), <i>rufilus</i> od. <i>rufulus</i> Militärtribun. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba mezia\">bBm</abbr> <a class=\"dsrc\" data-sref=\"Bava Metzia 49b\">49ᵇ</a> דבי פרזק רופילא (viell. Eigenname). <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Schebuoth\">bSchebuoth</abbr> <a class=\"dsrc\" data-sref=\"Shevuot 6b\">6ᵇ</a> מלכא רופילא אלקפטא, in jSch. 32ᵈ steht dafür רב חיליה. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Ruth <a class=\"dsrc\" data-sref=\"Ruth 1:2\">I, 2</a> רופילין (ed. <abbr class=\"gab\" data-t=\"Lagarde (Targum ed. Lagarde)\">Lag.</abbr> רופלין). <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> I Esth <a class=\"dsrc\" data-sref=\"Esther 9:6\">IX, 6</a>. <a class=\"dsrc\" data-sref=\"Esther 9:12\">12</a> רופילין. <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 37\">37, 2</a> קומים ורפוסא Rufus = Rufilus; möglich jedoch crmp. aus פרפוסיטא <i>praepositus</i> Vorgesetzter. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> לופר I. <span class=\"loew\">[u. Nachtr. dazu.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "49ᵇ",
+     "Bava Metzia 49b"
+    ],
+    [
+     "6ᵇ",
+     "Shevuot 6b"
+    ],
+    [
+     "I, 2",
+     "Ruth 1:2"
+    ],
+    [
+     "IX, 6",
+     "Esther 9:6"
+    ],
+    [
+     "12",
+     "Esther 9:12"
+    ],
+    [
+     "37, 2",
+     "Shemot Rabbah 37"
+    ]
+   ],
+   "abbr": {
+    "bBm": "Babylonischer Talmud, Traktat Baba mezia",
+    "bSchebuoth": "Babylonischer Talmud, Traktat Schebuoth",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Lag.": "Lagarde (Targum ed. Lagarde)",
+    "Ex r c.": "Exodus rabba (Midrasch Rabba)",
+    "Vgl.": "vergleiche"
+   }
+  },
+  {
+   "id": "n6055",
+   "anchor": "rupina",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רופינא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 34,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6055p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רופינא</b> <i>ruφīnā</i>, ein römischer Frauenname: <i>Rufina</i>. Tanch תרומה 3 שני כלבים אחד שמו רופוס ואחד . . . רופינא.",
+     "html": "<b>רופינא</b> <i>ruφīnā</i>, ein römischer Frauenname: <i>Rufina</i>. <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> תרומה 3 שני כלבים אחד שמו רופוס ואחד . . . רופינא."
+    },
+    {
+     "id": "n6055p2",
+     "part": "note",
+     "by": "both",
+     "text": "Vgl. רופוס = רופינוס = לופינוס Zunz Syn. Poesie S. 141. [ܪܘܦܝܢܐ Rufinus PSm 3870.]",
+     "html": "<abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> רופוס = רופינוס = לופינוס Zunz Syn. Poesie S. 141. <span class=\"loew\">[ܪܘܦܝܢܐ Rufinus </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 3870.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Vgl.": "vergleiche",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X"
+   }
+  },
+  {
+   "id": "n6056",
+   "anchor": "ruqi",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רוקי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6056p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רוקי</b> s. רונקי.",
+     "html": "<b>רוקי</b> s. <a class=\"dref\" data-q=\"רונקי\">רונקי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "רונקי",
+     "hom": [],
+     "to": [
+      "n6049"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6057",
+   "anchor": "ruqna",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רוקנא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6057p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רוקנא</b> s. רוקני.",
+     "html": "<b>רוקנא</b> s. <a class=\"dref\" data-q=\"רוקני\">רוקני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "רוקני",
+     "hom": [],
+     "to": [
+      "n6058"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6058",
+   "anchor": "ruqni",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רוקני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 64,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6058p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רוקני</b> <i>ruk¹ni, f.</i>, <i>ρυκάνη</i> lat. <i>runcina</i> Hobel. MKelim XIII, 4 והרוקני. TK. bm III, 9 האיזמל של רוקני (ed. Zolk., ed. Zuckerm. דיקני). Aruch l. רוקנא, s. דיקני.",
+     "html": "<b>רוקני</b> <i>ruk¹ni, f.</i>, <i>ρυκάνη</i> lat. <i>runcina</i> Hobel. <abbr class=\"gab\" data-t=\"Mischna, Traktat Kelim\">MKelim</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Kelim 13:4\">XIII, 4</a> והרוקני. <abbr class=\"gab\" data-t=\"Tosefta, Traktat Kelim bm\">TK. bm</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Kelim Bava Metzia 3\">III, 9</a> האיזמל של רוקני (ed. Zolk., ed. <abbr class=\"gab\" data-t=\"Zuckermandel (Tosefta, ed. Zuckermandel, Pasewalk 1881)\">Zuckerm.</abbr> דיקני). <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr> l. רוקנא, s. <a class=\"dref\" data-q=\"דיקני\">דיקני</a>."
+    },
+    {
+     "id": "n6058p2",
+     "part": "note",
+     "by": "both",
+     "text": "Steph. Thes. VI, 2436; Corssen II² 818. Syr. ܪܘܩܢܐ PSm 1270, bei Hai zu Kelim XIII, 4 רקני, s. J. Löw Aram. Pflanzenn. S. 10 Anm. Arab. رقان Fraenkel S. 255. [Likkute kadmonijoth 212₂. PSm. 3978.]",
+     "html": "<abbr class=\"gab\" data-t=\"Stephanus, Thesaurus, Paris 1831–1854\">Steph</abbr>. Thes. VI, 2436; <abbr class=\"gab\" data-t=\"Corssen, Ueber Aussprache, Vocalismus und Betonung der lateinischen Sprache, 2. Aufl.\">Corssen</abbr> II² 818. <abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܪܘܩܢܐ <abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\">PSm</abbr> 1270, bei Hai zu <a class=\"dsrc\" data-sref=\"Mishnah Kelim 13:4\">Kelim XIII, 4</a> רקני, s. J. Löw <abbr class=\"gab\" data-t=\"aramäisch\">Aram.</abbr> Pflanzenn. S. 10 <abbr class=\"gab\" data-t=\"Anmerkung\">Anm.</abbr> <abbr class=\"gab\" data-t=\"arabisch\">Arab.</abbr> رقان <abbr class=\"gab\" data-t=\"Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886\">Fraenkel</abbr> S. 255. <span class=\"loew\">[Likkute kadmonijoth 212₂. </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\">. 3978.]</span>"
+    }
+   ],
+   "xref": [
+    {
+     "q": "דיקני",
+     "hom": [],
+     "to": [
+      "n2311"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "XIII, 4",
+     "Mishnah Kelim 13:4"
+    ],
+    [
+     "III, 9",
+     "Tosefta Kelim Bava Metzia 3"
+    ],
+    [
+     "Kelim XIII, 4",
+     "Mishnah Kelim 13:4"
+    ]
+   ],
+   "abbr": {
+    "MKelim": "Mischna, Traktat Kelim",
+    "TK. bm": "Tosefta, Traktat Kelim bm",
+    "Zuckerm.": "Zuckermandel (Tosefta, ed. Zuckermandel, Pasewalk 1881)",
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Steph": "Stephanus, Thesaurus, Paris 1831–1854",
+    "Corssen": "Corssen, Ueber Aussprache, Vocalismus und Betonung der lateinischen Sprache, 2. Aufl.",
+    "Syr.": "syrisch",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "Aram.": "aramäisch",
+    "Anm.": "Anmerkung",
+    "Arab.": "arabisch",
+    "Fraenkel": "Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886"
+   }
+  },
+  {
+   "id": "n6059",
+   "anchor": "rzbnith",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רזבנית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6059p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רזבנית</b> s. ארזבונית.",
+     "html": "<b>רזבנית</b> s. <a class=\"dref\" data-q=\"ארזבונית\">ארזבונית</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ארזבונית",
+     "hom": [],
+     "to": [
+      "n1589"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6060",
+   "anchor": "rchuinith",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רחוינית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 19,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6060p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רחוינית</b>? TKelim bm V, 3 הרחוינית שבטרקלינין (ed. Zuckerm., andere Agg. הרחזיונות).",
+     "html": "<b>רחוינית</b>? <abbr class=\"gab\" data-t=\"Tosefta, Traktat Kelim bm\">TKelim bm</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Kelim Bava Metzia 5\">V, 3</a> הרחוינית שבטרקלינין (ed. <abbr class=\"gab\" data-t=\"Zuckermandel (Tosefta, ed. Zuckermandel, Pasewalk 1881)\">Zuckerm.</abbr>, andere <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> הרחזיונות)."
+    },
+    {
+     "id": "n6060p2",
+     "part": "note",
+     "by": "loew",
+     "text": "[Krengel Hausgerät 7. K aus RDK: הדחוונות.]",
+     "html": "<span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Krengel, Das Hausgerät in der Mišnah I, 1898\"><span class=\"loew\">Krengel</span></abbr><span class=\"loew\"> Hausgerät 7. K aus </span><abbr class=\"gab\" data-t=\"Rabbi David Kimchi, Wörterbuch, Neapel 1490\"><span class=\"loew\">RDK</span></abbr><span class=\"loew\">: הדחוונות.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "V, 3",
+     "Tosefta Kelim Bava Metzia 5"
+    ]
+   ],
+   "abbr": {
+    "TKelim bm": "Tosefta, Traktat Kelim bm",
+    "Zuckerm.": "Zuckermandel (Tosefta, ed. Zuckermandel, Pasewalk 1881)",
+    "Agg.": "Ausgaben",
+    "Krengel": "Krengel, Das Hausgerät in der Mišnah I, 1898",
+    "RDK": "Rabbi David Kimchi, Wörterbuch, Neapel 1490"
+   }
+  },
+  {
+   "id": "n6061",
+   "anchor": "rtuq",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "רטוק"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 7,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6061p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רטוק</b> Tanch B. מקץ 11 s. אמפרטור.",
+     "html": "<b>רטוק</b> <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> B. מקץ 11 s. <a class=\"dref\" data-q=\"אמפרטור\">אמפרטור</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אמפרטור",
+     "hom": [],
+     "to": [
+      "n0834"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)"
+   }
+  },
+  {
+   "id": "n6062",
+   "anchor": "rtl",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רטל"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6062p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רטל</b> s. ריטל.",
+     "html": "<b>רטל</b> s. <a class=\"dref\" data-q=\"ריטל\">ריטל</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ריטל",
+     "hom": [],
+     "to": [
+      "n6067"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6063",
+   "anchor": "riaupili",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ריאופילי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6063p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ריאופילי</b> s. דיופלי.",
+     "html": "<b>ריאופילי</b> s. <a class=\"dref\" data-q=\"דיופלי\">דיופלי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דיופלי",
+     "hom": [],
+     "to": [
+      "n2385"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6064",
+   "anchor": "riatuth",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ריאטות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 46,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6064p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>ריאטות</b> in Midr ψ XLVIII, 4, wofür Aruch דיכאות hat, ist in דוכטאות [??] zu emendiren: <i>pl.</i> von <i>ductus</i> Wasserleitung.",
+     "html": "<b>ריאטות</b> in <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 48\">XLVIII, 4</a>, wofür <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr> דיכאות hat, ist in דוכטאות <abbr class=\"gab\" data-t=\"unwahrscheinliche Identification (Löw, „Abkürzungen“)\"><span class=\"loew\">[??]</span></abbr> zu emendiren: <i>pl.</i> von <i>ductus</i> Wasserleitung."
+    },
+    {
+     "id": "n6064p2",
+     "part": "note",
+     "by": "both",
+     "text": "S. Krauss in Magazin XIX, 241. [Unwahrscheinlich.] Viell. רימאות zu lesen: *<i>ῥύμη</i> = <i>στενωπός</i> (s. ניטפאות) Soph. 973 = Strasse, oft in der bibl. Graecität. [??]",
+     "html": "S. Krauss in Magazin XIX, 241. <span class=\"loew\">[Unwahrscheinlich.]</span> <abbr class=\"gab\" data-t=\"vielleicht\">Viell.</abbr> רימאות zu lesen: *<i>ῥύμη</i> = <i>στενωπός</i> (s. <a class=\"dref\" data-q=\"ניטפאות\">ניטפאות</a>) <abbr class=\"gab\" data-t=\"Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888\">Soph</abbr>. 973 = Strasse, oft in der bibl. Graecität. <abbr class=\"gab\" data-t=\"unwahrscheinliche Identification (Löw, „Abkürzungen“)\"><span class=\"loew\">[??]</span></abbr>"
+    }
+   ],
+   "xref": [
+    {
+     "q": "ניטפאות",
+     "hom": [],
+     "to": [
+      "n4059"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "XLVIII, 4",
+     "Midrash Tehillim 48"
+    ]
+   ],
+   "abbr": {
+    "Midr ψ": "Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891",
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "[??]": "unwahrscheinliche Identification (Löw, „Abkürzungen“)",
+    "Viell.": "vielleicht",
+    "Soph": "Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888"
+   }
+  },
+  {
+   "id": "n6065",
+   "anchor": "rigiun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ריגיון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 41,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6065p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ריגיון</b> in der Verbind. ר׳ נהר של אש Pesikta r c. 20 p. 97ᵃᵇ ist viell. = <i>ῥαχία</i> Brandung, Getöse.",
+     "html": "<b>ריגיון</b> in der Verbind. ר׳ נהר של אש <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 20 p. 97ᵃᵇ ist viell. = <i>ῥαχία</i> Brandung, Getöse."
+    },
+    {
+     "id": "n6065p2",
+     "part": "note",
+     "by": "both",
+     "text": "Fürst 211ᵇ. ריגיון Analogiebild. nach § 340. [B. hamidr. III, 84₃₁ 89₁₁ 93₆ MV 324₂₂. Zunz Syn. Poesie 125. Nicht <i>ῥαχία</i>.]",
+     "html": "<abbr class=\"gab\" data-t=\"Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890\">Fürst</abbr> 211ᵇ. ריגיון Analogiebild. nach § 340. <span class=\"loew\">[B. hamidr. III, 84₃₁ 89₁₁ 93₆ </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 324₂₂. Zunz Syn. Poesie 125. Nicht </span><i><span class=\"loew\">ῥαχία</span></i><span class=\"loew\">.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)",
+    "Fürst": "Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890",
+    "MV": "Machzor Vitry, Berlin 1893–1896"
+   }
+  },
+  {
+   "id": "n6066",
+   "anchor": "ritimush",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ריטימוש"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6066p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ריטימוש</b> s. רימוס II.",
+     "html": "<b>ריטימוש</b> s. <a class=\"dref\" data-q=\"רימוס\">רימוס</a> II."
+    }
+   ],
+   "xref": [
+    {
+     "q": "רימוס",
+     "hom": [
+      "II"
+     ],
+     "to": [
+      "n6042"
+     ],
+     "how": "same consonants"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6067",
+   "anchor": "ritl",
+   "kind": "entry",
+   "sign": "*",
+   "heads": [
+    "ריטל"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 44,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6067p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "*<b>ריטל</b> <i>ritel, m.</i>, transpon. aus <i>λίτρα</i> Pfund. jKethub 30ᵇ₆₁ ארבעה ריטלין (pl.); Lekach tob תשא XXX, 13 mehrerem. רטל. S. ליטרא.",
+     "html": "*<b>ריטל</b> <i>ritel, m.</i>, transpon. aus <i>λίτρα</i> Pfund. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Kethuboth\">jKethub</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Ketubot 5:7:3\">30ᵇ₆₁</a> ארבעה ריטלין (pl.); Lekach tob תשא XXX, 13 mehrerem. רטל. S. ליטרא."
+    },
+    {
+     "id": "n6067p2",
+     "part": "note",
+     "by": "both",
+     "text": "Perles Etym. Stud. S. 55 Anm. 1; [ܪ̈ܝܛܠܐ, ܪ̈ܛܠܐ] arab. رطل, Fraenkel S. 202. Zuckermann Talm. Münz. u. Gewichte S. 8 giebt <i>rutilus</i>.",
+     "html": "<abbr class=\"gab\" data-t=\"Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde\">Perles</abbr> Etym. Stud. S. 55 <abbr class=\"gab\" data-t=\"Anmerkung\">Anm.</abbr> 1; <span class=\"loew\">[ܪ̈ܝܛܠܐ, ܪ̈ܛܠܐ]</span> arab. رطل, <abbr class=\"gab\" data-t=\"Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886\">Fraenkel</abbr> S. 202. Zuckermann Talm. Münz. u. Gewichte S. 8 giebt <i>rutilus</i>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "30ᵇ₆₁",
+     "Jerusalem Talmud Ketubot 5:7:3"
+    ]
+   ],
+   "abbr": {
+    "jKethub": "Jerusalemer Talmud (Jeruschalmi), Traktat Kethuboth",
+    "Perles": "Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde",
+    "Anm.": "Anmerkung",
+    "Fraenkel": "Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886"
+   }
+  },
+  {
+   "id": "n6068",
+   "anchor": "rim",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6068p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רים</b> s. אירם I.",
+     "html": "<b>רים</b> s. <a class=\"dref\" data-q=\"אירם\">אירם</a> I."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אירם",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n0639"
+     ],
+     "how": "ס read as ם"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6069",
+   "anchor": "risturn",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ריסטורן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6069p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ריסטורן</b> s. דיסתורא.",
+     "html": "<b>ריסטורן</b> s. <a class=\"dref\" data-q=\"דיסתורא\">דיסתורא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דיסתורא",
+     "hom": [],
+     "to": [
+      "n2452"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6070",
+   "anchor": "risim",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ריסים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6070p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ריסים</b> s. ניסא.",
+     "html": "<b>ריסים</b> s. <a class=\"dref\" data-q=\"ניסא\">ניסא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ניסא",
+     "hom": [],
+     "to": [
+      "n4080"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6071",
+   "anchor": "risiqum",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ריסיקום",
+    "ריסקום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6071p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ריסיקום</b>, <b>ריסקום</b> s. דיסקום I.",
+     "html": "<b>ריסיקום</b>, <b>ריסקום</b> s. <a class=\"dref\" data-q=\"דיסקום\">דיסקום</a> I."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דיסקום",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n2444"
+     ],
+     "how": "ס read as ם"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6072",
+   "anchor": "rithikum",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ריתיכום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6072p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ריתיכום</b> s. דידכא.",
+     "html": "<b>ריתיכום</b> s. <a class=\"dref\" data-q=\"דידכא\">דידכא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דידכא",
+     "hom": [],
+     "to": [
+      "n2356"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6073",
+   "anchor": "rithkauth",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ריתכאות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6073p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ריתכאות</b> s. דורכאות.",
+     "html": "<b>ריתכאות</b> s. <a class=\"dref\" data-q=\"דורכאות\">דורכאות</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דורכאות",
+     "hom": [],
+     "to": [
+      "n2321"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6074",
+   "anchor": "rk",
+   "kind": "entry",
+   "sign": "*",
+   "heads": [
+    "רך"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 67,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6074p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "*<b>רך</b> <i>rak²</i>, <i>m.</i>, aram. רכא ῥήξ = <i>rex</i> König. bBb 4ᵃ לא רכא ולא בר רכא הורדוס (Agg. u. Ar. ed. pr., spätere Aruch-Ausg. ריכא). Vgl. אב למלכא für אברך in Targ Onk., j I u. II Gen XLI, 43.",
+     "html": "*<b>רך</b> <i>rak²</i>, <i>m.</i>, aram. רכא ῥήξ = <i>rex</i> König. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba bathra\">bBb</abbr> <a class=\"dsrc\" data-sref=\"Bava Batra 4a\">4ᵃ</a> לא רכא ולא בר רכא הורדוס (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> u. <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. ed. pr., spätere <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr>-Ausg. ריכא). <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> אב למלכא für אברך in Targ Onk., j I u. II Gen <a class=\"dsrc\" data-sref=\"Genesis 41:43\">XLI, 43</a>."
+    },
+    {
+     "id": "n6074p2",
+     "part": "note",
+     "by": "both",
+     "text": "S. die Note von Fürst in seinem Glossar S. 8. Vgl. noch Bernays, Abhandlungen II, 123. [Geiger jZ III 282 Brüll Centralanz. 57 <i>aryaka</i> altpers. nicht <i>rex</i>.]",
+     "html": "S. die Note von <abbr class=\"gab\" data-t=\"Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890\">Fürst</abbr> in seinem Glossar S. 8. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> noch Bernays, Abhandlungen II, 123. <span class=\"loew\">[Geiger jZ III 282 Brüll Centralanz. 57 </span><i><span class=\"loew\">aryaka</span></i><span class=\"loew\"> altpers. nicht </span><i><span class=\"loew\">rex</span></i><span class=\"loew\">.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "4ᵃ",
+     "Bava Batra 4a"
+    ],
+    [
+     "XLI, 43",
+     "Genesis 41:43"
+    ]
+   ],
+   "abbr": {
+    "bBb": "Babylonischer Talmud, Traktat Baba bathra",
+    "Agg.": "Ausgaben",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Vgl.": "vergleiche",
+    "Fürst": "Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890"
+   }
+  },
+  {
+   "id": "n6075",
+   "anchor": "rmthiqum",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רמתיקום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6075p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רמתיקום</b> s. ראומטיקום.",
+     "html": "<b>רמתיקום</b> s. <a class=\"dref\" data-q=\"ראומטיקום\">ראומטיקום</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ראומטיקום",
+     "hom": [],
+     "to": [
+      "n6030"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6076",
+   "anchor": "rpusa",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רפוסא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6076p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רפוסא</b> s. רופיל.",
+     "html": "<b>רפוסא</b> s. <a class=\"dref\" data-q=\"רופיל\">רופיל</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "רופיל",
+     "hom": [],
+     "to": [
+      "n6054"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6077",
+   "anchor": "rpiun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רפיון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6077p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רפיון</b> s. ריקפיון.",
+     "html": "<b>רפיון</b> s. <a class=\"dref\" data-q=\"ריקפיון\">ריקפיון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ריקפיון",
+     "hom": [],
+     "to": [],
+     "how": "none"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n6078",
+   "anchor": "rthiki",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "רתיכי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n6078p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>רתיכי</b> s. דידכא.",
+     "html": "<b>רתיכי</b> s. <a class=\"dref\" data-q=\"דידכא\">דידכא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דידכא",
+     "hom": [],
+     "to": [
+      "n2356"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  }
+ ]
+}

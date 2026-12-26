@@ -1,0 +1,77 @@
+"""The pieces for the translating agents: the kit's `oskit.pieces` on the dictionary (commands: plan, split, check, merge, status, ...; see
+the kit). A section is a page of data/plan.json, by its key:
+
+  py -3.13 scripts/pieces.py plan zayin-01        py -3.13 scripts/pieces.py split zayin-01:zayin-01 --auto
+
+A row is one paragraph of an entry (id "n2761"). In its German text
+  {r3}     stands behind the third reference of the paragraph: the translator writes {r3} (or {r3:s}) and nothing else
+  [[...]]  is a note of Löw (his square brackets): the English has the same [[...]]
+The "X s. Y." entries are not in the pieces: the build writes both sides of them (3,291 entries)."""
+import json
+import re
+import sys
+
+import common as C
+
+sys.stdout.reconfigure(encoding="utf-8")
+try:
+    from oskit.pieces import Work
+except ImportError:
+    sys.exit("oskit.pieces is not in the installed kit yet: update openseforim-kit (it is in the branch of kit-pieces)")
+
+
+def row_text(p: dict) -> str:
+    k = 0
+
+    def ref(m):
+        nonlocal k
+        k += 1
+        return f"{m.group(1)}{{r{k}}}"
+    t = re.sub(r'<a class="dsrc"[^>]*>(.*?)</a>', ref, p["html"])
+    t = re.sub(r"</?(?:a|abbr)\b[^>]*>", "", t)
+    return loew_marks(t)
+
+
+def loew_marks(t: str) -> str:
+    """Löw's notes from <span class="loew"> to [[...]]. A note that runs over two paragraphs has both marks in each of them."""
+    out, inside, depth = [], False, 0
+    for x in re.split(r"(<[^>]+>|\[|\])", t):
+        if x == '<span class="loew">':
+            inside = True
+        elif x == "</span>":
+            inside = False
+        elif not x or x.startswith("<") or x.isspace():
+            out.append(x)
+        elif not inside:
+            if depth:
+                out.append("]]")
+                depth = 0
+            out.append(x)
+        elif x == "[":
+            out.append("[" if depth else "[[")
+            depth += 1
+        elif x == "]" and depth:
+            depth -= 1
+            out.append("]" if depth else "]]")
+        else:
+            if not depth:
+                out.append("[[")
+                depth = 1
+            out.append(x)
+    return "".join(out) + ("]]" if depth else "")
+
+
+def source(key: str) -> dict:
+    plan = json.loads((C.ROOT / "data" / "plan.json").read_text("utf-8"))["pages"]
+    page = next(p for p in plan if p["key"] == key)
+    recs = C.load_all()
+    ids = [r["id"] for r in recs]
+    main = [{"type": r["kind"], "page": r["page"], "id": r["id"], "text": row_text(p)}
+            for r in recs[ids.index(page["first"]):ids.index(page["last"]) + 1] if r["kind"] != "xref" for p in r["paras"]]
+    return {"main": main, "notes": [], "meta": {"title": f"{page['from']} – {page['to']}", "pages": page["print"]}}
+
+
+WORK = Work(C.ROOT, source, SRC="de", SENTENCES=False, WORDS=3600, CHAPTER=3700, MARK=re.compile(r"(?!x)x"))   # no footnote marks
+
+if __name__ == "__main__":
+    raise SystemExit(WORK.main())

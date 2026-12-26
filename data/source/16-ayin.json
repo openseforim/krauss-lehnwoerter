@@ -1,0 +1,2939 @@
+{
+ "letter": "16-ayin",
+ "source": "Itkin, Samuel Krauss – digital edition (CC BY 4.0)",
+ "entries": [
+  {
+   "id": "n4577",
+   "anchor": "letter-ayin",
+   "kind": "letter",
+   "sign": "",
+   "heads": [
+    "ע"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 24,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4577p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ע</b> <i>ajin</i>, am Anfange der Wörter für א (§ 23) und <i>ε</i> (§ 24), in der Mitte blosses Schriftzeichen (§ 151); wechselt mit א.",
+     "html": "<b>ע</b> <i>ajin</i>, am Anfange der Wörter für א (§ 23) und <i>ε</i> (§ 24), in der Mitte blosses Schriftzeichen (§ 151); wechselt mit א."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4578",
+   "anchor": "ebusti",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עבוסטי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4578p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עבוסטי</b> s. סבסטי.",
+     "html": "<b>עבוסטי</b> s. <a class=\"dref\" data-q=\"סבסטי\">סבסטי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "סבסטי",
+     "hom": [],
+     "to": [
+      "n4172"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4579",
+   "anchor": "enebith",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ענעבית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4579p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ענעבית</b> s. הרבית.",
+     "html": "<b>ענעבית</b> s. <a class=\"dref\" data-q=\"הרבית\">הרבית</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "הרבית",
+     "hom": [],
+     "to": [
+      "n2692"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4580",
+   "anchor": "egrun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עגרון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 17,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4580p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עגרון</b> in TDemai IV, 23 alte Agg., ed. Zuckerm. אגרי, opp. קיסרי; s. אגרו u. אגורי I.",
+     "html": "<b>עגרון</b> in <abbr class=\"gab\" data-t=\"Tosefta, Traktat Demai\">TDemai</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Demai 4\">IV, 23</a> alte <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>, ed. <abbr class=\"gab\" data-t=\"Zuckermandel (Tosefta, ed. Zuckermandel, Pasewalk 1881)\">Zuckerm.</abbr> אגרי, opp. קיסרי; s. <a class=\"dref\" data-q=\"אגרו\">אגרו</a> u. <a class=\"dref\" data-q=\"אגורי\">אגורי</a> I."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אגרו",
+     "hom": [],
+     "to": [
+      "n0131"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "אגורי",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n0107"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "IV, 23",
+     "Tosefta Demai 4"
+    ]
+   ],
+   "abbr": {
+    "TDemai": "Tosefta, Traktat Demai",
+    "Agg.": "Ausgaben",
+    "Zuckerm.": "Zuckermandel (Tosefta, ed. Zuckermandel, Pasewalk 1881)"
+   }
+  },
+  {
+   "id": "n4581",
+   "anchor": "edilrin",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עדילרין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4581p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עדילרין</b> s. ערדלין.",
+     "html": "<b>עדילרין</b> s. <a class=\"dref\" data-q=\"ערדלין\">ערדלין</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ערדלין",
+     "hom": [],
+     "to": [
+      "n4637"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4582",
+   "anchor": "eun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 8,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4582p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עון</b> in Verbindung mit גליון s. און גליון.",
+     "html": "<b>עון</b> in Verbindung mit גליון s. <a class=\"dref\" data-q=\"און\">און</a> גליון."
+    }
+   ],
+   "xref": [
+    {
+     "q": "און",
+     "hom": [],
+     "to": [
+      "n0257"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4583",
+   "anchor": "euna",
+   "kind": "entry",
+   "sign": "*",
+   "heads": [
+    "עונא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 28,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4583p1",
+     "part": "main",
+     "by": "both",
+     "text": "*<b>עונא</b> <i>ʿunā</i> <i>f.</i>, <i>pl.</i> עונות, Stammt. von <i>ἴς ἰνός</i> Faser. Lev r c. 17, 1 אלו הציבום לעונות (l. אלו לציבים ולעונות); s. auch אונין u. אספריטון. [??]",
+     "html": "*<b>עונא</b> <i>ʿunā</i> <i>f.</i>, <i>pl.</i> עונות, Stammt. von <i>ἴς ἰνός</i> Faser. <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 17\">17, 1</a> אלו הציבום לעונות (l. אלו לציבים ולעונות); s. auch <a class=\"dref\" data-q=\"אונין\">אונין</a> u. <a class=\"dref\" data-q=\"אספריטון\">אספריטון</a>. <abbr class=\"gab\" data-t=\"unwahrscheinliche Identification (Löw, „Abkürzungen“)\"><span class=\"loew\">[??]</span></abbr>"
+    }
+   ],
+   "xref": [
+    {
+     "q": "אונין",
+     "hom": [],
+     "to": [
+      "n0270"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "אספריטון",
+     "hom": [],
+     "to": [
+      "n1233"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "17, 1",
+     "Vayikra Rabbah 17"
+    ]
+   ],
+   "abbr": {
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "[??]": "unwahrscheinliche Identification (Löw, „Abkürzungen“)"
+   }
+  },
+  {
+   "id": "n4584",
+   "anchor": "eunqla",
+   "kind": "entry",
+   "sign": "*",
+   "heads": [
+    "עונקלא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 18,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4584p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "*<b>עונקלא</b> <i>ʿunk¹lā</i> <i>m.</i>, <i>ἀγκύλη</i> Haken, Riemen <i>aram.</i> <i>pl.</i> עונקלין. Trg Ezech XL, 43 ועונקלין נפקין. S. אונקלי I.",
+     "html": "*<b>עונקלא</b> <i>ʿunk¹lā</i> <i>m.</i>, <i>ἀγκύλη</i> Haken, Riemen <i>aram.</i> <i>pl.</i> עונקלין. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Ezech <a class=\"dsrc\" data-sref=\"Ezekiel 40:43\">XL, 43</a> ועונקלין נפקין. S. אונקלי I."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XL, 43",
+     "Ezekiel 40:43"
+    ]
+   ],
+   "abbr": {
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)"
+   }
+  },
+  {
+   "id": "n4585",
+   "anchor": "eunqiih",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עונקייה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 17,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4585p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עונקייה</b> in jSabb 8ᵇ₁₁ l. מונקייה nach Jalk Machiri zu Jes. III, 18 (מוניקייא) u. s. מונייק.",
+     "html": "<b>עונקייה</b> in <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)\">jSabb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shabbat 6:2:10\">8ᵇ₁₁</a> l. מונקייה nach <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> Machiri zu Jes. <a class=\"dsrc\" data-sref=\"Isaiah 3:18\">III, 18</a> (מוניקייא) u. s. <a class=\"dref\" data-q=\"מונייק\">מונייק</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "מונייק",
+     "hom": [],
+     "to": [
+      "n3759"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "8ᵇ₁₁",
+     "Jerusalem Talmud Shabbat 6:2:10"
+    ],
+    [
+     "III, 18",
+     "Isaiah 3:18"
+    ]
+   ],
+   "abbr": {
+    "jSabb": "Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig"
+   }
+  },
+  {
+   "id": "n4586",
+   "anchor": "euqmin",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עוקמין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4586p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עוקמין</b> s. ענקמון.",
+     "html": "<b>עוקמין</b> s. <a class=\"dref\" data-q=\"ענקמון\">ענקמון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ענקמון",
+     "hom": [],
+     "to": [
+      "n4621"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4587",
+   "anchor": "etluz",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עטלוז"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4587p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עטלוז</b> s. עטליז.",
+     "html": "<b>עטלוז</b> s. <a class=\"dref\" data-q=\"עטליז\">עטליז</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "עטליז",
+     "hom": [],
+     "to": [
+      "n4588"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4588",
+   "anchor": "etliz",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עטליז"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 32,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4588p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עטליז</b> <i>ʿatliz</i> u. <b>עטליזה</b> <i>ʿatlizā</i>, <i>m.</i>, <i>κατάλυσις</i> Markt, Marktplatz. bAz 11ᵇ עטליזה של עזה (Ar., Agg. עטלוזה zweim.). Midr ha-gadol zu Exod XIV, 2 עטלין l. עטליז. S. אטלים I. u. קטליז.",
+     "html": "<b>עטליז</b> <i>ʿatliz</i> u. <b>עטליזה</b> <i>ʿatlizā</i>, <i>m.</i>, <i>κατάλυσις</i> Markt, Marktplatz. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Aboda Zara\">bAz</abbr> <a class=\"dsrc\" data-sref=\"Avodah Zarah 11b\">11ᵇ</a> עטליזה של עזה (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>., <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> עטלוזה zweim.). Midr ha-gadol zu <abbr class=\"gab\" data-t=\"das Buch Exodus (mit „r“: Exodus rabba)\">Exod</abbr> <a class=\"dsrc\" data-sref=\"Exodus 14:2\">XIV, 2</a> עטלין l. עטליז. S. אטלים I. u. קטליז."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "11ᵇ",
+     "Avodah Zarah 11b"
+    ],
+    [
+     "XIV, 2",
+     "Exodus 14:2"
+    ]
+   ],
+   "abbr": {
+    "bAz": "Babylonischer Talmud, Traktat Aboda Zara",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Agg.": "Ausgaben",
+    "Exod": "das Buch Exodus (mit „r“: Exodus rabba)"
+   }
+  },
+  {
+   "id": "n4589",
+   "anchor": "eidith",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עידית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4589p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עידית</b> s. עירית.",
+     "html": "<b>עידית</b> s. <a class=\"dref\" data-q=\"עירית\">עירית</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "עירית",
+     "hom": [],
+     "to": [
+      "n4600"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4590",
+   "anchor": "eiblih",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עיבליה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4590p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עיבליה</b> s. אפסחתיה.",
+     "html": "<b>עיבליה</b> s. <a class=\"dref\" data-q=\"אפסחתיה\">אפסחתיה</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אפסחתיה",
+     "hom": [],
+     "to": [
+      "n1417"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4591",
+   "anchor": "eili",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עילי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4591p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עילי</b> s. אוולם.",
+     "html": "<b>עילי</b> s. <a class=\"dref\" data-q=\"אוולם\">אוולם</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אוולם",
+     "hom": [],
+     "to": [
+      "n0198"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4592",
+   "anchor": "eimaim",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עימאים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 33,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4592p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עימאים</b> s. אמאוס u. עמסוני.",
+     "html": "<b>עימאים</b> s. <a class=\"dref\" data-q=\"אמאוס\">אמאוס</a> u. <a class=\"dref\" data-q=\"עמסוני\">עמסוני</a>."
+    },
+    {
+     "id": "n4592p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "I Macc III, 40; IV, 3; IX, 50 <i>Ἐμμαουμ</i>; „der Uebersetzer las (im hebr. Texte) אמאום st. ס־“, Schlatter, Zur Topogr. u. Gesch. Palästina's S. 5 A. 2.",
+     "html": "I Macc III, 40; IV, 3; IX, 50 <i>Ἐμμαουμ</i>; „der Uebersetzer las (im hebr. Texte) אמאום st. ס־“, Schlatter, Zur Topogr. u. <abbr class=\"gab\" data-t=\"Geschichte\">Gesch.</abbr> Palästina's S. 5 A. 2."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אמאוס",
+     "hom": [],
+     "to": [
+      "n0795"
+     ],
+     "how": "ס read as ם"
+    },
+    {
+     "q": "עמסוני",
+     "hom": [],
+     "to": [
+      "n4617"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "Gesch.": "Geschichte"
+   }
+  },
+  {
+   "id": "n4593",
+   "anchor": "einuni",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עינוני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4593p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עינוני</b> s. אינייני.",
+     "html": "<b>עינוני</b> s. <a class=\"dref\" data-q=\"אינייני\">אינייני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אינייני",
+     "hom": [],
+     "to": [
+      "n0484"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4594",
+   "anchor": "einutha",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עינותא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 23,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4594p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עינותא</b> <i>f.</i>, Neubild von אוני, Kaufbrief. Thr r zu IV, 18 שרר עינותיה לבר ביתיה; jTaan 69ᵃ₃₂ steht dafür אונית׳׳ (s. d. W.).",
+     "html": "<b>עינותא</b> <i>f.</i>, Neubild von אוני, Kaufbrief. <abbr class=\"gab\" data-t=\"Threni rabba (Klagelieder)\">Thr r</abbr> zu IV, 18 שרר עינותיה לבר ביתיה; <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Taanith\">jTaan</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Taanit 4:5:13\">69ᵃ₃₂</a> steht dafür אונית׳׳ (s. d. W.)."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "69ᵃ₃₂",
+     "Jerusalem Talmud Taanit 4:5:13"
+    ]
+   ],
+   "abbr": {
+    "Thr r": "Threni rabba (Klagelieder)",
+    "jTaan": "Jerusalemer Talmud (Jeruschalmi), Traktat Taanith"
+   }
+  },
+  {
+   "id": "n4595",
+   "anchor": "eish",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עיסה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 37,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4595p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עיסה</b> <i>ʿīŝā</i> <i>f.</i> <i>ἰός</i> Gift. Lev r c. 13, 5 שמשך ע׳ כנחש, wo Mathn. Kehunna bemerkt, es müsse ערסה (wohl = ארס s. d. W.). heissen. Gen r c. 16, 4 steht dafür שף עמה כנחש.",
+     "html": "<b>עיסה</b> <i>ʿīŝā</i> <i>f.</i> <i>ἰός</i> Gift. <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 13\">13, 5</a> שמשך ע׳ כנחש, wo Mathn. Kehunna bemerkt, es müsse ערסה (wohl = ארס s. d. W.). heissen. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 16\">16, 4</a> steht dafür שף עמה כנחש."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "13, 5",
+     "Vayikra Rabbah 13"
+    ],
+    [
+     "16, 4",
+     "Bereshit Rabbah 16"
+    ]
+   ],
+   "abbr": {
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)"
+   }
+  },
+  {
+   "id": "n4596",
+   "anchor": "eiqi",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עיקי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4596p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עיקי</b> s. אלאיקי.",
+     "html": "<b>עיקי</b> s. <a class=\"dref\" data-q=\"אלאיקי\">אלאיקי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אלאיקי",
+     "hom": [],
+     "to": [
+      "n0704"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4597",
+   "anchor": "eiqra",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עיקרא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4597p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עיקרא</b> s. איקא.",
+     "html": "<b>עיקרא</b> s. <a class=\"dref\" data-q=\"איקא\">איקא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "איקא",
+     "hom": [],
+     "to": [
+      "n0615"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4598",
+   "anchor": "eirh",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עירה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 23,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4598p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>עירה</b> <i>ʿērā</i>, <i>f. pl.</i> עירין, <i>εἴριον</i> Wolle. MKelim XXI, 1 בע׳ שאינו עתיד להחזירה. bBk 119ᵇ עירין (Ar., Agg. אירין). S. [aber] אירא.",
+     "html": "<b>עירה</b> <i>ʿērā</i>, <i>f. pl.</i> עירין, <i>εἴριον</i> Wolle. <abbr class=\"gab\" data-t=\"Mischna, Traktat Kelim\">MKelim</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Kelim 21:1\">XXI, 1</a> בע׳ שאינו עתיד להחזירה. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba kamma\">bBk</abbr> <a class=\"dsrc\" data-sref=\"Bava Kamma 119b\">119ᵇ</a> עירין (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>., <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> אירין). S. <span class=\"loew\">[aber]</span> אירא."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XXI, 1",
+     "Mishnah Kelim 21:1"
+    ],
+    [
+     "119ᵇ",
+     "Bava Kamma 119b"
+    ]
+   ],
+   "abbr": {
+    "MKelim": "Mischna, Traktat Kelim",
+    "bBk": "Babylonischer Talmud, Traktat Baba kamma",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Agg.": "Ausgaben"
+   }
+  },
+  {
+   "id": "n4599",
+   "anchor": "eirunith",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עירונית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4599p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עירונית</b> s. אירונית.",
+     "html": "<b>עירונית</b> s. <a class=\"dref\" data-q=\"אירונית\">אירונית</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אירונית",
+     "hom": [],
+     "to": [
+      "n0633"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4600",
+   "anchor": "eirith",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עירית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 65,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4600p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עירית</b> <i>f.</i>, Neubild von <i>αἶρα</i> = <i>lolium</i> Lolch. TSchebiith V, 17 הע׳ שלקטה למאכל בהמה; alte Agg. עידית.",
+     "html": "<b>עירית</b> <i>f.</i>, Neubild von <i>αἶρα</i> = <i>lolium</i> Lolch. <abbr class=\"gab\" data-t=\"Tosefta, Traktat Schebiith\">TSchebiith</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Sheviit 5\">V, 17</a> הע׳ שלקטה למאכל בהמה; alte <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> עידית."
+    },
+    {
+     "id": "n4600p2",
+     "part": "note",
+     "by": "both",
+     "text": "N. Brüll Jahrb. VII, 62; syr. ܐܝܪܐ PSm 167. [BB 147. Ist bloss Transcription, wie ܗܝܪܐ BB 655 ܐܐܝܪܐ BB 4; syr. ܡܡܠܟܘܬܐ ZDMG. XXXIX, 249 und ܐܡܬܢܐ Pflanzennamen S. 133. Mischnisch: זונין; Brüll's Combination von עירית mit <i>αἶρα</i> ist <i>unbedingt zu verwerfen.</i> Das Wort bleibt unerklärt.]",
+     "html": "N. Brüll <abbr class=\"gab\" data-t=\"Jahrbuch\">Jahrb.</abbr> VII, 62; syr. ܐܝܪܐ <abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\">PSm</abbr> 167. <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 147. Ist bloss Transcription, wie ܗܝܪܐ </span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 655 ܐܐܝܪܐ </span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 4; syr. ܡܡܠܟܘܬܐ </span><abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\"><span class=\"loew\">ZDMG</span></abbr><span class=\"loew\">. XXXIX, 249 und ܐܡܬܢܐ Pflanzennamen S. 133. Mischnisch: זונין; Brüll's Combination von עירית mit </span><i><span class=\"loew\">αἶρα</span></i><span class=\"loew\"> ist </span><i><span class=\"loew\">unbedingt zu verwerfen.</span></i><span class=\"loew\"> Das Wort bleibt unerklärt.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "V, 17",
+     "Tosefta Sheviit 5"
+    ]
+   ],
+   "abbr": {
+    "TSchebiith": "Tosefta, Traktat Schebiith",
+    "Agg.": "Ausgaben",
+    "Jahrb.": "Jahrbuch",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "BB": "Bar Bahlul, ed. Duval (syrisches Wörterbuch)",
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft"
+   }
+  },
+  {
+   "id": "n4601",
+   "anchor": "eirnitha",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עירניתא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 16,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4601p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עירניתא</b> <i>f.</i>, Neubild. wahrsch. von <i>εἴριον</i> Baumwolle. jSabb 4ᶜ₂₃ ע׳ als Erkl. von אידן. S. עירה.",
+     "html": "<b>עירניתא</b> <i>f.</i>, <abbr class=\"gab\" data-t=\"Neubildung\">Neubild.</abbr> wahrsch. von <i>εἴριον</i> Baumwolle. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)\">jSabb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shabbat 2:1:2\">4ᶜ₂₃</a> ע׳ als <abbr class=\"gab\" data-t=\"Erklärung\">Erkl.</abbr> von אידן. S. עירה."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "4ᶜ₂₃",
+     "Jerusalem Talmud Shabbat 2:1:2"
+    ]
+   ],
+   "abbr": {
+    "Neubild.": "Neubildung",
+    "jSabb": "Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)",
+    "Erkl.": "Erklärung"
+   }
+  },
+  {
+   "id": "n4602",
+   "anchor": "ekin",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עכין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 32,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4602p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>עכין</b> <i>ʿāk¹in</i>, <i>m. pl.</i> von <i>ἐχῖν[ος]</i> in der Bedeutung Kuchen, welche schlangenartig geflochten sind. bPesach 48ᵇ zweim. עכין. TChalla I, 7 כעכין (Var. ככרין). [כעכין كعك!].",
+     "html": "<b>עכין</b> <i>ʿāk¹in</i>, <i>m. pl.</i> von <i>ἐχῖν[ος]</i> in der Bedeutung Kuchen, welche schlangenartig geflochten sind. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Pesachim\">bPesach</abbr> <a class=\"dsrc\" data-sref=\"Pesachim 48b\">48ᵇ</a> zweim. עכין. <abbr class=\"gab\" data-t=\"Tosefta, Traktat Challa\">TChalla</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Challah 1\">I, 7</a> כעכין (<abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> ככרין). <span class=\"loew\">[כעכין كعك!]</span>."
+    },
+    {
+     "id": "n4602p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "S. Bd. I, 297. כעכין richtig.",
+     "html": "S. Bd. I, 297. כעכין richtig."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "48ᵇ",
+     "Pesachim 48b"
+    ],
+    [
+     "I, 7",
+     "Tosefta Challah 1"
+    ]
+   ],
+   "abbr": {
+    "bPesach": "Babylonischer Talmud, Traktat Pesachim",
+    "TChalla": "Tosefta, Traktat Challa",
+    "Var.": "Variante"
+   }
+  },
+  {
+   "id": "n4603",
+   "anchor": "ekina",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עכינא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4603p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עכינא</b> s. עכן II.",
+     "html": "<b>עכינא</b> s. <a class=\"dref\" data-q=\"עכן\">עכן</a> II."
+    }
+   ],
+   "xref": [
+    {
+     "q": "עכן",
+     "hom": [
+      "II"
+     ],
+     "to": [
+      "n4605"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4604",
+   "anchor": "ekn",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עכן"
+   ],
+   "hom": "I",
+   "page": null,
+   "words": 24,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4604p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>עכן</b> I <i>Verb</i>, gebildet von עכנא: verschlängeln. bSanh 44ᵇ למה נקרא שמו עכן שעיכן עוונותיהן . . . כעכנה [Künstliche, agadische ad hoc Bildung].",
+     "html": "<b>עכן</b> I <i>Verb</i>, gebildet von עכנא: verschlängeln. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sanhedrin\">bSanh</abbr> <a class=\"dsrc\" data-sref=\"Sanhedrin 44b\">44ᵇ</a> למה נקרא שמו עכן שעיכן עוונותיהן . . . כעכנה <span class=\"loew\">[Künstliche, agadische ad hoc Bildung]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "44ᵇ",
+     "Sanhedrin 44b"
+    ]
+   ],
+   "abbr": {
+    "bSanh": "Babylonischer Talmud, Traktat Sanhedrin"
+   }
+  },
+  {
+   "id": "n4605",
+   "anchor": "ekn-2",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עכן"
+   ],
+   "hom": "II",
+   "page": null,
+   "words": 128,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4605p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עכן</b> II u. <b>עכנא</b> <i>ʿek²en</i> u. <i>ek²nā</i>, <i>m.</i> u. <i>f.</i>, eigentlich = עכס <i>ἔχις</i>, welches mit עכנא <i>ἐχῖνος</i> verwechselt wurde: Schlange. Thr r c. 1, 29 עכן בית. Sifre Dt § 321 עכנין für זחלי עפר (Dt XXXII, 24), Jalk Dt § 945 עכינין. Lev r c. 16, 1 כארס של עכנא, Thr r zu III, 18. bBk 117ᵇ ע׳ ע׳ פתחי פיך. bBm 84ᵇ. 85ᵃ. bSabb 62ᵇ כארס של ע׳ (D. S. z. St., Agg. כארס בבעוס l. כא׳ של עכס.) Thr r c. 2, 4 עכנא. bSanh 44ᵇ (s. עכן I). Pesikta 13ᵇ כריסה של ע׳ (l. כאריסה). bBm 59ᵇ u. bBerach 19ᵃ כעכנא s. חכינאי. — עכנא = <i>ἔχις</i> ist oft confundirt mit עכינא = <i>ἔχιδνα</i>: Dt r c. 6, 5 לעכינא, gleich darauf עכנא.",
+     "html": "<b>עכן</b> II u. <b>עכנא</b> <i>ʿek²en</i> u. <i>ek²nā</i>, <i>m.</i> u. <i>f.</i>, eigentlich = עכס <i>ἔχις</i>, welches mit עכנא <i>ἐχῖνος</i> verwechselt wurde: Schlange. <abbr class=\"gab\" data-t=\"Threni rabba (Midrasch Rabba)\">Thr r c.</abbr> <a class=\"dsrc\" data-sref=\"Eichah Rabbah 1\">1, 29</a> עכן בית. <a class=\"dsrc\" data-sref=\"Sifrei Devarim 321\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Dt § 321</a> עכנין für זחלי עפר (Dt <a class=\"dsrc\" data-sref=\"Deuteronomy 32:24\">XXXII, 24</a>), <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 945\">Dt § 945</a> עכינין. <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 16\">16, 1</a> כארס של עכנא, <abbr class=\"gab\" data-t=\"Threni rabba (Klagelieder)\">Thr r</abbr> zu III, 18. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba kamma\">bBk</abbr> <a class=\"dsrc\" data-sref=\"Bava Kamma 117b\">117ᵇ</a> ע׳ ע׳ פתחי פיך. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba mezia\">bBm</abbr> <a class=\"dsrc\" data-sref=\"Bava Metzia 84b\">84ᵇ</a>. 85ᵃ. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 62b\">62ᵇ</a> כארס של ע׳ (<abbr class=\"gab\" data-t=\"Dikduke Sopherim, auch Variae lectiones etc. (Rabbinowitz)\">D. S.</abbr> z. St., <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> כארס בבעוס l. כא׳ של עכס.) <abbr class=\"gab\" data-t=\"Threni rabba (Midrasch Rabba)\">Thr r c.</abbr> <a class=\"dsrc\" data-sref=\"Eichah Rabbah 2\">2, 4</a> עכנא. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sanhedrin\">bSanh</abbr> <a class=\"dsrc\" data-sref=\"Sanhedrin 44b\">44ᵇ</a> (s. <a class=\"dref\" data-q=\"עכן\">עכן</a> I). <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 13ᵇ כריסה של ע׳ (l. כאריסה). <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba mezia\">bBm</abbr> <a class=\"dsrc\" data-sref=\"Bava Metzia 59b\">59ᵇ</a> u. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Berachoth\">bBerach</abbr> <a class=\"dsrc\" data-sref=\"Berakhot 19a\">19ᵃ</a> כעכנא s. <a class=\"dref\" data-q=\"חכינאי\">חכינאי</a>. — עכנא = <i>ἔχις</i> ist oft confundirt mit עכינא = <i>ἔχιδνα</i>: <abbr class=\"gab\" data-t=\"Deuteronomium rabba (Midrasch Rabba)\">Dt r c.</abbr> <a class=\"dsrc\" data-sref=\"Devarim Rabbah 6\">6, 5</a> לעכינא, gleich darauf עכנא."
+    }
+   ],
+   "xref": [
+    {
+     "q": "עכן",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n4604"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "חכינאי",
+     "hom": [],
+     "to": [
+      "n2876",
+      "n2877"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "1, 29",
+     "Eichah Rabbah 1"
+    ],
+    [
+     "Sifre Dt § 321",
+     "Sifrei Devarim 321"
+    ],
+    [
+     "XXXII, 24",
+     "Deuteronomy 32:24"
+    ],
+    [
+     "Dt § 945",
+     "Yalkut Shimoni on Torah 945"
+    ],
+    [
+     "16, 1",
+     "Vayikra Rabbah 16"
+    ],
+    [
+     "117ᵇ",
+     "Bava Kamma 117b"
+    ],
+    [
+     "84ᵇ",
+     "Bava Metzia 84b"
+    ],
+    [
+     "62ᵇ",
+     "Shabbat 62b"
+    ],
+    [
+     "2, 4",
+     "Eichah Rabbah 2"
+    ],
+    [
+     "44ᵇ",
+     "Sanhedrin 44b"
+    ],
+    [
+     "59ᵇ",
+     "Bava Metzia 59b"
+    ],
+    [
+     "19ᵃ",
+     "Berakhot 19a"
+    ],
+    [
+     "6, 5",
+     "Devarim Rabbah 6"
+    ]
+   ],
+   "abbr": {
+    "Thr r c.": "Threni rabba (Midrasch Rabba)",
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Thr r": "Threni rabba (Klagelieder)",
+    "bBk": "Babylonischer Talmud, Traktat Baba kamma",
+    "bBm": "Babylonischer Talmud, Traktat Baba mezia",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "D. S.": "Dikduke Sopherim, auch Variae lectiones etc. (Rabbinowitz)",
+    "Agg.": "Ausgaben",
+    "bSanh": "Babylonischer Talmud, Traktat Sanhedrin",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "bBerach": "Babylonischer Talmud, Traktat Berachoth",
+    "Dt r c.": "Deuteronomium rabba (Midrasch Rabba)"
+   }
+  },
+  {
+   "id": "n4606",
+   "anchor": "ekna",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עכנא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4606p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עכנא</b> s. עכן II.",
+     "html": "<b>עכנא</b> s. <a class=\"dref\" data-q=\"עכן\">עכן</a> II."
+    }
+   ],
+   "xref": [
+    {
+     "q": "עכן",
+     "hom": [
+      "II"
+     ],
+     "to": [
+      "n4605"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4607",
+   "anchor": "eknai",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עכנאי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4607p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עכנאי</b> s. חכינאי II.",
+     "html": "<b>עכנאי</b> s. <a class=\"dref\" data-q=\"חכינאי\">חכינאי</a> II."
+    }
+   ],
+   "xref": [
+    {
+     "q": "חכינאי",
+     "hom": [
+      "II"
+     ],
+     "to": [
+      "n2877"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4608",
+   "anchor": "eks",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עכס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 58,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4608p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עכס</b> <i>ʿek²eŝ</i>, <i>m.</i>, <i>ἔχις</i> Schlange. Mech zu XV, 22 אין אפעה אלא ע׳, ib. שעכס זה. Tanch בשלח 18 (T. B. 17), Jalk Jer § 266. Auf עכס = <i>ἔχις</i> wird auch angespielt in jSabb 8ᵇ₅₅ (s. סקורדקין), in Lev r c. 16,1 u. Pesikta 132ᵇ (s. דרקון).",
+     "html": "<b>עכס</b> <i>ʿek²eŝ</i>, <i>m.</i>, <i>ἔχις</i> Schlange. <abbr class=\"gab\" data-t=\"Mechiltha, ed. Weiss, Wien 1865; die Seitenzahlen beziehen sich auf ed. Friedmann, Wien 1870\">Mech</abbr> zu XV, 22 אין אפעה אלא ע׳, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> שעכס זה. <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> בשלח 18 (T. B. 17), <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 266\">Jer § 266</a>. Auf עכס = <i>ἔχις</i> wird auch angespielt in <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)\">jSabb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shabbat 6:2:10\">8ᵇ₅₅</a> (s. <a class=\"dref\" data-q=\"סקורדקין\">סקורדקין</a>), in <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 16\">16</a>,1 u. <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 132ᵇ (s. <a class=\"dref\" data-q=\"דרקון\">דרקון</a>)."
+    },
+    {
+     "id": "n4608p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "Ueber die ganze Wortsippe von עכס—עכין s. Exc. No. 3.",
+     "html": "Ueber die ganze Wortsippe von עכס—עכין s. Exc. No. 3."
+    }
+   ],
+   "xref": [
+    {
+     "q": "סקורדקין",
+     "hom": [],
+     "to": [],
+     "how": "none"
+    },
+    {
+     "q": "דרקון",
+     "hom": [],
+     "to": [
+      "n2557"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "Jer § 266",
+     "Yalkut Shimoni on Nach 266"
+    ],
+    [
+     "8ᵇ₅₅",
+     "Jerusalem Talmud Shabbat 6:2:10"
+    ],
+    [
+     "16",
+     "Vayikra Rabbah 16"
+    ]
+   ],
+   "abbr": {
+    "Mech": "Mechiltha, ed. Weiss, Wien 1865; die Seitenzahlen beziehen sich auf ed. Friedmann, Wien 1870",
+    "ib.": "ibidem (ebenda)",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "jSabb": "Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868"
+   }
+  },
+  {
+   "id": "n4609",
+   "anchor": "eksai",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עכסאי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 24,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4609p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עכסאי</b> <i>ʿak²ŝaj</i> <i>n. pr.</i> eines Mannes: <i>Ἄξιος</i>. Tanch בראשית 13 ר׳ יונתן בן עכסאי, Seder ha-Doroth s. v. <i>Jonathan</i> (Warschau 1891 p. 140ᵇ) עכמאי.",
+     "html": "<b>עכסאי</b> <i>ʿak²ŝaj</i> <i>n. pr.</i> eines Mannes: <i>Ἄξιος</i>. <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> בראשית 13 ר׳ יונתן בן עכסאי, <abbr class=\"gab\" data-t=\"Seder ha-Doroth (Krauss, Warschau 1891; Löw ed. Naftali Maskileison, Warschau 1883)\">Seder ha-Doroth</abbr> s. v. <i>Jonathan</i> (Warschau 1891 p. 140ᵇ) עכמאי."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Seder ha-Doroth": "Seder ha-Doroth (Krauss, Warschau 1891; Löw ed. Naftali Maskileison, Warschau 1883)"
+   }
+  },
+  {
+   "id": "n4610",
+   "anchor": "eksilu",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עכסילו"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 51,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4610p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עכסילו</b>, wahrsch. crmp. aus <b>עפסולי</b> <i>ʿapŝōlī</i>, <i>f.</i> <i>ψωλή</i> penis erectus et denudatus. Gen r c. 98,20 ותשב באיתן קשתו זו עכסילו שהוא עושה במזל קשת. Vgl. bSota 36ᵇ קשתו.",
+     "html": "<b>עכסילו</b>, wahrsch. crmp. aus <b>עפסולי</b> <i>ʿapŝōlī</i>, <i>f.</i> <i>ψωλή</i> penis erectus et denudatus. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 98\">98</a>,20 ותשב באיתן קשתו זו עכסילו שהוא עושה במזל קשת. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sota\">bSota</abbr> <a class=\"dsrc\" data-sref=\"Sotah 36b\">36ᵇ</a> קשתו."
+    },
+    {
+     "id": "n4610p2",
+     "part": "note",
+     "by": "both",
+     "text": "Siehe § 23 A Anm. [<i>ψωλή</i> nur: membrum virile, in specie anterior pars eius cum praeputio. Uebrigens ist die Erklärung <i>nicht annehmbar</i>].",
+     "html": "Siehe § 23 A <abbr class=\"gab\" data-t=\"Anmerkung\">Anm.</abbr> <span class=\"loew\">[</span><i><span class=\"loew\">ψωλή</span></i><span class=\"loew\"> nur: membrum virile, in specie anterior pars eius cum praeputio. Uebrigens ist die Erklärung </span><i><span class=\"loew\">nicht annehmbar</span></i><span class=\"loew\">]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "98",
+     "Bereshit Rabbah 98"
+    ],
+    [
+     "36ᵇ",
+     "Sotah 36b"
+    ]
+   ],
+   "abbr": {
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Vgl.": "vergleiche",
+    "bSota": "Babylonischer Talmud, Traktat Sota",
+    "Anm.": "Anmerkung"
+   }
+  },
+  {
+   "id": "n4611",
+   "anchor": "ekebith",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עכעבית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4611p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עכעבית</b> s. הרבית.",
+     "html": "<b>עכעבית</b> s. <a class=\"dref\" data-q=\"הרבית\">הרבית</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "הרבית",
+     "hom": [],
+     "to": [
+      "n2692"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4612",
+   "anchor": "elgs",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עלגס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4612p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עלגס</b> s. עקלגס.",
+     "html": "<b>עלגס</b> s. <a class=\"dref\" data-q=\"עקלגס\">עקלגס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "עקלגס",
+     "hom": [],
+     "to": [
+      "n4632"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4613",
+   "anchor": "eluain",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עלואין",
+    "עלויים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4613p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עלואין</b>, <b>עלויים</b> s. אלוא.",
+     "html": "<b>עלואין</b>, <b>עלויים</b> s. <a class=\"dref\" data-q=\"אלוא\">אלוא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אלוא",
+     "hom": [],
+     "to": [
+      "n0710"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4614",
+   "anchor": "emida",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עמידא",
+    "עמידה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 79,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4614p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עמידא</b> u. <b>עמידה</b> <i>ʿamīdā</i>, <i>m.</i>, Stammf. von <i>ἀμίς -ίδος</i> Nachtgeschirr. Gen r c. 39,15 תמן קורין לפעלא טבא עמלא ולהרהון של מימי רגלים ע׳ (so ist nach Jalk Jos § 17 (ed. Venedig עמירה) u. Ar. s. v. הרהון zu lesen). jSabb 11ᵈ₃₀ u. jAz 43ᵃ₇₃ dass.",
+     "html": "<b>עמידא</b> u. <b>עמידה</b> <i>ʿamīdā</i>, <i>m.</i>, Stammf. von <i>ἀμίς -ίδος</i> Nachtgeschirr. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 39\">39</a>,15 תמן קורין לפעלא טבא עמלא ולהרהון של מימי רגלים ע׳ (so ist nach <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 17\">Jos § 17</a> (ed. Venedig עמירה) u. <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. s. v. הרהון zu lesen). <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)\">jSabb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shabbat 9:1:2\">11ᵈ₃₀</a> u. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 3:5:4\">43ᵃ₇₃</a> dass."
+    },
+    {
+     "id": "n4614p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "Syr. ܐܡܘܠܘܢ PSm 229 u. ܠܡܘܡܐ. Mussaf., Sachs I, 147, A. Brüll Fremdspr. Redensarten S. 37 ff.; N. Brüll, Jahrb. I, 25, L. III, 661ᵇ u. Fürst 161ᵇ. Anders K. VI, 213ᵇ.",
+     "html": "<abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܐܡܘܠܘܢ <abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\">PSm</abbr> 229 u. ܠܡܘܡܐ. Mussaf., <abbr class=\"gab\" data-t=\"Sachs, M., Beiträge zur Sprach- und Alterthumsforschung, Berlin 1852, 1854\">Sachs</abbr> I, 147, A. Brüll Fremdspr. Redensarten S. 37 ff.; N. Brüll, <abbr class=\"gab\" data-t=\"Jahrbuch\">Jahrb.</abbr> I, 25, <abbr class=\"gab\" data-t=\"Levy, Neuhebräisches und Chaldäisches Wörterbuch\">L</abbr>. III, 661ᵇ u. <abbr class=\"gab\" data-t=\"Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890\">Fürst</abbr> 161ᵇ. Anders <abbr class=\"gab\" data-t=\"Kohut (Aruch completum)\">K</abbr>. VI, 213ᵇ."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "39",
+     "Bereshit Rabbah 39"
+    ],
+    [
+     "Jos § 17",
+     "Yalkut Shimoni on Nach 17"
+    ],
+    [
+     "11ᵈ₃₀",
+     "Jerusalem Talmud Shabbat 9:1:2"
+    ],
+    [
+     "43ᵃ₇₃",
+     "Jerusalem Talmud Avodah Zarah 3:5:4"
+    ]
+   ],
+   "abbr": {
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "jSabb": "Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)",
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara",
+    "Syr.": "syrisch",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "Sachs": "Sachs, M., Beiträge zur Sprach- und Alterthumsforschung, Berlin 1852, 1854",
+    "Jahrb.": "Jahrbuch",
+    "L": "Levy, Neuhebräisches und Chaldäisches Wörterbuch",
+    "Fürst": "Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890",
+    "K": "Kohut (Aruch completum)"
+   }
+  },
+  {
+   "id": "n4615",
+   "anchor": "emilh",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עמילה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 58,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4615p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עמילה</b> <i>ʿamilā</i> u. <b>עמילן</b> <i>ʿamilon</i>, <i>ἄμυλον</i> Kraftmehl. bPesach 37ᵇ בפת עמילה opp. בפת שאינו עמילה, bBeza 22ᵇ. MPesach III, 1 עמילן של טבחים (Ms. Kaufm. אֲמֵילָן) s. bP. 42ᵇ u. jP. 29ᵈ₄₆. bBm 86ᵇ לעמילן.",
+     "html": "<b>עמילה</b> <i>ʿamilā</i> u. <b>עמילן</b> <i>ʿamilon</i>, <i>ἄμυλον</i> Kraftmehl. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Pesachim\">bPesach</abbr> <a class=\"dsrc\" data-sref=\"Pesachim 37b\">37ᵇ</a> בפת עמילה opp. בפת שאינו עמילה, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Beza\">bBeza</abbr> <a class=\"dsrc\" data-sref=\"Beitzah 22b\">22ᵇ</a>. <abbr class=\"gab\" data-t=\"Mischna, Traktat Pesachim\">MPesach</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Pesachim 3:1\">III, 1</a> עמילן של טבחים (<abbr class=\"gab\" data-t=\"Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)\">Ms. Kaufm.</abbr> אֲמֵילָן) s. bP. 42ᵇ u. jP. 29ᵈ₄₆. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba mezia\">bBm</abbr> <a class=\"dsrc\" data-sref=\"Bava Metzia 86b\">86ᵇ</a> לעמילן."
+    },
+    {
+     "id": "n4615p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "<i>ἄμυλος</i> Symmach. Ex. XVI, 31, Aqu. <i>ἀμύλιον</i>. Syrohexapl. ܐܡܘܠܝܢ für צפיחית. Roman. Formen Diez Gr.³ I, 204. Rülf, Aram. Talm. Dialecte S. 27.",
+     "html": "<i>ἄμυλος</i> Symmach. Ex. <a class=\"dsrc\" data-sref=\"Exodus 16:31\">XVI, 31</a>, Aqu. <i>ἀμύλιον</i>. Syrohexapl. ܐܡܘܠܝܢ für צפיחית. Roman. Formen Diez Gr.³ I, 204. Rülf, <abbr class=\"gab\" data-t=\"aramäisch\">Aram.</abbr> Talm. Dialecte S. 27."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "37ᵇ",
+     "Pesachim 37b"
+    ],
+    [
+     "22ᵇ",
+     "Beitzah 22b"
+    ],
+    [
+     "III, 1",
+     "Mishnah Pesachim 3:1"
+    ],
+    [
+     "86ᵇ",
+     "Bava Metzia 86b"
+    ],
+    [
+     "XVI, 31",
+     "Exodus 16:31"
+    ]
+   ],
+   "abbr": {
+    "bPesach": "Babylonischer Talmud, Traktat Pesachim",
+    "bBeza": "Babylonischer Talmud, Traktat Beza",
+    "MPesach": "Mischna, Traktat Pesachim",
+    "Ms. Kaufm.": "Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)",
+    "bBm": "Babylonischer Talmud, Traktat Baba mezia",
+    "Aram.": "aramäisch"
+   }
+  },
+  {
+   "id": "n4616",
+   "anchor": "emiqun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עמיקון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 92,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4616p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>עמיקון</b> <i>Verb</i> in gr. Conjugation: <i>ὀμιχοῦν</i> <i>mingere</i>. Trg Amos VI, 4 ועימקון על ערסתהון (ed. Lagarde, l. ועמיקון. Levita עומקון, Ar. ועמקיין, alte Agg. ועומקיין). Ib. VI, 7 ומכבין für סרוחים. [Kimchi z. St. ausdrücklich 1) ומכבי 2) מכבין 2 LAA.]",
+     "html": "<b>עמיקון</b> <i>Verb</i> in gr. Conjugation: <i>ὀμιχοῦν</i> <i>mingere</i>. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Amos VI, 4 ועימקון על ערסתהון (ed. Lagarde, l. ועמיקון. Levita עומקון, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. ועמקיין, alte <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> ועומקיין). <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">Ib.</abbr> VI, 7 ומכבין für סרוחים. <span class=\"loew\">[Kimchi z. St. ausdrücklich 1) ומכבי 2) מכבין 2 LAA.]</span>"
+    },
+    {
+     "id": "n4616p2",
+     "part": "note",
+     "by": "both",
+     "text": "§ 284, 10. [<i>Sachlich und sprachlich unmöglich.</i> Targ. meint: sie liegen auf schwellenden Betten, so dass sie <i>tief</i> in die Unterbetten sinken, das ist עמק. Es gehört zu עמק ܥܡܝܩ <i>tief</i>, nicht zu עמק עקם ܥܩܡ!] Form u. Gebrauch des Wortes spricht entschieden für die Bd. I, 277 begründete Bedeutung. [Nein.]",
+     "html": "§ 284, 10. <span class=\"loew\">[</span><i><span class=\"loew\">Sachlich und sprachlich unmöglich.</span></i><span class=\"loew\"> Targ. meint: sie liegen auf schwellenden Betten, so dass sie </span><i><span class=\"loew\">tief</span></i><span class=\"loew\"> in die Unterbetten sinken, das ist עמק. Es gehört zu עמק ܥܡܝܩ </span><i><span class=\"loew\">tief</span></i><span class=\"loew\">, nicht zu עמק עקם ܥܩܡ!]</span> Form u. Gebrauch des Wortes spricht entschieden für die Bd. I, 277 begründete Bedeutung. <span class=\"loew\">[Nein.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Agg.": "Ausgaben",
+    "Ib.": "ibidem (ebenda)"
+   }
+  },
+  {
+   "id": "n4617",
+   "anchor": "emsuni",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עמסוני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 15,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4617p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עמסוני</b> in der Verb. נחמיה הע׳ Nehemja aus Emmaus, <i>Adj.</i>, Neubild. von עימאוס s. אמאוס.",
+     "html": "<b>עמסוני</b> in der Verb. נחמיה הע׳ Nehemja aus Emmaus, <i><abbr class=\"gab\" data-t=\"Adjektiv\">Adj.</abbr></i>, <abbr class=\"gab\" data-t=\"Neubildung\">Neubild.</abbr> von עימאוס s. <a class=\"dref\" data-q=\"אמאוס\">אמאוס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אמאוס",
+     "hom": [],
+     "to": [
+      "n0795"
+     ],
+     "how": "ס read as ם"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "Adj.": "Adjektiv",
+    "Neubild.": "Neubildung"
+   }
+  },
+  {
+   "id": "n4618",
+   "anchor": "enbul",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ענבול"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 52,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4618p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ענבול</b> <i>ʿenβōl</i> <i>m.</i>, <i>ἔμβολον</i> Klöppel in der Schelle. Sifre Num § 24 החצונים זג׳ והפנימי עינביל (l. עינבול), Num r c. 10,9 ענבל. MKelim XIV, 4 הענבל (Agg., Ar. העינבול). MPara XII, 8 הזוג׳ והענבול (Ms. Kaufm. עֶנבּוֹל). bSabb 58ᵇ <i>pl.</i> עינבוליהן. bZebach 88ᵇ עינבלין (Agg., Ar. אנבולין), s. אמבול u. אנבול.",
+     "html": "<b>ענבול</b> <i>ʿenβōl</i> <i>m.</i>, <i>ἔμβολον</i> Klöppel in der Schelle. <a class=\"dsrc\" data-sref=\"Sifrei Bamidbar 24\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Num § 24</a> החצונים זג׳ והפנימי עינביל (l. עינבול), <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 10\">10</a>,9 ענבל. <abbr class=\"gab\" data-t=\"Mischna, Traktat Kelim\">MKelim</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Kelim 14:4\">XIV, 4</a> הענבל (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. העינבול). <abbr class=\"gab\" data-t=\"Mischna, Traktat Para\">MPara</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Parah 12:8\">XII, 8</a> הזוג׳ והענבול (<abbr class=\"gab\" data-t=\"Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)\">Ms. Kaufm.</abbr> עֶנבּוֹל). <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 58b\">58ᵇ</a> <i>pl.</i> עינבוליהן. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sebachim\">bZebach</abbr> <a class=\"dsrc\" data-sref=\"Zevachim 88b\">88ᵇ</a> עינבלין (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. אנבולין), s. <a class=\"dref\" data-q=\"אמבול\">אמבול</a> u. <a class=\"dref\" data-q=\"אנבול\">אנבול</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אמבול",
+     "hom": [],
+     "to": [
+      "n0797"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "אנבול",
+     "hom": [],
+     "to": [
+      "n0841"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "Sifre Num § 24",
+     "Sifrei Bamidbar 24"
+    ],
+    [
+     "10",
+     "Bamidbar Rabbah 10"
+    ],
+    [
+     "XIV, 4",
+     "Mishnah Kelim 14:4"
+    ],
+    [
+     "XII, 8",
+     "Mishnah Parah 12:8"
+    ],
+    [
+     "58ᵇ",
+     "Shabbat 58b"
+    ],
+    [
+     "88ᵇ",
+     "Zevachim 88b"
+    ]
+   ],
+   "abbr": {
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "MKelim": "Mischna, Traktat Kelim",
+    "Agg.": "Ausgaben",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "MPara": "Mischna, Traktat Para",
+    "Ms. Kaufm.": "Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "bZebach": "Babylonischer Talmud, Traktat Sebachim"
+   }
+  },
+  {
+   "id": "n4619",
+   "anchor": "enbl",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ענבל"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4619p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ענבל</b> s. ענבול.",
+     "html": "<b>ענבל</b> s. <a class=\"dref\" data-q=\"ענבול\">ענבול</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ענבול",
+     "hom": [],
+     "to": [
+      "n4618"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4620",
+   "anchor": "eniini",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ענייני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4620p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ענייני</b> s. אינייני.",
+     "html": "<b>ענייני</b> s. <a class=\"dref\" data-q=\"אינייני\">אינייני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אינייני",
+     "hom": [],
+     "to": [
+      "n0484"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4621",
+   "anchor": "enqmun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ענקמון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 48,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4621p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>ענקמון</b> in Gen r c. 65, 11, ענקמין Jalk Gen § 114, עוקמין Jalk Jer § 332, jedoch אספתרין Cant r zu II, 15 u. מכתיב טירוניא Agad. Beresch c. 40, 3 <i>incomma</i>, Militärmass [encomma, Hieronymus.]",
+     "html": "<b>ענקמון</b> in <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 65\">65, 11</a>, ענקמין <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 114\">Gen § 114</a>, עוקמין <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 332\">Jer § 332</a>, jedoch אספתרין <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu II, 15 u. מכתיב טירוניא <abbr class=\"gab\" data-t=\"Agadath Bereschith, Warschau 1876\">Agad.</abbr> Beresch c. 40, 3 <i>incomma</i>, Militärmass <span class=\"loew\">[encomma, Hieronymus.]</span>"
+    },
+    {
+     "id": "n4621p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "Perles Monatsschrift 1892 S. 116 u. Fürst ib. 1894 S. 305 <i>decumani</i>.",
+     "html": "<abbr class=\"gab\" data-t=\"Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde\">Perles</abbr> <abbr class=\"gab\" data-t=\"Monatsschrift für Geschichte und Wissenschaft des Judenthums\">Monatsschrift</abbr> 1892 S. 116 u. <abbr class=\"gab\" data-t=\"Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890\">Fürst</abbr> <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 1894 S. 305 <i>decumani</i>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "65, 11",
+     "Bereshit Rabbah 65"
+    ],
+    [
+     "Gen § 114",
+     "Yalkut Shimoni on Torah 114"
+    ],
+    [
+     "Jer § 332",
+     "Yalkut Shimoni on Nach 332"
+    ]
+   ],
+   "abbr": {
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Cant r": "Canticum rabba (Hohelied)",
+    "Agad.": "Agadath Bereschith, Warschau 1876",
+    "Perles": "Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde",
+    "Monatsschrift": "Monatsschrift für Geschichte und Wissenschaft des Judenthums",
+    "Fürst": "Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890",
+    "ib.": "ibidem (ebenda)"
+   }
+  },
+  {
+   "id": "n4622",
+   "anchor": "enthdria",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ענתדריא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4622p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ענתדריא</b> s. ענתונד׳.",
+     "html": "<b>ענתדריא</b> s. <a class=\"dref\" data-q=\"ענתונד\">ענתונד׳</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ענתונד׳",
+     "hom": [],
+     "to": [
+      "n4623"
+     ],
+     "how": "group of words"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4623",
+   "anchor": "enthundria",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ענתונדריא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 34,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4623p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ענתונדריא</b> <i>Nom. gent.</i> von <i>Ἄντανδρος</i>, einer Stadt in Mysien. jSchekal 49ᵈ₂, jTaan 65ᶜ₂₃, 67ᶜ₂₄ ר׳ יודן ענתונדריא, jSabb 12ᵃ₆₄ ר׳ יודן ענתדרייא, jBerach 7ᶜ₅ ענתורדיא, ib. 8ᵃ₁₉ ענתוריא crmp. aus ענתדריא, jErub 20ᵇ₄₇ ענתודריא.",
+     "html": "<b>ענתונדריא</b> <i>Nom. gent.</i> von <i>Ἄντανδρος</i>, einer Stadt in Mysien. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Schekalim\">jSchekal</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shekalim 6:1:9\">49ᵈ₂</a>, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Taanith\">jTaan</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Taanit 2:2:2\">65ᶜ₂₃</a>, 67ᶜ₂₄ ר׳ יודן ענתונדריא, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)\">jSabb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shabbat 9:2:3\">12ᵃ₆₄</a> ר׳ יודן ענתדרייא, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth\">jBerach</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Berakhot 4:1:22\">7ᶜ₅</a> ענתורדיא, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 8ᵃ₁₉ ענתוריא crmp. aus ענתדריא, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Erubin\">jErub</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Eruvin 2:4:2\">20ᵇ₄₇</a> ענתודריא."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "49ᵈ₂",
+     "Jerusalem Talmud Shekalim 6:1:9"
+    ],
+    [
+     "65ᶜ₂₃",
+     "Jerusalem Talmud Taanit 2:2:2"
+    ],
+    [
+     "12ᵃ₆₄",
+     "Jerusalem Talmud Shabbat 9:2:3"
+    ],
+    [
+     "7ᶜ₅",
+     "Jerusalem Talmud Berakhot 4:1:22"
+    ],
+    [
+     "20ᵇ₄₇",
+     "Jerusalem Talmud Eruvin 2:4:2"
+    ]
+   ],
+   "abbr": {
+    "jSchekal": "Jerusalemer Talmud (Jeruschalmi), Traktat Schekalim",
+    "jTaan": "Jerusalemer Talmud (Jeruschalmi), Traktat Taanith",
+    "jSabb": "Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)",
+    "jBerach": "Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth",
+    "ib.": "ibidem (ebenda)",
+    "jErub": "Jerusalemer Talmud (Jeruschalmi), Traktat Erubin"
+   }
+  },
+  {
+   "id": "n4624",
+   "anchor": "enthuria",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ענתוריא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4624p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ענתוריא</b> s. ענתונדריא.",
+     "html": "<b>ענתוריא</b> s. <a class=\"dref\" data-q=\"ענתונדריא\">ענתונדריא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ענתונדריא",
+     "hom": [],
+     "to": [
+      "n4623"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4625",
+   "anchor": "esia",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עסיא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4625p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עסיא</b> s. אסיא.",
+     "html": "<b>עסיא</b> s. <a class=\"dref\" data-q=\"אסיא\">אסיא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אסיא",
+     "hom": [],
+     "to": [
+      "n1156"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4626",
+   "anchor": "esla",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עסלא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4626p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עסלא</b> s. אסלא.",
+     "html": "<b>עסלא</b> s. <a class=\"dref\" data-q=\"אסלא\">אסלא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אסלא",
+     "hom": [],
+     "to": [
+      "n1178"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4627",
+   "anchor": "epiin",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עפיין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 16,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4627p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עפיין</b> <i>ʿaφjōn.</i>, <i>m.</i>, <i>ἀφύη</i> eine Art Sardellen. bAz 39ᵃ עפיין (Ar., Agg. crmp. האפיץ). S. אפיין.",
+     "html": "<b>עפיין</b> <i>ʿaφjōn.</i>, <i>m.</i>, <i>ἀφύη</i> eine Art Sardellen. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Aboda Zara\">bAz</abbr> <a class=\"dsrc\" data-sref=\"Avodah Zarah 39a\">39ᵃ</a> עפיין (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>., <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> crmp. האפיץ). S. אפיין."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "39ᵃ",
+     "Avodah Zarah 39a"
+    ]
+   ],
+   "abbr": {
+    "bAz": "Babylonischer Talmud, Traktat Aboda Zara",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Agg.": "Ausgaben"
+   }
+  },
+  {
+   "id": "n4628",
+   "anchor": "epits",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עפיץ"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4628p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עפיץ</b> s. עפיין u. אפיין.",
+     "html": "<b>עפיץ</b> s. <a class=\"dref\" data-q=\"עפיין\">עפיין</a> u. <a class=\"dref\" data-q=\"אפיין\">אפיין</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "עפיין",
+     "hom": [],
+     "to": [
+      "n4627"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "אפיין",
+     "hom": [],
+     "to": [
+      "n1353"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4629",
+   "anchor": "equn",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עקון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 7,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4629p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עקון</b> Var. für אקון (s. d. W.).",
+     "html": "<b>עקון</b> <abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> für אקון (s. d. W.)."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Var.": "Variante"
+   }
+  },
+  {
+   "id": "n4630",
+   "anchor": "eqils",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עקילס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 134,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4630p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>עקילס</b> <i>ʿak¹īloŝ</i> <i>n. pr.</i> eines vornehmen Proselyten, der eine gr. Bibelübersetzung besorgte: <i>Ἀκύλας</i> = <i>Aquila</i>. Gewöhnl. תירגם ע׳: jDemai 25ᵈ₄₀, jSukka 53ᵈ₂₆ u. Pesikta 183ᵇ (s. הידור), jKidd 60ᵃ₁₁, Sifra בהר Perek 1 p. 106ᶜ (Jalk Lev § 659 steht dafür אונקלוס s. d. W.) u. ö., s. die Stellen unter אסטומוכריאה, אקנוס, אתנסיאה, מצטרא, פלאה, פלקט, פרני, איירינון etc. In Gen r c. 1, 12 עקילוס s. אקילוס. [ܐܩܘܠܣ]",
+     "html": "<b>עקילס</b> <i>ʿak¹īloŝ</i> <i>n. pr.</i> eines vornehmen Proselyten, der eine gr. Bibelübersetzung besorgte: <i>Ἀκύλας</i> = <i>Aquila</i>. Gewöhnl. תירגם ע׳: <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Demai\">jDemai</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Demai 6:5:3\">25ᵈ₄₀</a>, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sukka\">jSukka</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sukkah 3:4:2\">53ᵈ₂₆</a> u. <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 183ᵇ (s. <a class=\"dref\" data-q=\"הידור\">הידור</a>), <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Kidduschin\">jKidd</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Kiddushin 1:3:6\">60ᵃ₁₁</a>, <abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifra</abbr> בהר Perek 1 p. 106ᶜ (<abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 659\">Lev § 659</a> steht dafür אונקלוס s. d. W.) u. ö., s. die Stellen unter אסטומוכריאה, אקנוס, אתנסיאה, מצטרא, פלאה, פלקט, פרני, איירינון etc. In <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\"><a class=\"dsrc\" data-sref=\"Bereshit Rabbah 1\">Gen r c. 1</a>,</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 1\">12</a> עקילוס s. <a class=\"dref\" data-q=\"אקילוס\">אקילוס</a>. <span class=\"loew\">[ܐܩܘܠܣ]</span>"
+    },
+    {
+     "id": "n4630p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "Literatur: Azarja de Rossi in Meor Enajim S. 383 ed. Cassel, Graetz, Gesch. IV³ Note 13, Berliner Trg Onkelos S. 92 ff., Luzzatto in Geiger's Jüd. Zeitschrift V, 126, Schürer II, 704 f., Anger, De Onkelo Chaldaico; Field, Hexapla I, XVII; Schiller-Szinessy in Encycl. Brit. XXIII, 63, S. Krauss in Magazin XX, 109 u. Steinschneider-Festschrift S. 148 ff. Friedmann, Onkelos u. Akylas (Wien 1896).",
+     "html": "Literatur: Azarja de Rossi in Meor Enajim S. 383 ed. Cassel, <abbr class=\"gab\" data-t=\"Graetz, Geschichte der Juden (mehrere Auflagen)\">Graetz</abbr>, <abbr class=\"gab\" data-t=\"Geschichte\">Gesch.</abbr> IV³ Note 13, Berliner <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Onkelos S. 92 ff., Luzzatto in Geiger's Jüd. Zeitschrift V, 126, <abbr class=\"gab\" data-t=\"Schürer, E., Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, II 1886, I 1890\">Schürer</abbr> II, 704 f., Anger, De Onkelo Chaldaico; <abbr class=\"gab\" data-t=\"Field, Origenis Hexapla quae supersunt, Oxonii\">Field</abbr>, Hexapla I, XVII; Schiller-Szinessy in Encycl. Brit. XXIII, 63, S. Krauss in Magazin XX, 109 u. Steinschneider-Festschrift S. 148 ff. Friedmann, Onkelos u. Akylas (Wien 1896)."
+    }
+   ],
+   "xref": [
+    {
+     "q": "הידור",
+     "hom": [],
+     "to": [
+      "n2613"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "אקילוס",
+     "hom": [],
+     "to": [
+      "n1531"
+     ],
+     "how": "ס read as ם"
+    }
+   ],
+   "refs": [
+    [
+     "25ᵈ₄₀",
+     "Jerusalem Talmud Demai 6:5:3"
+    ],
+    [
+     "53ᵈ₂₆",
+     "Jerusalem Talmud Sukkah 3:4:2"
+    ],
+    [
+     "60ᵃ₁₁",
+     "Jerusalem Talmud Kiddushin 1:3:6"
+    ],
+    [
+     "Lev § 659",
+     "Yalkut Shimoni on Torah 659"
+    ],
+    [
+     "Gen r c. 1",
+     "Bereshit Rabbah 1"
+    ],
+    [
+     "12",
+     "Bereshit Rabbah 1"
+    ]
+   ],
+   "abbr": {
+    "jDemai": "Jerusalemer Talmud (Jeruschalmi), Traktat Demai",
+    "jSukka": "Jerusalemer Talmud (Jeruschalmi), Traktat Sukka",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "jKidd": "Jerusalemer Talmud (Jeruschalmi), Traktat Kidduschin",
+    "Sifra": "Sifre / Sifra (halachischer Midrasch)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Gen r c. 1,": "Genesis rabba (Midrasch Rabba)",
+    "Graetz": "Graetz, Geschichte der Juden (mehrere Auflagen)",
+    "Gesch.": "Geschichte",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Schürer": "Schürer, E., Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, II 1886, I 1890",
+    "Field": "Field, Origenis Hexapla quae supersunt, Oxonii"
+   }
+  },
+  {
+   "id": "n4631",
+   "anchor": "eqipin",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עקיפין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4631p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עקיפין</b> s. קומפון.",
+     "html": "<b>עקיפין</b> s. <a class=\"dref\" data-q=\"קומפון\">קומפון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "קומפון",
+     "hom": [],
+     "to": [
+      "n5468"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4632",
+   "anchor": "eqlgs",
+   "kind": "entry",
+   "sign": "*",
+   "heads": [
+    "עקלגס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 35,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4632p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "*<b>עקלגס</b> <i>ʿak¹alg²aŝ</i>, <i>m.</i>, <i>pl.</i> עקלגסים, <i>caliga</i>, Acc. pl. <i>caligas</i>, die Halbstiefel der römischen Soldaten. Sifre Dt § 192 ושפעת עקלגסים, MSota VIII, 3 הקלגסים Var. גלגסין u. עלגסין (Ms. Kaufm. הַקּוּלְגַּסִים, ר׳ gestrichen). S. גולגס.",
+     "html": "*<b>עקלגס</b> <i>ʿak¹alg²aŝ</i>, <i>m.</i>, <i>pl.</i> עקלגסים, <i>caliga</i>, Acc. pl. <i>caligas</i>, die Halbstiefel der römischen Soldaten. <a class=\"dsrc\" data-sref=\"Sifrei Devarim 192\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Dt § 192</a> ושפעת עקלגסים, <abbr class=\"gab\" data-t=\"Mischna, Traktat Sota\">MSota</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Sotah 8:3\">VIII, 3</a> הקלגסים <abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> גלגסין u. עלגסין (<abbr class=\"gab\" data-t=\"Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)\">Ms. Kaufm.</abbr> הַקּוּלְגַּסִים, ר׳ gestrichen). S. גולגס."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "Sifre Dt § 192",
+     "Sifrei Devarim 192"
+    ],
+    [
+     "VIII, 3",
+     "Mishnah Sotah 8:3"
+    ]
+   ],
+   "abbr": {
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "MSota": "Mischna, Traktat Sota",
+    "Var.": "Variante",
+    "Ms. Kaufm.": "Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)"
+   }
+  },
+  {
+   "id": "n4633",
+   "anchor": "eqra",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "עקרא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4633p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>עקרא</b> s. חקרא.",
+     "html": "<b>עקרא</b> s. <a class=\"dref\" data-q=\"חקרא\">חקרא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "חקרא",
+     "hom": [],
+     "to": [
+      "n2901"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4634",
+   "anchor": "eqshia",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "עקשיא",
+    "עקשיה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 21,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4634p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>עקשיא</b> u. <b>עקשיה</b> <i>ʿak¹ašjā</i>, <i>n. pr.</i> eines Mannes: <i>Ἀκεσαῖος</i>, <i>Ἀκεσίας</i>. חנניה בן ע׳ oft. [Dann müsste ja עקביה auch gr. sein!]",
+     "html": "<b>עקשיא</b> u. <b>עקשיה</b> <i>ʿak¹ašjā</i>, <i>n. pr.</i> eines Mannes: <i>Ἀκεσαῖος</i>, <i>Ἀκεσίας</i>. חנניה בן ע׳ oft. <span class=\"loew\">[Dann müsste ja עקביה auch gr. sein!]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4635",
+   "anchor": "erbla",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ערבלא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 90,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4635p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>ערבלא</b> in Trg Amos IX, 9 = ארבל (s. d. W.). Davon denom. Trg O. Ex XIV, 3 מערבלין אינון [mit א Sefer hagaluj 65] für נבכים הם. Trg I Esth III, 15 מתערבלא für נבוכה. Neubild. *ערבלא, <i>pl.</i> ערבלאין Gesindel Trg Cant I, 9 רשיעיא וערבלאין.",
+     "html": "<b>ערבלא</b> in <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Amos IX, 9 = ארבל (s. d. W.). Davon denom. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> O. Ex <a class=\"dsrc\" data-sref=\"Exodus 14:3\">XIV, 3</a> מערבלין אינון <span class=\"loew\">[mit א Sefer hagaluj 65]</span> für נבכים הם. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> I Esth <a class=\"dsrc\" data-sref=\"Esther 3:15\">III, 15</a> מתערבלא für נבוכה. <abbr class=\"gab\" data-t=\"Neubildung\">Neubild.</abbr> *ערבלא, <i>pl.</i> ערבלאין Gesindel <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Cant <a class=\"dsrc\" data-sref=\"Song of Songs 1:9\">I, 9</a> רשיעיא וערבלאין."
+    },
+    {
+     "id": "n4635p2",
+     "part": "note",
+     "by": "both",
+     "text": "[Das wäre im Gegentheil: Gesiebte! Da Mech. מעורבבים hat und sachlich nur dies passt, so muss man L. Trg. Wb. sv. Recht geben, so sehr auch die Dissimilirung der beiden ב in בל auffällt.] Ueber ערבלא = <i>cribellus</i> s. auch Hübschm. p. 304.",
+     "html": "<span class=\"loew\">[Das wäre im Gegentheil: Gesiebte! Da </span><abbr class=\"gab\" data-t=\"Mechiltha, ed. Weiss, Wien 1865; die Seitenzahlen beziehen sich auf ed. Friedmann, Wien 1870\"><span class=\"loew\">Mech</span></abbr><span class=\"loew\">. מעורבבים hat und sachlich nur dies passt, so muss man L. </span><abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\"><span class=\"loew\">Trg</span></abbr><span class=\"loew\">. </span><abbr class=\"gab\" data-t=\"Wörterbuch\"><span class=\"loew\">Wb.</span></abbr><span class=\"loew\"> sv. Recht geben, so sehr auch die Dissimilirung der beiden ב in בל auffällt.]</span> Ueber ערבלא = <i>cribellus</i> s. auch Hübschm. p. 304."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XIV, 3",
+     "Exodus 14:3"
+    ],
+    [
+     "III, 15",
+     "Esther 3:15"
+    ],
+    [
+     "I, 9",
+     "Song of Songs 1:9"
+    ]
+   ],
+   "abbr": {
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Neubild.": "Neubildung",
+    "Mech": "Mechiltha, ed. Weiss, Wien 1865; die Seitenzahlen beziehen sich auf ed. Friedmann, Wien 1870",
+    "Wb.": "Wörterbuch"
+   }
+  },
+  {
+   "id": "n4636",
+   "anchor": "erdblin",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ערדבלין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4636p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ערדבלין</b> s. ארדבלא.",
+     "html": "<b>ערדבלין</b> s. <a class=\"dref\" data-q=\"ארדבלא\">ארדבלא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ארדבלא",
+     "hom": [],
+     "to": [],
+     "how": "none"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4637",
+   "anchor": "erdlin",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ערדלין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 50,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4637p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ערדלין</b> <i>ʿardālin</i>, auch עדילרין, <i>ἀρτάριον</i> oder <i>ὀρτάριον</i> wollene Schuhe. bBeza 15ᵃ עדילרין, (Ar., Agg. ערדלין).",
+     "html": "<b>ערדלין</b> <i>ʿardālin</i>, auch עדילרין, <i>ἀρτάριον</i> oder <i>ὀρτάριον</i> wollene Schuhe. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Beza\">bBeza</abbr> <a class=\"dsrc\" data-sref=\"Beitzah 15a\">15ᵃ</a> עדילרין, (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>., <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> ערדלין)."
+    },
+    {
+     "id": "n4637p2",
+     "part": "note",
+     "by": "both",
+     "text": "Perles Et. St. S. 30. [ערדילים Gaon. Schaare Teschuba 62. ܐܘܪܛܪܝܢ BB 91 ܓܘܪܒܐ PSm 95, ms HF ܐܘܪܛܠܝܢ = Ar. جورب, = pers. گوراب, גורבא ZDMG. L, 644, No. 198 XLVI, 234, wollene <i>Socken.</i>]",
+     "html": "<abbr class=\"gab\" data-t=\"Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde\">Perles</abbr> Et. St. S. 30. <span class=\"loew\">[ערדילים </span><abbr class=\"gab\" data-t=\"Gaonen-Gutachten: 1) Harkavy 2) Joel Müller 3) Lyck\"><span class=\"loew\">Gaon.</span></abbr><span class=\"loew\"> Schaare Teschuba 62. ܐܘܪܛܪܝܢ </span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 91 ܓܘܪܒܐ </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 95, ms HF ܐܘܪܛܠܝܢ = </span><abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\"><span class=\"loew\">Ar</span></abbr><span class=\"loew\">. جورب, = pers. گوراب, גורבא </span><abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\"><span class=\"loew\">ZDMG</span></abbr><span class=\"loew\">. L, 644, No. 198 XLVI, 234, wollene </span><i><span class=\"loew\">Socken.</span></i><span class=\"loew\">]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "15ᵃ",
+     "Beitzah 15a"
+    ]
+   ],
+   "abbr": {
+    "bBeza": "Babylonischer Talmud, Traktat Beza",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Agg.": "Ausgaben",
+    "Perles": "Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde",
+    "Gaon.": "Gaonen-Gutachten: 1) Harkavy 2) Joel Müller 3) Lyck",
+    "BB": "Bar Bahlul, ed. Duval (syrisches Wörterbuch)",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft"
+   }
+  },
+  {
+   "id": "n4638",
+   "anchor": "erdsqus",
+   "kind": "entry",
+   "sign": "?",
+   "heads": [
+    "ערדסקוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 61,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4638p1",
+     "part": "main",
+     "by": "both",
+     "text": "?<b>ערדסקוס</b> TNazir V, 1 p. 290₁₄ Terum III, 4 p. 28₂₈ bErub 29ᵃ (ערדיסקא), TE. IX, 4 p. 148₁₈ Aufenthaltsort R. Meirs. bBb 56ᵃ ע׳ (Agg., Ar. ערדסיא), Uebers. von קיני (Gen XV, 19). jErub 20ᶜ₆₁ ארדקסס (s. d. W.). TOhol IV, 14 p. 601₃₃ ארדסקוס, ארסקוס, bNazir 56ᵇ ערדסקי׳. [Aus allen LAA ergiebt sich als bestbezeugt: ערדסקוס. Neubauer, Géogr. 196.]",
+     "html": "?<b>ערדסקוס</b> <abbr class=\"gab\" data-t=\"Tosefta, Traktat Nazir\">TNazir</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Nazir 5\">V, 1</a> p. 290₁₄ <a class=\"dsrc\" data-sref=\"Mishnah Terumot 3:4\">Terum III, 4</a> p. 28₂₈ <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Erubin\">bErub</abbr> <a class=\"dsrc\" data-sref=\"Eruvin 29a\">29ᵃ</a> (ערדיסקא), TE. IX, 4 p. 148₁₈ Aufenthaltsort R. Meirs. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba bathra\">bBb</abbr> <a class=\"dsrc\" data-sref=\"Bava Batra 56a\">56ᵃ</a> ע׳ (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. ערדסיא), Uebers. von קיני (Gen <a class=\"dsrc\" data-sref=\"Genesis 15:19\">XV, 19</a>). <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Erubin\">jErub</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Eruvin 3:1:2\">20ᶜ₆₁</a> ארדקסס (s. d. W.). <abbr class=\"gab\" data-t=\"Tosefta, Traktat Oholoth\">TOhol</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Oholot 4\">IV, 14</a> p. 601₃₃ ארדסקוס, ארסקוס, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nazir\">bNazir</abbr> <a class=\"dsrc\" data-sref=\"Nazir 56b\">56ᵇ</a> ערדסקי׳. <span class=\"loew\">[Aus allen LAA ergiebt sich als bestbezeugt: ערדסקוס. Neubauer, Géogr. 196.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "V, 1",
+     "Tosefta Nazir 5"
+    ],
+    [
+     "Terum III, 4",
+     "Mishnah Terumot 3:4"
+    ],
+    [
+     "29ᵃ",
+     "Eruvin 29a"
+    ],
+    [
+     "56ᵃ",
+     "Bava Batra 56a"
+    ],
+    [
+     "XV, 19",
+     "Genesis 15:19"
+    ],
+    [
+     "20ᶜ₆₁",
+     "Jerusalem Talmud Eruvin 3:1:2"
+    ],
+    [
+     "IV, 14",
+     "Tosefta Oholot 4"
+    ],
+    [
+     "56ᵇ",
+     "Nazir 56b"
+    ]
+   ],
+   "abbr": {
+    "TNazir": "Tosefta, Traktat Nazir",
+    "bErub": "Babylonischer Talmud, Traktat Erubin",
+    "bBb": "Babylonischer Talmud, Traktat Baba bathra",
+    "Agg.": "Ausgaben",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "jErub": "Jerusalemer Talmud (Jeruschalmi), Traktat Erubin",
+    "TOhol": "Tosefta, Traktat Oholoth",
+    "bNazir": "Babylonischer Talmud, Traktat Nazir"
+   }
+  },
+  {
+   "id": "n4639",
+   "anchor": "erdsqa",
+   "kind": "entry",
+   "sign": "*",
+   "heads": [
+    "ערדסקא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 48,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4639p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "*<b>ערדסקא</b> <i>ʿardiŝkā</i>, <i>pl.</i> ערדסקאות, <i>ῥίσκος</i> Kästchen. bBeza 22ᵇ ערדסקאות של ברזל (Raschi Ms. דסקאות l. רסקאות); s. פרדסקיא.",
+     "html": "*<b>ערדסקא</b> <i>ʿardiŝkā</i>, <i>pl.</i> ערדסקאות, <i>ῥίσκος</i> Kästchen. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Beza\">bBeza</abbr> <a class=\"dsrc\" data-sref=\"Beitzah 22b\">22ᵇ</a> ערדסקאות של ברזל (Raschi <abbr class=\"gab\" data-t=\"Handschrift (Manuskript)\">Ms.</abbr> דסקאות l. רסקאות); s. <a class=\"dref\" data-q=\"פרדסקיא\">פרדסקיא</a>."
+    },
+    {
+     "id": "n4639p2",
+     "part": "note",
+     "by": "both",
+     "text": "[K. Nachtr. 66 <i>ὑδρίσκη</i> liegt dem bestbezeugten ערדסקאות näher und passt auch sachlich genügend.] Raschi gibt <i>encensoir</i> (s. Landau); vgl. Eisler, Beitr. IV, 32. Im Glossar zu Z.'s Tosefta <i>προσθήκη</i>.",
+     "html": "<span class=\"loew\">[K. Nachtr. 66 </span><i><span class=\"loew\">ὑδρίσκη</span></i><span class=\"loew\"> liegt dem bestbezeugten ערדסקאות näher und passt auch sachlich genügend.]</span> Raschi gibt <i>encensoir</i> (s. <abbr class=\"gab\" data-t=\"Landau, M. J., Rabbinisch-aramäisch-deutsches Wörterbuch, Prag 1824\">Landau</abbr>); <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Eisler, Beiträge (s. Einl. p. XL)\">Eisler</abbr>, <abbr class=\"gab\" data-t=\"Beiträge\">Beitr.</abbr> IV, 32. Im Glossar zu Z.'s Tosefta <i>προσθήκη</i>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "פרדסקיא",
+     "hom": [],
+     "to": [
+      "n5199"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "22ᵇ",
+     "Beitzah 22b"
+    ]
+   ],
+   "abbr": {
+    "bBeza": "Babylonischer Talmud, Traktat Beza",
+    "Ms.": "Handschrift (Manuskript)",
+    "Landau": "Landau, M. J., Rabbinisch-aramäisch-deutsches Wörterbuch, Prag 1824",
+    "vgl.": "vergleiche",
+    "Eisler": "Eisler, Beiträge (s. Einl. p. XL)",
+    "Beitr.": "Beiträge"
+   }
+  },
+  {
+   "id": "n4640",
+   "anchor": "erki",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ערכי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 143,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4640p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ערכי</b> <i>ʿark²ī</i> <i>f.</i>, <i>pl.</i> ערכאות u. ערכאים, <i>ἀρχή</i> = <i>ἀρχεῖον</i> Rathhaus, Archiv. MKidd IV, 5 בערכי הישנה של צפורי (Mischna-Agg. u. Ar., Talmud-Agg. u. Ms. Kaufm. ארכי, s. d. W.). Häufig in der Phrase עולה, מעלה, העלה etc. בערכין oder בערכאות: Sifre Num § 117 (ib. § 119), TGitt I, 4, bGitt 44ᵃ. 10ᵇ. 11ᵃ, TBm VI, 17, TAz I, 8, VI, 2, bAz 13ᵃ, TBb VIII, 2. 3. MGitt I, 5 בערכאות של נכרים, bGitt 19ᵇ בע׳ של כותים, bSanh 23ᵃ zweim. ערכאות שבסוריא, jS. 21ᵃ₇, bErub 47ᵃ בע׳ שלהן, bGitt 44ᵃ. MAboth I, 8 כעורכי הדיינין (l. כערכי s. Taylor p. 32), Aboth di RN. Version I c. 10; vgl. Gen r c. 50 ארכי הדיינים. bKethub 52ᵇ u. 86ᵃ; jK. 29ᵃ₆₃ ערכי. Jalk <i>ψ</i> § 888 u. Tanch B. שפטים 1. — Trg I Chr II, 17 בערכאה = Obrigkeit.",
+     "html": "<b>ערכי</b> <i>ʿark²ī</i> <i>f.</i>, <i>pl.</i> ערכאות u. ערכאים, <i>ἀρχή</i> = <i>ἀρχεῖον</i> Rathhaus, Archiv. <abbr class=\"gab\" data-t=\"Mischna, Traktat Kidduschin\">MKidd</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Kiddushin 4:5\">IV, 5</a> בערכי הישנה של צפורי (Mischna-<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> u. <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>., Talmud-<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> u. <abbr class=\"gab\" data-t=\"Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)\">Ms. Kaufm.</abbr> ארכי, s. d. W.). Häufig in der Phrase עולה, מעלה, העלה etc. בערכין oder בערכאות: <a class=\"dsrc\" data-sref=\"Sifrei Bamidbar 117\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Num § 117</a> (<abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> § 119), <abbr class=\"gab\" data-t=\"Tosefta, Traktat Gittin\">TGitt</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Gittin 1\">I, 4</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Gittin\">bGitt</abbr> <a class=\"dsrc\" data-sref=\"Gittin 44a\">44ᵃ</a>. 10ᵇ. 11ᵃ, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Baba mezia\">TBm</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Bava Metzia 6\">VI, 17</a>, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Aboda Zara\">TAz</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Avodah Zarah 1\">I, 8</a>, VI, 2, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Aboda Zara\">bAz</abbr> <a class=\"dsrc\" data-sref=\"Avodah Zarah 13a\">13ᵃ</a>, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Baba bathra\">TBb</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Bava Batra 8\">VIII, 2</a>. 3. <abbr class=\"gab\" data-t=\"Mischna, Traktat Gittin\">MGitt</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Gittin 1:5\">I, 5</a> בערכאות של נכרים, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Gittin\">bGitt</abbr> <a class=\"dsrc\" data-sref=\"Gittin 19b\">19ᵇ</a> בע׳ של כותים, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sanhedrin\">bSanh</abbr> <a class=\"dsrc\" data-sref=\"Sanhedrin 23a\">23ᵃ</a> zweim. ערכאות שבסוריא, jS. 21ᵃ₇, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Erubin\">bErub</abbr> <a class=\"dsrc\" data-sref=\"Eruvin 47a\">47ᵃ</a> בע׳ שלהן, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Gittin\">bGitt</abbr> <a class=\"dsrc\" data-sref=\"Gittin 44a\">44ᵃ</a>. <abbr class=\"gab\" data-t=\"Mischna, Traktat Aboth\">MAboth</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Pirkei Avot 1:8\">I, 8</a> כעורכי הדיינין (l. כערכי s. Taylor p. 32), <abbr class=\"gab\" data-t=\"Traktat Aboth\">Aboth</abbr> di <abbr class=\"gab\" data-t=\"Aboth di Rabbi Nathan, ed. S. Schechter, Wien 1887\">RN</abbr>. Version I c. 10; <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 50\">50</a> ארכי הדיינים. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Kethuboth\">bKethub</abbr> <a class=\"dsrc\" data-sref=\"Ketubot 52b\">52ᵇ</a> u. 86ᵃ; jK. 29ᵃ₆₃ ערכי. <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <i><abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr></i> § 888 u. <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> B. שפטים 1. — <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> I Chr <a class=\"dsrc\" data-sref=\"I Chronicles 2:17\">II, 17</a> בערכאה = Obrigkeit."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "IV, 5",
+     "Mishnah Kiddushin 4:5"
+    ],
+    [
+     "Sifre Num § 117",
+     "Sifrei Bamidbar 117"
+    ],
+    [
+     "I, 4",
+     "Tosefta Gittin 1"
+    ],
+    [
+     "44ᵃ",
+     "Gittin 44a"
+    ],
+    [
+     "VI, 17",
+     "Tosefta Bava Metzia 6"
+    ],
+    [
+     "I, 8",
+     "Tosefta Avodah Zarah 1"
+    ],
+    [
+     "13ᵃ",
+     "Avodah Zarah 13a"
+    ],
+    [
+     "VIII, 2",
+     "Tosefta Bava Batra 8"
+    ],
+    [
+     "I, 5",
+     "Mishnah Gittin 1:5"
+    ],
+    [
+     "19ᵇ",
+     "Gittin 19b"
+    ],
+    [
+     "23ᵃ",
+     "Sanhedrin 23a"
+    ],
+    [
+     "47ᵃ",
+     "Eruvin 47a"
+    ],
+    [
+     "44ᵃ",
+     "Gittin 44a"
+    ],
+    [
+     "I, 8",
+     "Mishnah Pirkei Avot 1:8"
+    ],
+    [
+     "50",
+     "Bereshit Rabbah 50"
+    ],
+    [
+     "52ᵇ",
+     "Ketubot 52b"
+    ],
+    [
+     "II, 17",
+     "I Chronicles 2:17"
+    ]
+   ],
+   "abbr": {
+    "MKidd": "Mischna, Traktat Kidduschin",
+    "Agg.": "Ausgaben",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Ms. Kaufm.": "Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)",
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "ib.": "ibidem (ebenda)",
+    "TGitt": "Tosefta, Traktat Gittin",
+    "bGitt": "Babylonischer Talmud, Traktat Gittin",
+    "TBm": "Tosefta, Traktat Baba mezia",
+    "TAz": "Tosefta, Traktat Aboda Zara",
+    "bAz": "Babylonischer Talmud, Traktat Aboda Zara",
+    "TBb": "Tosefta, Traktat Baba bathra",
+    "MGitt": "Mischna, Traktat Gittin",
+    "bSanh": "Babylonischer Talmud, Traktat Sanhedrin",
+    "bErub": "Babylonischer Talmud, Traktat Erubin",
+    "MAboth": "Mischna, Traktat Aboth",
+    "Aboth": "Traktat Aboth",
+    "RN": "Aboth di Rabbi Nathan, ed. S. Schechter, Wien 1887",
+    "vgl.": "vergleiche",
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "bKethub": "Babylonischer Talmud, Traktat Kethuboth",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "ψ": "Psalm (Tehillim)",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)"
+   }
+  },
+  {
+   "id": "n4641",
+   "anchor": "ernh",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ערנה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 49,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4641p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>ערנה</b> (Var. ערגנה) in dem fremdartigen Satze bei Jellinek, Beth-ha-Midr III, 98: ארסטאן ומירא (ארסטאן) וכנפינן צמנש ערנה ist angeblich eine Beschwörungsformel: <i>ἀρίστην ἡμέρα[ν] (ἀρίστην) κανάβινον σεμνόν, εἰρήνη</i> d. i. „An diesem guten Tage, diesem ehrbaren Skelett Friede.“ [? ?]",
+     "html": "<b>ערנה</b> (<abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> ערגנה) in dem fremdartigen Satze bei Jellinek, Beth-ha-Midr III, 98: ארסטאן ומירא (ארסטאן) וכנפינן צמנש ערנה ist angeblich eine Beschwörungsformel: <i>ἀρίστην ἡμέρα[ν] (ἀρίστην) κανάβινον σεμνόν, εἰρήνη</i> d. i. „An diesem guten Tage, diesem ehrbaren Skelett Friede.“ <span class=\"loew\">[? ?]</span>"
+    },
+    {
+     "id": "n4641p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "M. Schwab, Vccabulaire de l’angélologie (Paris 1897), p. 13.",
+     "html": "M. Schwab, Vccabulaire de l’angélologie (Paris 1897), p. 13."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Var.": "Variante"
+   }
+  },
+  {
+   "id": "n4642",
+   "anchor": "erniuth",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ערניות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4642p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ערניות</b> s. אירונית.",
+     "html": "<b>ערניות</b> s. <a class=\"dref\" data-q=\"אירונית\">אירונית</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אירונית",
+     "hom": [],
+     "to": [
+      "n0633"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n4643",
+   "anchor": "ertsubia",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ערצוביא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 58,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n4643p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ערצוביא</b> <i>ʿarzūβjā</i>, <i>f.</i>, <i>ἐρυσίβη</i> eine Heuschreckenart. Sifra שמיני Perek 5 p. 50ᵈ bChull 65ᵃ.",
+     "html": "<b>ערצוביא</b> <i>ʿarzūβjā</i>, <i>f.</i>, <i>ἐρυσίβη</i> eine Heuschreckenart. <abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifra</abbr> שמיני Perek 5 p. 50ᵈ <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Chullin\">bChull</abbr> <a class=\"dsrc\" data-sref=\"Chullin 65a\">65ᵃ</a>."
+    },
+    {
+     "id": "n4643p2",
+     "part": "note",
+     "by": "both",
+     "text": "LXX Dt XXVIII, 42. [Aber <i>ἐρυσίβη</i> ist <i>robigo</i>, nicht: eine Heuschreckenart!] S. jedoch Hübschm.",
+     "html": "<abbr class=\"gab\" data-t=\"Septuaginta\">LXX</abbr> Dt <a class=\"dsrc\" data-sref=\"Deuteronomy 28:42\">XXVIII, 42</a>. <span class=\"loew\">[Aber </span><i><span class=\"loew\">ἐρυσίβη</span></i><span class=\"loew\"> ist </span><i><span class=\"loew\">robigo</span></i><span class=\"loew\">, nicht: eine Heuschreckenart!]</span> S. jedoch Hübschm."
+    },
+    {
+     "id": "n4643p3",
+     "part": "note",
+     "by": "krauss",
+     "text": "S. 304 No. 30, wo „Mehltau, Raupe, Heuschrecke“ für möglich gehalten wird. S. auch § 371. Die Form <i>ἐρισύβη</i> bei Hieronymus u. z. = <i>uredo</i>, s. Byz. Zeitschr. III, 604.",
+     "html": "S. 304 No. 30, wo „Mehltau, Raupe, Heuschrecke“ für möglich gehalten wird. S. auch § 371. Die Form <i>ἐρισύβη</i> bei Hieronymus u. z. = <i>uredo</i>, s. <abbr class=\"gab\" data-t=\"byzantinisch\">Byz.</abbr> <abbr class=\"gab\" data-t=\"Zeitschrift\">Zeitschr.</abbr> III, 604."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "65ᵃ",
+     "Chullin 65a"
+    ],
+    [
+     "XXVIII, 42",
+     "Deuteronomy 28:42"
+    ]
+   ],
+   "abbr": {
+    "Sifra": "Sifre / Sifra (halachischer Midrasch)",
+    "bChull": "Babylonischer Talmud, Traktat Chullin",
+    "LXX": "Septuaginta",
+    "Byz.": "byzantinisch",
+    "Zeitschr.": "Zeitschrift"
+   }
+  }
+ ]
+}

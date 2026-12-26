@@ -1,0 +1,43 @@
+/* Rules of the Krauss reader only; the shared rules are in /assets/reader.css and /assets/os.css.
+   German at the left, English at the right; on a phone the German stands first. */
+main.krauss .row{display:grid;grid-template-columns:2.4rem 1fr 1fr;column-gap:22px;align-items:start;padding:10px 0 4px}
+main.krauss .row>*{min-width:0;overflow-wrap:anywhere}
+main.krauss .row p.he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr!important;text-align:left!important;font-size:.96rem!important;line-height:1.65!important;color:var(--os-muted,var(--muted,#6b665d))}
+main.krauss .row p.en{line-height:1.65;margin:0}
+main.krauss .row.entry,main.krauss .row.xref{border-top:1px solid var(--os-rule,var(--rule,#e4e0d6))}
+main.krauss .row.sub{padding-top:2px;border-top:0}
+main.krauss .row.sub p{font-size:.93rem!important}
+/* a "see" entry is one compact line */
+main.krauss .row.xref{padding:3px 0}
+main.krauss .row.xref p{font-size:.92rem!important;line-height:1.5!important}
+main.krauss b.hw{font-weight:700;color:var(--fg,#22201c)}
+main.krauss b.hw bdi.heb{font-size:1.25em}
+main.krauss bdi.heb{font-size:1.1em;unicode-bidi:isolate}
+main.krauss i.tr{white-space:nowrap}
+/* Löw's notes: his own square brackets, and a color */
+main .loew{color:#2f5d50}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]) main .loew{color:#8fc9b6}}
+:root[data-theme="dark"] main .loew{color:#8fc9b6}
+main.krauss a.sef{color:inherit;text-decoration:underline;text-decoration-color:var(--rule,#d8d2c4);text-underline-offset:.18em}
+main.krauss a.sef:hover{text-decoration-color:currentColor}
+main.krauss .see.off{border-bottom:1px dotted currentColor;cursor:help}
+main.krauss abbr[title]{text-decoration:none;cursor:help}
+main.krauss .beside{margin:0 0 .6rem 2.4rem;padding-left:22px;font:.82rem/1.5 system-ui,sans-serif;color:var(--os-muted,var(--muted,#6b665d))}
+main.krauss .contents{font-size:.95rem;line-height:1.9}
+.anc{position:relative;top:-4rem;display:block;height:0}
+p.title-he.src{direction:ltr!important;text-align:left!important;font-size:1rem!important;font-style:italic;color:var(--os-muted,var(--muted,#6b665d));margin:.2em 0 0}
+.lede{color:var(--os-muted,var(--muted,#6b665d))}
+.source-attrib{font-size:.85rem;color:var(--os-muted,var(--muted,#6b665d));margin-top:2rem}
+.trans-notes{margin:1.6em 0 2em}
+.tn-list{list-style:none;padding:0;font-size:.92rem;line-height:1.58}
+.tn-list li{padding:.32em 0;scroll-margin-top:6rem}
+.tn-lbl,.warn-lbl{font:600 .8rem system-ui,sans-serif;color:var(--accent,#8a3b12);margin-right:.35em}
+main sup.tn{line-height:0}
+main sup.tn a,main a.warn{font:600 .74rem/1 system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;vertical-align:super;margin-left:2px}
+main bdi[lang^="syr"]{font-family:"Noto Sans Syriac",serif}
+main bdi[lang^="ar"]{font-family:"Noto Naskh Arabic",serif}
+@media (max-width:720px){
+main.krauss .row{grid-template-columns:1fr;gap:.3rem}
+main.krauss .row p.he.src{order:-1}
+main.krauss .row.sub{padding-top:.6rem}
+main.krauss .beside{margin-left:0;padding-left:0}}

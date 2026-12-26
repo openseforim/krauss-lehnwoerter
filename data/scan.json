@@ -1,0 +1,12 @@
+{
+  "item": "https://archive.org/details/griechischeundla01krau",
+  "about": "leaf = image of the PDF, from 1; the image with the same number in the jp2 zip (..._0413.jp2) is the same leaf. Printed page of part II = leaf - 412: every page head from 1 to 615 was looked at on 26-Dec-2026.",
+  "first": 413,
+  "last": 1027,
+  "offset": 412,
+  "wrong": {
+    "746": "a second image of p. 354 stands where p. 334 should be",
+    "747": "a second image of p. 355 stands where p. 335 should be"
+  },
+  "misprints": {"559": "printed 459"}
+}

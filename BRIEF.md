@@ -1,0 +1,83 @@
+# Brief for a translator or reviewer of Krauss, *Lehnwörter*, part II
+
+First read `..\openseforim-kit\docs\TRANSLATION-RULES.md`: it holds here in full. This file has only what is special to this work. Look at
+`data\sample\sample.json` for the form of the English (11 entries; there a note call is `{n:1}`, in a piece it is `{tn:1a}`).
+
+## What you get and what you give back
+
+- A piece is a list of rows; a row is one paragraph of an entry. Fill `"en"`. Never change `"de"`; a correction goes to `doubts.json`.
+- **Do not write the headword** at the start of an entry: the build puts it there. Begin with `{t}` or with the grammar label.
+- `{t}`: Krauss's transcription of the headword, in our letters (below). Use it where Krauss gives one at the start.
+- `{r1}`, `{r2}` ...: the references with an address. Write the token only; the build writes "Mishnah Sanhedrin 10:1" and the link.
+  `{r2:s}` gives only "10:4", after another reference to the same work. Every token of the German must stand in the English once.
+- A reference **without** a token you write yourself, in the same form (table below).
+- `[[...]]`: a note of Immanuel Löw. Keep both marks and all that is inside. `[...]`: your own word or gloss. Never mix the two.
+- `{tn:1a}`: the call of a translator's note (text in `tn.json`). A doubtful reading goes to `doubts.json`. Both sparse (see "Etymologies").
+- "X s. Y." entries are not in your piece: a script writes them.
+
+## Labels and abbreviations
+
+| German | English |
+|---|---|
+| m., f., pl., sing., Adj., Adv. | m., f., pl. (in a sentence "plural"), sing., adj., adv. |
+| n. pr.; n. gent. | proper name; name of a people |
+| Hebr., Aram.; aram. st. emph. | Hebrew, Aramaic; Aramaic emphatic state |
+| Agg.; alte Agg.; ed., Ms., cod. | editions; old editions; ed., manuscript, codex |
+| Ar. | the *Arukh* |
+| LA., LAA. | reading, readings |
+| Var., l., crmp. (crmpt.) | variant, read, corrupt |
+| opp. | as opposed to |
+| Vgl.; S., s. d. W.; S. auch | cf.; see, see that entry; see also |
+| viell., wahrsch. | perhaps, probably |
+| z. St. | on the passage |
+| vu. (von unten) | from the foot: 115ᵃ₅ vu. = 115a, line 5 from the foot |
+| Lw., Neubild., Umbild. | loanword, new formation, re-formation |
+| § 284; Bd. I, 277 | § 284 (of the grammar, volume I); vol. I, p. 277 |
+| [?], [??] by Löw | keep: [[?]], [[??]] ("improbable identification") |
+| [tr.], [Transscr.] | [[transcribed]] |
+| * and ? before a headword | keep; * marks a form that is inferred, not found |
+
+Short titles: `L.` = Levy, `K.` = Kohut, `Fl.` = Fleischer, `PSm` = Payne Smith, `BB` = Bar Bahlul, `Soph.` = Sophocles, `Bxt` = Buxtorf: write
+the name. `J. Löw, Aram. Pflanzenn.` (also `Pflanzennamen`, `Pfl.`) = Immanuel Löw, *Aramäische Pflanzennamen* (1881), **not** the *Flora*.
+`L. Löw` is his father Leopold Löw (*Lebensalter*, *Graphische Requisiten*).
+
+**Trap:** Itkin's data explains "Ag." always as *Agadath Bereschith*. In "Bacher, Ag. der Tann.", "Ag. d. pal. Am." it is *Die Agada der ...*.
+
+| Reference without a token | English |
+|---|---|
+| jBerach 12ᵈ₇₆ | Yerushalmi Berakhot 12d, line 76 (the small lowered number is a line) |
+| bS. 115ᵇ, jS., bG. (short form) | the tractate named just before; S. can be Shabbat, Sotah, Sanhedrin or Sukkah: check it |
+| TKelim bm II, 5 | Tosefta Kelim Bava Metzia 2:5 |
+| Gen r c. 8, 9; Cant r zu I, 6 | Genesis Rabbah 8:9; Song of Songs Rabbah on 1:6 |
+| Trg, Trg j, Trg j II (+ book) | Targum on ...; Targum Pseudo-Jonathan on ...; Fragment Targum on ... |
+| Pesikta; Pesikta r | Pesikta de-Rav Kahana; Pesikta Rabbati |
+| Tanch B. | Tanḥuma, ed. Buber |
+| Jalk | Yalkut Shimoni |
+| ψ XC, 3; Midr ψ | Psalms 90:3; Midrash Psalms |
+
+## Words in other letters
+
+- **Hebrew and Aramaic** stay in Hebrew letters, headword and quotation. A quotation of two words or more gets its English in square
+  brackets behind it; a single form or variant does not. The abbreviated headword (א׳) stays abbreviated.
+- **Greek** stays in Greek letters with the accents as printed. Do not correct Krauss's accents; a clear misprint goes to `doubts.json`.
+  A Greek or Latin word whose sense is not given in the entry gets a gloss the first time.
+- **Latin** in italics. **Syriac and Arabic** stay; the page shows them in other letters on a tap. Persian and Armenian as printed.
+- **Krauss's transcription:** k¹ = ק → q; k² = כ → k; g² = ג → g; ŝ = ס → s; š = ש → sh; β = ב → v; γ = ג → g; δ = ד → d; φ = פ → f;
+  χ = ח, כ → ḥ; ʒ = צ → ts; j → y. `{t}` does this. In running text do the same by hand, in italics.
+- **Final mem for samekh:** Itkin's text often has ם where the print has ס (אגוסטום, Augustus). When the transcription ends in ŝ, or the Greek
+  in -ς, write ס and put the fix in `doubts.json`. In a Hebrew plural (-ים) ם is right.
+
+## Etymologies
+
+- Translate what Krauss says, with his certainty ("probably", "perhaps"). Do not improve, soften or update an etymology.
+- Each page says once that many etymologies are out of date. A translator's note is allowed only when (1) the reader would misread the
+  entry without it, or (2) the entry contradicts itself with no sign of it, or (3) a cited reference is wrong. No note that only says
+  "today explained otherwise".
+- Löw is short and sharp; keep it so: "[Nein.]" [[No.]], "[unmöglich.]" [[impossible.]], "[Falsch.]" [[Wrong.]]
+- "Nachtrag:" → `**Addendum:**`.
+
+## Wording
+
+- "Palestine" for *Palästina* and for ארץ ישראל in Krauss's prose; plain modern names of the other peoples and lands.
+- The sense of a headword is plain text (wall, rampart); quotation marks only for a literal rendering ("handing over").
+- Long lists of references: one English sentence for each German one, in the same order. No bullet lists.

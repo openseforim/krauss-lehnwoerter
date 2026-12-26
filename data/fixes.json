@@ -1,0 +1,42 @@
+[
+ {
+  "n": 99,
+  "find": "אגוסטום",
+  "to": "אגוסטוס",
+  "times": 3,
+  "why": "final samekh read as final mem: the transcription ends in ŝ; compared with the scan",
+  "scan": true
+ },
+ {
+  "n": 99,
+  "find": "אגוסתום",
+  "to": "אגוסתוס",
+  "times": 1,
+  "why": "final samekh read as final mem: the transcription ends in ŝ; compared with the scan",
+  "scan": true
+ },
+ {
+  "n": 99,
+  "find": "אגושטום",
+  "to": "אגושטוס",
+  "times": 1,
+  "why": "final samekh read as final mem: the transcription ends in ŝ; compared with the scan",
+  "scan": true
+ },
+ {
+  "n": 99,
+  "find": "אגושתום",
+  "to": "אגושתוס",
+  "times": 1,
+  "why": "final samekh read as final mem: the transcription ends in ŝ; compared with the scan",
+  "scan": true
+ },
+ {
+  "n": 99,
+  "find": "אגדיקום",
+  "to": "אגדיקוס",
+  "times": 1,
+  "why": "final samekh read as final mem: the transcription ends in ŝ; compared with the scan",
+  "scan": true
+ }
+]

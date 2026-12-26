@@ -1,0 +1,1455 @@
+{
+ "letter": "10-yod",
+ "source": "Itkin, Samuel Krauss – digital edition (CC BY 4.0)",
+ "entries": [
+  {
+   "id": "n3220",
+   "anchor": "letter-yod",
+   "kind": "letter",
+   "sign": "",
+   "heads": [
+    "י׳"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 18,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3220p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>י׳</b> Jod, entspricht gr. <i>ι</i> u. lat. <i>i (j)</i>; wechselt im Anlaute mit א׳ (vgl. יקומיני, יינומילין etc.).",
+     "html": "<b>י׳</b> Jod, entspricht gr. <i>ι</i> u. lat. <i>i (j)</i>; wechselt im Anlaute mit א׳ (<abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> יקומיני, יינומילין etc.)."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "vgl.": "vergleiche"
+   }
+  },
+  {
+   "id": "n3221",
+   "anchor": "iasin",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יאסין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 75,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3221p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יאסין</b>, richtiger <b>יסיאן</b>, <b>יאסיין</b> <i>jaŝijōn, n. pr.</i>, eines Mannes: <i>Ἰασίων = Ἰάσων.</i> TMenach I, 15 ר׳ יוסי בן יאסין, bErub 52ᵇ, Kohel r zu VII, 12; bAz 42ᵃ u. bBeza 8ᵇ יסיאן, יאסיין (Ms. M., Agg. יאסיניה, יאסיניאו), bMenach 6ᵇ יאסיין (fehlt in Ms. M; Var. אסיין s. D. Soph.); jSukka 54ᶜ₇₅ אשיין, Midr Sam c. 7, 6 אשיאן (s. d. W.).",
+     "html": "<b>יאסין</b>, richtiger <b>יסיאן</b>, <b>יאסיין</b> <i>jaŝijōn, n. pr.</i>, eines Mannes: <i>Ἰασίων = Ἰάσων.</i> <abbr class=\"gab\" data-t=\"Tosefta, Traktat Menachoth\">TMenach</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Menachot 1\">I, 15</a> ר׳ יוסי בן יאסין, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Erubin\">bErub</abbr> <a class=\"dsrc\" data-sref=\"Eruvin 52b\">52ᵇ</a>, Kohel r zu VII, 12; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Aboda Zara\">bAz</abbr> <a class=\"dsrc\" data-sref=\"Avodah Zarah 42a\">42ᵃ</a> u. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Beza\">bBeza</abbr> <a class=\"dsrc\" data-sref=\"Beitzah 8b\">8ᵇ</a> יסיאן, יאסיין (<abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\">Ms. M.</abbr>, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> יאסיניה, יאסיניאו), <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Menachoth\">bMenach</abbr> <a class=\"dsrc\" data-sref=\"Menachot 6b\">6ᵇ</a> יאסיין (fehlt in <abbr class=\"gab\" data-t=\"Handschrift (Manuskript)\">Ms.</abbr> M; <abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> אסיין s. D. <abbr class=\"gab\" data-t=\"Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888\">Soph</abbr>.); <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sukka\">jSukka</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sukkah 4:3:3\">54ᶜ₇₅</a> אשיין, <abbr class=\"gab\" data-t=\"Midrasch Samuel, ed. Buber, Krakau 1893\">Midr Sam</abbr> c. 7, 6 אשיאן (s. d. W.)."
+    },
+    {
+     "id": "n3221p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "<i>Jason</i> auch in Rom, s. Berliner, Gesch. der Juden in Rom, I, 63.",
+     "html": "<i>Jason</i> auch in Rom, s. Berliner, <abbr class=\"gab\" data-t=\"Geschichte\">Gesch.</abbr> der Juden in Rom, I, 63."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "I, 15",
+     "Tosefta Menachot 1"
+    ],
+    [
+     "52ᵇ",
+     "Eruvin 52b"
+    ],
+    [
+     "42ᵃ",
+     "Avodah Zarah 42a"
+    ],
+    [
+     "8ᵇ",
+     "Beitzah 8b"
+    ],
+    [
+     "6ᵇ",
+     "Menachot 6b"
+    ],
+    [
+     "54ᶜ₇₅",
+     "Jerusalem Talmud Sukkah 4:3:3"
+    ]
+   ],
+   "abbr": {
+    "TMenach": "Tosefta, Traktat Menachoth",
+    "bErub": "Babylonischer Talmud, Traktat Erubin",
+    "bAz": "Babylonischer Talmud, Traktat Aboda Zara",
+    "bBeza": "Babylonischer Talmud, Traktat Beza",
+    "Ms. M.": "Handschrift München (s. D. S.)",
+    "Agg.": "Ausgaben",
+    "bMenach": "Babylonischer Talmud, Traktat Menachoth",
+    "Ms.": "Handschrift (Manuskript)",
+    "Var.": "Variante",
+    "Soph": "Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888",
+    "jSukka": "Jerusalemer Talmud (Jeruschalmi), Traktat Sukka",
+    "Midr Sam": "Midrasch Samuel, ed. Buber, Krakau 1893",
+    "Gesch.": "Geschichte"
+   }
+  },
+  {
+   "id": "n3222",
+   "anchor": "ihudaiqi",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יהודאיקי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 41,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3222p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יהודאיקי</b> <i>Adj.</i>, hebr. יהודה + gr. Endung = <i>Ἰουδαική</i> (sc. <i>συναγωγή</i>) jüdisch. jGitt 43ᵇ₇ במקום י׳, ib. אם אין שם י׳ בבית הכנסת.",
+     "html": "<b>יהודאיקי</b> <i><abbr class=\"gab\" data-t=\"Adjektiv\">Adj.</abbr></i>, hebr. יהודה + gr. Endung = <i>Ἰουδαική</i> (sc. <i>συναγωγή</i>) jüdisch. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Gittin\">jGitt</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Gittin 1:1:3\">43ᵇ₇</a> במקום י׳, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> אם אין שם י׳ בבית הכנסת."
+    },
+    {
+     "id": "n3222p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "Jastrow 566ᵃ. יודס <i>Ἰούδας</i> Name der 2. Tekufa in ס׳ רזיאל f. 4ᵇ bei Schwab, Angél. p. 144.",
+     "html": "<abbr class=\"gab\" data-t=\"Jastrow, A dictionary of the Targumim, the Talmud etc. (geht nur bis כ)\">Jastrow</abbr> 566ᵃ. יודס <i>Ἰούδας</i> Name der 2. Tekufa in ס׳ רזיאל f. 4ᵇ bei Schwab, Angél. p. 144."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "43ᵇ₇",
+     "Jerusalem Talmud Gittin 1:1:3"
+    ]
+   ],
+   "abbr": {
+    "Adj.": "Adjektiv",
+    "jGitt": "Jerusalemer Talmud (Jeruschalmi), Traktat Gittin",
+    "ib.": "ibidem (ebenda)",
+    "Jastrow": "Jastrow, A dictionary of the Targumim, the Talmud etc. (geht nur bis כ)"
+   }
+  },
+  {
+   "id": "n3223",
+   "anchor": "iubani",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יובאני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3223p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יובאני</b> s. יכולני.",
+     "html": "<b>יובאני</b> s. <a class=\"dref\" data-q=\"יכולני\">יכולני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "יכולני",
+     "hom": [],
+     "to": [
+      "n3243"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3224",
+   "anchor": "iudqi",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יודקי",
+    "יודקו",
+    "יודיקי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 11,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3224p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יודקי</b>, <b>יודקו</b>, <b>יודיקי</b>, in der Verbind. ארכי י׳, s. ארכי I.",
+     "html": "<b>יודקי</b>, <b>יודקו</b>, <b>יודיקי</b>, in der Verbind. ארכי י׳, s. <a class=\"dref\" data-q=\"ארכי\">ארכי</a> I."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ארכי",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n1621"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3225",
+   "anchor": "iulimna",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יולימנא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 13,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3225p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יולימנא</b>? <i>n. pr.</i> eines Mannes; Pesikta r c. 7 p. 26ᵃ ר׳ י׳.",
+     "html": "<b>יולימנא</b>? <i>n. pr.</i> eines Mannes; <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 7 p. 26ᵃ ר׳ י׳."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)"
+   }
+  },
+  {
+   "id": "n3226",
+   "anchor": "iunus",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יונוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3226p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יונוס</b> s. יניס.",
+     "html": "<b>יונוס</b> s. <a class=\"dref\" data-q=\"יניס\">יניס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "יניס",
+     "hom": [],
+     "to": [
+      "n3245"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3227",
+   "anchor": "iunm",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יונם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 56,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3227p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יונם</b> in der Verbind. פתורא די׳ bSabb 129ᵃ alte Agg., neuere haben דיונה, Ms. M. דיינם, Ar. יינום, viell. <i>juniperus</i> eine Art Cedernbaum.",
+     "html": "<b>יונם</b> in der Verbind. פתורא די׳ <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 129a\">129ᵃ</a> alte <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>, neuere haben דיונה, <abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\">Ms. M.</abbr> דיינם, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. יינום, viell. <i>juniperus</i> eine Art Cedernbaum."
+    },
+    {
+     "id": "n3227p2",
+     "part": "note",
+     "by": "both",
+     "text": "[Juniperus ist Wachholder, nicht eine Art Cedernbaum. יונם ist gewiss nicht juniperus. RChan. zur Stelle erklärt: יאבנוס wohl = אבנוס <i>ἔβενος</i> (יאבנוס schreibt Toldoth Alexander (Kobéc al jad) p. 29) also Ebenholz.] Richtig.",
+     "html": "<span class=\"loew\">[Juniperus ist Wachholder, nicht eine Art Cedernbaum. יונם ist gewiss nicht juniperus. RChan. zur Stelle erklärt: יאבנוס wohl = אבנוס </span><i><span class=\"loew\">ἔβενος</span></i><span class=\"loew\"> (יאבנוס schreibt Toldoth Alexander (Kobéc al jad) p. 29) also Ebenholz.]</span> Richtig."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "129ᵃ",
+     "Shabbat 129a"
+    ]
+   ],
+   "abbr": {
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "Agg.": "Ausgaben",
+    "Ms. M.": "Handschrift München (s. D. S.)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)"
+   }
+  },
+  {
+   "id": "n3228",
+   "anchor": "iusus",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יוסוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3228p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יוסוס</b> s. דיוסוס.",
+     "html": "<b>יוסוס</b> s. <a class=\"dref\" data-q=\"דיוסוס\">דיוסוס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דיוסוס",
+     "hom": [],
+     "to": [
+      "n2374"
+     ],
+     "how": "ס read as ם"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3229",
+   "anchor": "iusta",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יוסטא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 116,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3229p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יוסטא</b> <i>juŝtā</i>, auch <b>יוסטי</b> <i>justaj</i>, <i>n. pr.</i> eines Mannes: <i>Justus.</i> 1) ר׳ י׳ (בי ר׳ oder בר שונם) jBerach 12ᶜ₃₀, jMeg 70ᵇ₂₁, jErub 19ᶜ₇₅, jSchekal 46ᵃ₄₁ (וסטא), jTerum 48ᵃ₂₃, jMaas sch 55ᵈ₆₅, jSchebiith 36ᵈ₃₄, Lev r c. 31, 9, Ex r c. 23, 5, Midr Sam c. 23, 9; jBk 6ᵃ₆ ר׳ י׳ בי ר׳ מתון, jErub 23ᶜ₅₂ יוסטי בי ר׳ סימון. Tanch B. Einl. כז. Midr Schir ed. Grünh. 1ᵇ. 2) יוסטי חברא Pesikta 42ᵃ, Gen r c. 6, 1. 3) יוסטא חייטא Cant r zu VI, 12. — jNedar 38ᶜ s. זוסטא I.",
+     "html": "<b>יוסטא</b> <i>juŝtā</i>, auch <b>יוסטי</b> <i>justaj</i>, <i>n. pr.</i> eines Mannes: <i>Justus.</i> 1) ר׳ י׳ (בי ר׳ oder בר שונם) <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth\">jBerach</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Berakhot 8:6:9\">12ᶜ₃₀</a>, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Megilla\">jMeg</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Megillah 1:1:9\">70ᵇ₂₁</a>, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Erubin\">jErub</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Eruvin 1:8:4\">19ᶜ₇₅</a>, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Schekalim\">jSchekal</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shekalim 1:1:7\">46ᵃ₄₁</a> (וסטא), <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth\">jTerum</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Terumot 11:4:4\">48ᵃ₂₃</a>, jMaas sch 55ᵈ₆₅, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Schebiith\">jSchebiith</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sheviit 6:1:18\">36ᵈ₃₄</a>, <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 31\">31, 9</a>, <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 23\">23, 5</a>, <abbr class=\"gab\" data-t=\"Midrasch Samuel, ed. Buber, Krakau 1893\">Midr Sam</abbr> c. 23, 9; <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Baba kamma\">jBk</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Bava Kamma 7:3:2\">6ᵃ₆</a> ר׳ י׳ בי ר׳ מתון, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Erubin\">jErub</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Eruvin 6:3:3\">23ᶜ₅₂</a> יוסטי בי ר׳ סימון. <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> B. <abbr class=\"gab\" data-t=\"Einleitung\">Einl.</abbr> כז. Midr <abbr class=\"gab\" data-t=\"Midrasch Schir ha-Schirim, edirt von L. Grünhut, Jerusalem 1897\">Schir</abbr> ed. Grünh. 1ᵇ. 2) יוסטי חברא <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 42ᵃ, <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 6\">6, 1</a>. 3) יוסטא חייטא <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu VI, 12. — <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Nedarim\">jNedar</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Nedarim 4:1:2\">38ᶜ</a> s. <a class=\"dref\" data-q=\"זוסטא\">זוסטא</a> I."
+    },
+    {
+     "id": "n3229p2",
+     "part": "note",
+     "by": "both",
+     "text": "<i>Ἰοῦστος</i> Act. I, 23, syr. ܝܘܣܛܘܣ. S. auch Berliner, Gesch. der Juden in Rom I, 55. [Gallia judaica ind. sv. Justus]",
+     "html": "<i>Ἰοῦστος</i> Act. I, 23, syr. ܝܘܣܛܘܣ. S. auch Berliner, <abbr class=\"gab\" data-t=\"Geschichte\">Gesch.</abbr> der Juden in Rom I, 55. <span class=\"loew\">[Gallia judaica ind. sv. Justus]</span>"
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוסטא",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n2799"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "12ᶜ₃₀",
+     "Jerusalem Talmud Berakhot 8:6:9"
+    ],
+    [
+     "70ᵇ₂₁",
+     "Jerusalem Talmud Megillah 1:1:9"
+    ],
+    [
+     "19ᶜ₇₅",
+     "Jerusalem Talmud Eruvin 1:8:4"
+    ],
+    [
+     "46ᵃ₄₁",
+     "Jerusalem Talmud Shekalim 1:1:7"
+    ],
+    [
+     "48ᵃ₂₃",
+     "Jerusalem Talmud Terumot 11:4:4"
+    ],
+    [
+     "36ᵈ₃₄",
+     "Jerusalem Talmud Sheviit 6:1:18"
+    ],
+    [
+     "31, 9",
+     "Vayikra Rabbah 31"
+    ],
+    [
+     "23, 5",
+     "Shemot Rabbah 23"
+    ],
+    [
+     "6ᵃ₆",
+     "Jerusalem Talmud Bava Kamma 7:3:2"
+    ],
+    [
+     "23ᶜ₅₂",
+     "Jerusalem Talmud Eruvin 6:3:3"
+    ],
+    [
+     "6, 1",
+     "Bereshit Rabbah 6"
+    ],
+    [
+     "38ᶜ",
+     "Jerusalem Talmud Nedarim 4:1:2"
+    ]
+   ],
+   "abbr": {
+    "jBerach": "Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth",
+    "jMeg": "Jerusalemer Talmud (Jeruschalmi), Traktat Megilla",
+    "jErub": "Jerusalemer Talmud (Jeruschalmi), Traktat Erubin",
+    "jSchekal": "Jerusalemer Talmud (Jeruschalmi), Traktat Schekalim",
+    "jTerum": "Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth",
+    "jSchebiith": "Jerusalemer Talmud (Jeruschalmi), Traktat Schebiith",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Ex r c.": "Exodus rabba (Midrasch Rabba)",
+    "Midr Sam": "Midrasch Samuel, ed. Buber, Krakau 1893",
+    "jBk": "Jerusalemer Talmud (Jeruschalmi), Traktat Baba kamma",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Einl.": "Einleitung",
+    "Schir": "Midrasch Schir ha-Schirim, edirt von L. Grünhut, Jerusalem 1897",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Cant r": "Canticum rabba (Hohelied)",
+    "jNedar": "Jerusalemer Talmud (Jeruschalmi), Traktat Nedarim",
+    "Gesch.": "Geschichte"
+   }
+  },
+  {
+   "id": "n3230",
+   "anchor": "iusti",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יוסטי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3230p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יוסטי</b> s. יוסטא.",
+     "html": "<b>יוסטי</b> s. <a class=\"dref\" data-q=\"יוסטא\">יוסטא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "יוסטא",
+     "hom": [],
+     "to": [
+      "n3229"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3231",
+   "anchor": "iustinh",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יוסטינה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 39,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3231p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יוסטינה</b> <i>juŝtīnā</i>, auch יוסטיני, <i>n. pr.</i> eines Mannes: <i>Justinus.</i>",
+     "html": "<b>יוסטינה</b> <i>juŝtīnā</i>, auch יוסטיני, <i>n. pr.</i> eines Mannes: <i>Justinus.</i>"
+    },
+    {
+     "id": "n3231p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "jKethub 32ᵈ₅₈ ר׳ י׳ (ed. Krot. יוסטתה), jBb 16ᵇ₃₆ יוסטיני. bBm 116ᵃ וסטיני l. יוסטיני. In bNidda 45ᵃ ist יוסטיני <i>n. pr.</i> einer Frau: <i>Justina.</i>",
+     "html": "<abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Kethuboth\">jKethub</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Ketubot 9:1:2\">32ᵈ₅₈</a> ר׳ י׳ (ed. <abbr class=\"gab\" data-t=\"Krotoschiner Ausgabe (Jeruschalmi)\">Krot.</abbr> יוסטתה), <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Baba bathra\">jBb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Bava Batra 8:3:2\">16ᵇ₃₆</a> יוסטיני. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba mezia\">bBm</abbr> <a class=\"dsrc\" data-sref=\"Bava Metzia 116a\">116ᵃ</a> וסטיני l. יוסטיני. In <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nidda\">bNidda</abbr> <a class=\"dsrc\" data-sref=\"Niddah 45a\">45ᵃ</a> ist יוסטיני <i>n. pr.</i> einer Frau: <i>Justina.</i>"
+    },
+    {
+     "id": "n3231p3",
+     "part": "note",
+     "by": "krauss",
+     "text": "Graetz in Monatsschrift XXVII, 334.",
+     "html": "<abbr class=\"gab\" data-t=\"Graetz, Geschichte der Juden (mehrere Auflagen)\">Graetz</abbr> in <abbr class=\"gab\" data-t=\"Monatsschrift für Geschichte und Wissenschaft des Judenthums\">Monatsschrift</abbr> XXVII, 334."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "32ᵈ₅₈",
+     "Jerusalem Talmud Ketubot 9:1:2"
+    ],
+    [
+     "16ᵇ₃₆",
+     "Jerusalem Talmud Bava Batra 8:3:2"
+    ],
+    [
+     "116ᵃ",
+     "Bava Metzia 116a"
+    ],
+    [
+     "45ᵃ",
+     "Niddah 45a"
+    ]
+   ],
+   "abbr": {
+    "jKethub": "Jerusalemer Talmud (Jeruschalmi), Traktat Kethuboth",
+    "Krot.": "Krotoschiner Ausgabe (Jeruschalmi)",
+    "jBb": "Jerusalemer Talmud (Jeruschalmi), Traktat Baba bathra",
+    "bBm": "Babylonischer Talmud, Traktat Baba mezia",
+    "bNidda": "Babylonischer Talmud, Traktat Nidda",
+    "Graetz": "Graetz, Geschichte der Juden (mehrere Auflagen)",
+    "Monatsschrift": "Monatsschrift für Geschichte und Wissenschaft des Judenthums"
+   }
+  },
+  {
+   "id": "n3232",
+   "anchor": "iustini",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יוסטיני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3232p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יוסטיני</b> <i>Justina</i>, s. יוסטינה.",
+     "html": "<b>יוסטיני</b> <i>Justina</i>, s. <a class=\"dref\" data-q=\"יוסטינה\">יוסטינה</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "יוסטינה",
+     "hom": [],
+     "to": [
+      "n3231"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3233",
+   "anchor": "iustthh",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יוסטתה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3233p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יוסטתה</b> s. יוסטינה.",
+     "html": "<b>יוסטתה</b> s. <a class=\"dref\" data-q=\"יוסטינה\">יוסטינה</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "יוסטינה",
+     "hom": [],
+     "to": [
+      "n3231"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3234",
+   "anchor": "iusina",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יוסינא",
+    "יוסינה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 42,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3234p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יוסינא</b>, <b>יוסינה</b> <i>jōŝīnā, n. pr.</i> eines Mannes: <i>Ἰασῖνος.</i> jMeg 75ᵇ₄₉, jJebam 13ᶜ₂₃, ib. 10ᵈ₁₃, Cant r zu V, 1 יוסנה, Pesikta 151ᵃ, Pesikta r c. 5 p. 17ᵇ יוסני, Num r c. 13, 2 יוסניה (auch יוסיניה), Tanch ויצא 2 zweim. יוסינה.",
+     "html": "<b>יוסינא</b>, <b>יוסינה</b> <i>jōŝīnā, n. pr.</i> eines Mannes: <i>Ἰασῖνος.</i> <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Megilla\">jMeg</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Megillah 4:4:4\">75ᵇ₄₉</a>, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Jebamoth\">jJebam</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Yevamot 13:1:5\">13ᶜ₂₃</a>, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 10ᵈ₁₃, <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu V, 1 יוסנה, <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 151ᵃ, <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 5 p. 17ᵇ יוסני, <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 13\">13, 2</a> יוסניה (auch יוסיניה), <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> ויצא 2 zweim. יוסינה."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "75ᵇ₄₉",
+     "Jerusalem Talmud Megillah 4:4:4"
+    ],
+    [
+     "13ᶜ₂₃",
+     "Jerusalem Talmud Yevamot 13:1:5"
+    ],
+    [
+     "13, 2",
+     "Bamidbar Rabbah 13"
+    ]
+   ],
+   "abbr": {
+    "jMeg": "Jerusalemer Talmud (Jeruschalmi), Traktat Megilla",
+    "jJebam": "Jerusalemer Talmud (Jeruschalmi), Traktat Jebamoth",
+    "ib.": "ibidem (ebenda)",
+    "Cant r": "Canticum rabba (Hohelied)",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)",
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)"
+   }
+  },
+  {
+   "id": "n3235",
+   "anchor": "iuqinus",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יוקינוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 12,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3235p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יוקינוס</b> Trg j II Num XXXIV, 15 = אוקיינוס (s. d. W.).",
+     "html": "<b>יוקינוס</b> <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> II Num <a class=\"dsrc\" data-sref=\"Numbers 34:15\">XXXIV, 15</a> = אוקיינוס (s. d. W.)."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XXXIV, 15",
+     "Numbers 34:15"
+    ]
+   ],
+   "abbr": {
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)"
+   }
+  },
+  {
+   "id": "n3236",
+   "anchor": "ium",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3236p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יום</b> s. זמי.",
+     "html": "<b>יום</b> s. <a class=\"dref\" data-q=\"זמי\">זמי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זמי",
+     "hom": [],
+     "to": [
+      "n2834"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3237",
+   "anchor": "iinubris",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יינובריס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 19,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3237p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יינובריס</b> <i>jānuβriŝ</i>, <i>n. pr.</i> einer mythischen Person aus der röm. Vorzeit: <i>Januarius.</i> jAz 39ᶜ₁₉; ib. קלנדס י׳ <i>calendas Januarias.</i>",
+     "html": "<b>יינובריס</b> <i>jānuβriŝ</i>, <i>n. pr.</i> einer mythischen Person aus der röm. Vorzeit: <i>Januarius.</i> <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 1:1:11\">39ᶜ₁₉</a>; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> קלנדס י׳ <i>calendas Januarias.</i>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "39ᶜ₁₉",
+     "Jerusalem Talmud Avodah Zarah 1:1:11"
+    ]
+   ],
+   "abbr": {
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara",
+    "ib.": "ibidem (ebenda)"
+   }
+  },
+  {
+   "id": "n3238",
+   "anchor": "iinumlim",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יינומלים",
+    "יינומלין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3238p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יינומלים</b>, <b>יינומלין</b> s. אינומילון.",
+     "html": "<b>יינומלים</b>, <b>יינומלין</b> s. <a class=\"dref\" data-q=\"אינומילון\">אינומילון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אינומילון",
+     "hom": [],
+     "to": [
+      "n0482"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3239",
+   "anchor": "iinm",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יינם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3239p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יינם</b> s. יונם.",
+     "html": "<b>יינם</b> s. <a class=\"dref\" data-q=\"יונם\">יונם</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "יונם",
+     "hom": [],
+     "to": [
+      "n3227"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3240",
+   "anchor": "iis",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ייס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 15,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3240p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ייס</b> jBerach 10ᵈ₂₂ Agg. (ed. Lehm. ייסו) <i>ἴασις</i> Gesundheit; Ar. hat טז (s. d. W.).",
+     "html": "<b>ייס</b> <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth\">jBerach</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Berakhot 6:6:2\">10ᵈ₂₂</a> <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> (ed. Lehm. ייסו) <i>ἴασις</i> Gesundheit; <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. hat טז (s. d. W.)."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "10ᵈ₂₂",
+     "Jerusalem Talmud Berakhot 6:6:2"
+    ]
+   ],
+   "abbr": {
+    "jBerach": "Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth",
+    "Agg.": "Ausgaben",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)"
+   }
+  },
+  {
+   "id": "n3241",
+   "anchor": "iiqintin",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ייקינטין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3241p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ייקינטין</b> s. דיקינתון.",
+     "html": "<b>ייקינטין</b> s. <a class=\"dref\" data-q=\"דיקינתון\">דיקינתון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דיקינתון",
+     "hom": [],
+     "to": [
+      "n2475"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3242",
+   "anchor": "iirinun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יירינון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3242p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יירינון</b> s. ורדינון.",
+     "html": "<b>יירינון</b> s. <a class=\"dref\" data-q=\"ורדינון\">ורדינון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ורדינון",
+     "hom": [],
+     "to": [
+      "n2747"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3243",
+   "anchor": "ikulni",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יכולני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 19,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3243p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יכולני</b> in Esth r zu I, 2 l. יוביאני <i>Joviani</i> Name der Garde des Kaisers Diocletianus Jovius; s. ברקוריאני.",
+     "html": "<b>יכולני</b> in <abbr class=\"gab\" data-t=\"Esther rabba\">Esth r</abbr> zu I, 2 l. יוביאני <i>Joviani</i> Name der Garde des Kaisers Diocletianus Jovius; s. <a class=\"dref\" data-q=\"ברקוריאני\">ברקוריאני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ברקוריאני",
+     "hom": [],
+     "to": [
+      "n2035"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "Esth r": "Esther rabba"
+   }
+  },
+  {
+   "id": "n3244",
+   "anchor": "imbrinus",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ימברינוס",
+    "ימבריס",
+    "ימיס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3244p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ימברינוס</b>, <b>ימבריס</b> u. <b>ימיס</b> s. יניס.",
+     "html": "<b>ימברינוס</b>, <b>ימבריס</b> u. <b>ימיס</b> s. <a class=\"dref\" data-q=\"יניס\">יניס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "יניס",
+     "hom": [],
+     "to": [
+      "n3245"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3245",
+   "anchor": "inis",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יניס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 105,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3245p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יניס</b> <i>jāniŝ, n. pr.</i> eines Mannes: <i>Ἰαννῆς.</i> Trg j I Ex I, 15 יניס וימבריס, ib. VII, 11; j I Num XXII, 22 יניס וימריס; Tanch תשא 19 יונוס ויומברוס, Jalk Ex § 176 ינוס ימברינוס; in bMenach 85ᵃ יוחנן וממרא, Ex r c. 9, 7 (Jalk Ex § 182) יוחני וממרא, wonach jene Namen aus dem Hebräischen gräcizirt worden sind, in der Form <i>Ἰανῆς</i> u. <i>Ἰαμβρῆς.</i>",
+     "html": "<b>יניס</b> <i>jāniŝ, n. pr.</i> eines Mannes: <i>Ἰαννῆς.</i> <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> I Ex <a class=\"dsrc\" data-sref=\"Exodus 1:15\">I, 15</a> יניס וימבריס, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> VII, 11; j I Num <a class=\"dsrc\" data-sref=\"Numbers 22:22\">XXII, 22</a> יניס וימריס; <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> תשא 19 יונוס ויומברוס, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 176\">Ex § 176</a> ינוס ימברינוס; in <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Menachoth\">bMenach</abbr> <a class=\"dsrc\" data-sref=\"Menachot 85a\">85ᵃ</a> יוחנן וממרא, <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 9\">9, 7</a> (<abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 182\">Ex § 182</a>) יוחני וממרא, wonach jene Namen aus dem Hebräischen gräcizirt worden sind, in der Form <i>Ἰανῆς</i> u. <i>Ἰαμβρῆς.</i>"
+    },
+    {
+     "id": "n3245p2",
+     "part": "note",
+     "by": "both",
+     "text": "L., Trg. Wb. I, 337; II. Timoth. III, 8 Var. <i>Μαμβρῆς;</i> vgl. auch Suidas s. v. <i>Ἰαμβρῆς</i> u. Stephan. Thes. IV, 489. Freudenthal, Hellen. Stud. II, 173. Hebr. Bibliogr. XX, 3. S. § 213. [ܝܢܝܣ, ܝܡܒܪܝܣ PSm 1607.]",
+     "html": "L., <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr>. <abbr class=\"gab\" data-t=\"Wörterbuch\">Wb.</abbr> I, 337; II. Timoth. III, 8 <abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> <i>Μαμβρῆς;</i> <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> auch Suidas s. v. <i>Ἰαμβρῆς</i> u. Stephan. Thes. IV, 489. Freudenthal, Hellen. Stud. II, 173. <abbr class=\"gab\" data-t=\"hebräisch\">Hebr.</abbr> Bibliogr. XX, 3. S. § 213. <span class=\"loew\">[ܝܢܝܣ, ܝܡܒܪܝܣ </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 1607.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "I, 15",
+     "Exodus 1:15"
+    ],
+    [
+     "XXII, 22",
+     "Numbers 22:22"
+    ],
+    [
+     "Ex § 176",
+     "Yalkut Shimoni on Torah 176"
+    ],
+    [
+     "85ᵃ",
+     "Menachot 85a"
+    ],
+    [
+     "9, 7",
+     "Shemot Rabbah 9"
+    ],
+    [
+     "Ex § 182",
+     "Yalkut Shimoni on Torah 182"
+    ]
+   ],
+   "abbr": {
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)",
+    "ib.": "ibidem (ebenda)",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "bMenach": "Babylonischer Talmud, Traktat Menachoth",
+    "Ex r c.": "Exodus rabba (Midrasch Rabba)",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Wb.": "Wörterbuch",
+    "Var.": "Variante",
+    "vgl.": "vergleiche",
+    "Hebr.": "hebräisch",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X"
+   }
+  },
+  {
+   "id": "n3246",
+   "anchor": "istibs",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יסטיבס",
+    "יסטיכס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3246p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יסטיבס</b>, <b>יסטיכס</b> s. סקבס.",
+     "html": "<b>יסטיבס</b>, <b>יסטיכס</b> s. <a class=\"dref\" data-q=\"סקבס\">סקבס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "סקבס",
+     "hom": [],
+     "to": [
+      "n4524"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3247",
+   "anchor": "isian",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יסיאן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3247p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יסיאן</b> s. יאסין.",
+     "html": "<b>יסיאן</b> s. <a class=\"dref\" data-q=\"יאסין\">יאסין</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "יאסין",
+     "hom": [],
+     "to": [
+      "n3221"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3248",
+   "anchor": "iqumini",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "יקומיני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 51,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3248p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>יקומיני</b> <i>ik¹umīnī</i>, [ikumini ist unmöglich; lies jekūmīnī] <i>f.</i>, <i>οἰκουμένη</i> die bewohnte Erde, die Welt. Gen r c. 32, 5 היקום (Gen VII, 4) gedeutet י׳ (ed. Wilna יקומיניה), Jalk Gen § 56; Kohel r zu VI, 3 איקומיני (auch אוקומיני), Kohel z z. St. אוקימנא.",
+     "html": "<b>יקומיני</b> <i>ik¹umīnī</i>, <span class=\"loew\">[ikumini ist unmöglich; lies jekūmīnī]</span> <i>f.</i>, <i>οἰκουμένη</i> die bewohnte Erde, die Welt. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 32\">32, 5</a> היקום (Gen <a class=\"dsrc\" data-sref=\"Genesis 7:4\">VII, 4</a>) gedeutet י׳ (ed. Wilna יקומיניה), <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 56\">Gen § 56</a>; Kohel r zu VI, 3 איקומיני (auch אוקומיני), Kohel z z. St. אוקימנא."
+    },
+    {
+     "id": "n3248p2",
+     "part": "note",
+     "by": "loew",
+     "text": "[BB 274 transscr. ܐܘܩܘܡܢܐ 48 ܐܘܩܘܡܢܝܩܘܣ].",
+     "html": "<span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 274 transscr. ܐܘܩܘܡܢܐ 48 ܐܘܩܘܡܢܝܩܘܣ]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "32, 5",
+     "Bereshit Rabbah 32"
+    ],
+    [
+     "VII, 4",
+     "Genesis 7:4"
+    ],
+    [
+     "Gen § 56",
+     "Yalkut Shimoni on Torah 56"
+    ]
+   ],
+   "abbr": {
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "BB": "Bar Bahlul, ed. Duval (syrisches Wörterbuch)"
+   }
+  },
+  {
+   "id": "n3249",
+   "anchor": "iqintun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יקינטון",
+    "יקינטינון",
+    "יקינתין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3249p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יקינטון</b>, <b>יקינטינון</b>, <b>יקינתין</b> s. דיקינתון.",
+     "html": "<b>יקינטון</b>, <b>יקינטינון</b>, <b>יקינתין</b> s. <a class=\"dref\" data-q=\"דיקינתון\">דיקינתון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דיקינתון",
+     "hom": [],
+     "to": [
+      "n2475"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3250",
+   "anchor": "iqnauth",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "יקנאות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3250p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>יקנאות</b> s. דיוקנא.",
+     "html": "<b>יקנאות</b> s. <a class=\"dref\" data-q=\"דיוקנא\">דיוקנא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דיוקנא",
+     "hom": [],
+     "to": [
+      "n2391"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3251",
+   "anchor": "irdinun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ירדינון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 18,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3251p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ירדינון</b> in Ex r c. 23, 3 (Parallelstellen הרדופני, s. d. W.), wohl = ורדינון (s. d. W.).",
+     "html": "<b>ירדינון</b> in <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 23\">23, 3</a> (Parallelstellen הרדופני, s. d. W.), wohl = ורדינון (s. d. W.)."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "23, 3",
+     "Shemot Rabbah 23"
+    ]
+   ],
+   "abbr": {
+    "Ex r c.": "Exodus rabba (Midrasch Rabba)"
+   }
+  },
+  {
+   "id": "n3252",
+   "anchor": "iruqa",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ירוקא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 7,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3252p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ירוקא</b> <i>ἱέραξ</i> ein Fisch, s. zu לכים.",
+     "html": "<b>ירוקא</b> <i>ἱέραξ</i> ein Fisch, s. zu לכים."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n3253",
+   "anchor": "irmtia",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ירמטיא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 31,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3253p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ירמטיא</b>? <i>n. pr.</i> einer Frau; MArach V, I, TArach III, 1 רימטיא.",
+     "html": "<b>ירמטיא</b>? <i>n. pr.</i> einer Frau; MArach V, I, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Arachin\">TArach</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Arakhin 3\">III, 1</a> רימטיא."
+    },
+    {
+     "id": "n3253p2",
+     "part": "note",
+     "by": "both",
+     "text": "Schorr, Hechal. X, 9 <i>ἱέρωμα + τίω.</i> [Wozu solche Einfälle verzeichnen?] Strack in Lit. Cbt. 1898, 907 räth <i>ἐρημῖτις.</i>",
+     "html": "Schorr, Hechal. X, 9 <i>ἱέρωμα + τίω.</i> <span class=\"loew\">[Wozu solche Einfälle verzeichnen?]</span> Strack in Lit. Cbt. 1898, 907 räth <i>ἐρημῖτις.</i>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "III, 1",
+     "Tosefta Arakhin 3"
+    ]
+   ],
+   "abbr": {
+    "TArach": "Tosefta, Traktat Arachin"
+   }
+  },
+  {
+   "id": "n3254",
+   "anchor": "irsa",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "ירסא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 12,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n3254p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ירסא</b> zweim. in Trg ψ LXXXV, 5 Ms., Agg. אירסא, s. אירס.",
+     "html": "<b>ירסא</b> zweim. in <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> <a class=\"dsrc\" data-sref=\"Psalms 85:5\">LXXXV, 5</a> <abbr class=\"gab\" data-t=\"Handschrift (Manuskript)\">Ms.</abbr>, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> אירסא, s. <a class=\"dref\" data-q=\"אירס\">אירס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אירס",
+     "hom": [],
+     "to": [
+      "n0640"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "LXXXV, 5",
+     "Psalms 85:5"
+    ]
+   ],
+   "abbr": {
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "ψ": "Psalm (Tehillim)",
+    "Ms.": "Handschrift (Manuskript)",
+    "Agg.": "Ausgaben"
+   }
+  }
+ ]
+}

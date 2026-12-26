@@ -1,0 +1,2387 @@
+{
+ "pages": [
+  {
+   "key": "alef-01",
+   "file": "01-alef",
+   "page": 1,
+   "of": 17,
+   "first": "n0001",
+   "last": "n0082",
+   "from": "אאפיקון",
+   "to": "אברקין",
+   "print": [
+    1,
+    8
+   ],
+   "words": 2912,
+   "to_translate": 2755,
+   "entries": 36,
+   "see": 46,
+   "pieces": [
+    {
+     "key": "alef-01",
+     "first": "n0001",
+     "last": "n0082",
+     "words": 2755,
+     "entries": 36,
+     "batch": 1
+    }
+   ]
+  },
+  {
+   "key": "alef-02",
+   "file": "01-alef",
+   "page": 2,
+   "of": 17,
+   "first": "n0083",
+   "last": "n0210",
+   "from": "אגאלוגין",
+   "to": "אוותנטין",
+   "print": [
+    8,
+    16
+   ],
+   "words": 3381,
+   "to_translate": 3129,
+   "entries": 55,
+   "see": 73,
+   "pieces": [
+    {
+     "key": "alef-02",
+     "first": "n0083",
+     "last": "n0210",
+     "words": 3129,
+     "entries": 55,
+     "batch": 2
+    }
+   ]
+  },
+  {
+   "key": "alef-03",
+   "file": "01-alef",
+   "page": 3,
+   "of": 17,
+   "first": "n0211",
+   "last": "n0302",
+   "from": "אוזיא",
+   "to": "אוסטרלוטין",
+   "print": [
+    16,
+    24
+   ],
+   "words": 3043,
+   "to_translate": 2841,
+   "entries": 32,
+   "see": 60,
+   "pieces": [
+    {
+     "key": "alef-03",
+     "first": "n0211",
+     "last": "n0302",
+     "words": 2841,
+     "entries": 32,
+     "batch": 3
+    }
+   ]
+  },
+  {
+   "key": "alef-04",
+   "file": "01-alef",
+   "page": 4,
+   "of": 17,
+   "first": "n0303",
+   "last": "n0428",
+   "from": "אוסי",
+   "to": "איטליון",
+   "print": [
+    24,
+    32
+   ],
+   "words": 3150,
+   "to_translate": 2875,
+   "entries": 49,
+   "see": 77,
+   "pieces": [
+    {
+     "key": "alef-04",
+     "first": "n0303",
+     "last": "n0428",
+     "words": 2875,
+     "entries": 49,
+     "batch": 4
+    }
+   ]
+  },
+  {
+   "key": "alef-05",
+   "file": "01-alef",
+   "page": 5,
+   "of": 17,
+   "first": "n0429",
+   "last": "n0622",
+   "from": "איטלין",
+   "to": "איקונומוס",
+   "print": [
+    32,
+    40
+   ],
+   "words": 3034,
+   "to_translate": 2492,
+   "entries": 37,
+   "see": 159,
+   "pieces": [
+    {
+     "key": "alef-05",
+     "first": "n0429",
+     "last": "n0622",
+     "words": 2492,
+     "entries": 37,
+     "batch": 5
+    }
+   ]
+  },
+  {
+   "key": "alef-06",
+   "file": "01-alef",
+   "page": 6,
+   "of": 17,
+   "first": "n0623",
+   "last": "n0684",
+   "from": "איקונין",
+   "to": "אכסן",
+   "print": [
+    40,
+    48
+   ],
+   "words": 3098,
+   "to_translate": 2982,
+   "entries": 26,
+   "see": 36,
+   "pieces": [
+    {
+     "key": "alef-06",
+     "first": "n0623",
+     "last": "n0684",
+     "words": 2982,
+     "entries": 26,
+     "batch": 6
+    }
+   ]
+  },
+  {
+   "key": "alef-07",
+   "file": "01-alef",
+   "page": 7,
+   "of": 17,
+   "first": "n0685",
+   "last": "n0764",
+   "from": "אכסנא",
+   "to": "אלכסנדרי II",
+   "print": [
+    48,
+    55
+   ],
+   "words": 3170,
+   "to_translate": 3030,
+   "entries": 41,
+   "see": 39,
+   "pieces": [
+    {
+     "key": "alef-07",
+     "first": "n0685",
+     "last": "n0764",
+     "words": 3030,
+     "entries": 41,
+     "batch": 7
+    }
+   ]
+  },
+  {
+   "key": "alef-08",
+   "file": "01-alef",
+   "page": 8,
+   "of": 17,
+   "first": "n0765",
+   "last": "n0867",
+   "from": "אלכסנדריא",
+   "to": "אנדיפא",
+   "print": [
+    56,
+    64
+   ],
+   "words": 3124,
+   "to_translate": 2926,
+   "entries": 46,
+   "see": 57,
+   "pieces": [
+    {
+     "key": "alef-08",
+     "first": "n0765",
+     "last": "n0867",
+     "words": 2926,
+     "entries": 46,
+     "batch": 8
+    }
+   ]
+  },
+  {
+   "key": "alef-09",
+   "file": "01-alef",
+   "page": 9,
+   "of": 17,
+   "first": "n0868",
+   "last": "n0966",
+   "from": "אנדיפי",
+   "to": "אנטרדום",
+   "print": [
+    64,
+    72
+   ],
+   "words": 3177,
+   "to_translate": 2965,
+   "entries": 39,
+   "see": 60,
+   "pieces": [
+    {
+     "key": "alef-09",
+     "first": "n0868",
+     "last": "n0966",
+     "words": 2965,
+     "entries": 39,
+     "batch": 9
+    }
+   ]
+  },
+  {
+   "key": "alef-10",
+   "file": "01-alef",
+   "page": 10,
+   "of": 17,
+   "first": "n0967",
+   "last": "n1091",
+   "from": "אנטרון",
+   "to": "אסטכיויא",
+   "print": [
+    72,
+    80
+   ],
+   "words": 3109,
+   "to_translate": 2836,
+   "entries": 45,
+   "see": 80,
+   "pieces": [
+    {
+     "key": "alef-10",
+     "first": "n0967",
+     "last": "n1091",
+     "words": 2836,
+     "entries": 45,
+     "batch": 10
+    }
+   ]
+  },
+  {
+   "key": "alef-11",
+   "file": "01-alef",
+   "page": 11,
+   "of": 17,
+   "first": "n1092",
+   "last": "n1173",
+   "from": "אסטכיון",
+   "to": "אסכלא",
+   "print": [
+    80,
+    88
+   ],
+   "words": 3144,
+   "to_translate": 2958,
+   "entries": 30,
+   "see": 52,
+   "pieces": [
+    {
+     "key": "alef-11",
+     "first": "n1092",
+     "last": "n1173",
+     "words": 2958,
+     "entries": 30,
+     "batch": 11
+    }
+   ]
+  },
+  {
+   "key": "alef-12",
+   "file": "01-alef",
+   "page": 12,
+   "of": 17,
+   "first": "n1174",
+   "last": "n1254",
+   "from": "אסכלה",
+   "to": "אסקלא",
+   "print": [
+    88,
+    96
+   ],
+   "words": 3095,
+   "to_translate": 2961,
+   "entries": 40,
+   "see": 41,
+   "pieces": [
+    {
+     "key": "alef-12",
+     "first": "n1174",
+     "last": "n1254",
+     "words": 2961,
+     "entries": 40,
+     "batch": 12
+    }
+   ]
+  },
+  {
+   "key": "alef-13",
+   "file": "01-alef",
+   "page": 13,
+   "of": 17,
+   "first": "n1255",
+   "last": "n1348",
+   "from": "אסקליסתיקא",
+   "to": "אפיטרופוס",
+   "print": [
+    96,
+    104
+   ],
+   "words": 3290,
+   "to_translate": 3102,
+   "entries": 42,
+   "see": 52,
+   "pieces": [
+    {
+     "key": "alef-13",
+     "first": "n1255",
+     "last": "n1348",
+     "words": 3102,
+     "entries": 42,
+     "batch": 13
+    }
+   ]
+  },
+  {
+   "key": "alef-14",
+   "file": "01-alef",
+   "page": 14,
+   "of": 17,
+   "first": "n1349",
+   "last": "n1430",
+   "from": "אפיטרופיא",
+   "to": "אפסתקיתיה",
+   "print": [
+    105,
+    112
+   ],
+   "words": 2945,
+   "to_translate": 2814,
+   "entries": 43,
+   "see": 39,
+   "pieces": [
+    {
+     "key": "alef-14",
+     "first": "n1349",
+     "last": "n1430",
+     "words": 2814,
+     "entries": 43,
+     "batch": 14
+    }
+   ]
+  },
+  {
+   "key": "alef-15",
+   "file": "01-alef",
+   "page": 15,
+   "of": 17,
+   "first": "n1431",
+   "last": "n1496",
+   "from": "אפפין",
+   "to": "אצטלא",
+   "print": [
+    112,
+    120
+   ],
+   "words": 3163,
+   "to_translate": 3050,
+   "entries": 35,
+   "see": 31,
+   "pieces": [
+    {
+     "key": "alef-15",
+     "first": "n1431",
+     "last": "n1496",
+     "words": 3050,
+     "entries": 35,
+     "batch": 15
+    }
+   ]
+  },
+  {
+   "key": "alef-16",
+   "file": "01-alef",
+   "page": 16,
+   "of": 17,
+   "first": "n1497",
+   "last": "n1599",
+   "from": "אצטלות",
+   "to": "אריוס",
+   "print": [
+    120,
+    128
+   ],
+   "words": 3090,
+   "to_translate": 2919,
+   "entries": 53,
+   "see": 50,
+   "pieces": [
+    {
+     "key": "alef-16",
+     "first": "n1497",
+     "last": "n1599",
+     "words": 2919,
+     "entries": 53,
+     "batch": 16
+    }
+   ]
+  },
+  {
+   "key": "alef-17",
+   "file": "01-alef",
+   "page": 17,
+   "of": 17,
+   "first": "n1600",
+   "last": "n1700",
+   "from": "אריוסטו",
+   "to": "אתריסת",
+   "print": [
+    128,
+    136
+   ],
+   "words": 3110,
+   "to_translate": 2939,
+   "entries": 51,
+   "see": 51,
+   "pieces": [
+    {
+     "key": "alef-17",
+     "first": "n1600",
+     "last": "n1700",
+     "words": 2939,
+     "entries": 51,
+     "batch": 17
+    }
+   ]
+  },
+  {
+   "key": "bet-01",
+   "file": "02-bet",
+   "page": 1,
+   "of": 4,
+   "first": "n1701",
+   "last": "n1774",
+   "from": "באגון",
+   "to": "בורגס",
+   "print": [
+    136,
+    144
+   ],
+   "words": 3099,
+   "to_translate": 2973,
+   "entries": 38,
+   "see": 36,
+   "pieces": [
+    {
+     "key": "bet-01",
+     "first": "n1701",
+     "last": "n1774",
+     "words": 2973,
+     "entries": 38,
+     "batch": 18
+    }
+   ]
+  },
+  {
+   "key": "bet-02",
+   "file": "02-bet",
+   "page": 2,
+   "of": 4,
+   "first": "n1775",
+   "last": "n1863",
+   "from": "בורגר",
+   "to": "ביספיסיינוס",
+   "print": [
+    144,
+    151
+   ],
+   "words": 3195,
+   "to_translate": 3044,
+   "entries": 46,
+   "see": 43,
+   "pieces": [
+    {
+     "key": "bet-02",
+     "first": "n1775",
+     "last": "n1863",
+     "words": 3044,
+     "entries": 46,
+     "batch": 19
+    }
+   ]
+  },
+  {
+   "key": "bet-03",
+   "file": "02-bet",
+   "page": 3,
+   "of": 4,
+   "first": "n1864",
+   "last": "n1951",
+   "from": "ביקיא",
+   "to": "בלרין",
+   "print": [
+    151,
+    159
+   ],
+   "words": 3345,
+   "to_translate": 3143,
+   "entries": 31,
+   "see": 58,
+   "pieces": [
+    {
+     "key": "bet-03",
+     "first": "n1864",
+     "last": "n1951",
+     "words": 3143,
+     "entries": 31,
+     "batch": 20
+    }
+   ]
+  },
+  {
+   "key": "bet-04",
+   "file": "02-bet",
+   "page": 4,
+   "of": 4,
+   "first": "n1952",
+   "last": "n2038",
+   "from": "במגנימין",
+   "to": "בשיליאויש",
+   "print": [
+    159,
+    166
+   ],
+   "words": 2970,
+   "to_translate": 2818,
+   "entries": 43,
+   "see": 44,
+   "pieces": [
+    {
+     "key": "bet-04",
+     "first": "n1952",
+     "last": "n2038",
+     "words": 2818,
+     "entries": 43,
+     "batch": 21
+    }
+   ]
+  },
+  {
+   "key": "gimel-01",
+   "file": "03-gimel",
+   "page": 1,
+   "of": 3,
+   "first": "n2038-02",
+   "last": "n2120",
+   "from": "גאוסטיינא",
+   "to": "גיפיון",
+   "print": [
+    166,
+    173
+   ],
+   "words": 2487,
+   "to_translate": 2339,
+   "entries": 38,
+   "see": 45,
+   "pieces": [
+    {
+     "key": "gimel-01",
+     "first": "n2038-02",
+     "last": "n2120",
+     "words": 2339,
+     "entries": 38,
+     "batch": 22
+    }
+   ]
+  },
+  {
+   "key": "gimel-02",
+   "file": "03-gimel",
+   "page": 2,
+   "of": 3,
+   "first": "n2121",
+   "last": "n2189-10",
+   "from": "גיפן",
+   "to": "גנדריפס",
+   "print": [
+    173,
+    179
+   ],
+   "words": 2533,
+   "to_translate": 2378,
+   "entries": 34,
+   "see": 45,
+   "pieces": [
+    {
+     "key": "gimel-02",
+     "first": "n2121",
+     "last": "n2189-10",
+     "words": 2378,
+     "entries": 34,
+     "batch": 23
+    }
+   ]
+  },
+  {
+   "key": "gimel-03",
+   "file": "03-gimel",
+   "page": 3,
+   "of": 3,
+   "first": "n2189-11",
+   "last": "n2232",
+   "from": "גנון",
+   "to": "גתיים",
+   "print": [
+    179,
+    186
+   ],
+   "words": 2509,
+   "to_translate": 2356,
+   "entries": 26,
+   "see": 44,
+   "pieces": [
+    {
+     "key": "gimel-03",
+     "first": "n2189-11",
+     "last": "n2232",
+     "words": 2356,
+     "entries": 26,
+     "batch": 24
+    }
+   ]
+  },
+  {
+   "key": "dalet-01",
+   "file": "04-dalet",
+   "page": 1,
+   "of": 4,
+   "first": "n2233",
+   "last": "n2312",
+   "from": "דאומטיקום",
+   "to": "דוקרא",
+   "print": [
+    186,
+    193
+   ],
+   "words": 3184,
+   "to_translate": 3016,
+   "entries": 30,
+   "see": 50,
+   "pieces": [
+    {
+     "key": "dalet-01",
+     "first": "n2233",
+     "last": "n2312",
+     "words": 3016,
+     "entries": 30,
+     "batch": 25
+    }
+   ]
+  },
+  {
+   "key": "dalet-02",
+   "file": "04-dalet",
+   "page": 2,
+   "of": 4,
+   "first": "n2313",
+   "last": "n2387",
+   "from": "דוקרין",
+   "to": "דיופרוסוף",
+   "print": [
+    193,
+    202
+   ],
+   "words": 3552,
+   "to_translate": 3440,
+   "entries": 41,
+   "see": 34,
+   "pieces": [
+    {
+     "key": "dalet-02",
+     "first": "n2313",
+     "last": "n2387",
+     "words": 3440,
+     "entries": 41,
+     "batch": 26
+    }
+   ]
+  },
+  {
+   "key": "dalet-03",
+   "file": "04-dalet",
+   "page": 3,
+   "of": 4,
+   "first": "n2388",
+   "last": "n2450",
+   "from": "דיופרצוף",
+   "to": "דיסקרין",
+   "print": [
+    202,
+    210
+   ],
+   "words": 3503,
+   "to_translate": 3401,
+   "entries": 31,
+   "see": 32,
+   "pieces": [
+    {
+     "key": "dalet-03",
+     "first": "n2388",
+     "last": "n2450",
+     "words": 3401,
+     "entries": 31,
+     "batch": 27
+    }
+   ]
+  },
+  {
+   "key": "dalet-04",
+   "file": "04-dalet",
+   "page": 4,
+   "of": 4,
+   "first": "n2451",
+   "last": "n2559",
+   "from": "דסתודר",
+   "to": "דרריא",
+   "print": [
+    210,
+    218
+   ],
+   "words": 3376,
+   "to_translate": 3180,
+   "entries": 52,
+   "see": 57,
+   "pieces": [
+    {
+     "key": "dalet-04",
+     "first": "n2451",
+     "last": "n2559",
+     "words": 3180,
+     "entries": 52,
+     "batch": 28
+    }
+   ]
+  },
+  {
+   "key": "he-01",
+   "file": "05-he",
+   "page": 1,
+   "of": 2,
+   "first": "n2559-02",
+   "last": "n2625",
+   "from": "האסטו",
+   "to": "הימוניא",
+   "print": [
+    218,
+    226
+   ],
+   "words": 3432,
+   "to_translate": 3297,
+   "entries": 28,
+   "see": 39,
+   "pieces": [
+    {
+     "key": "he-01",
+     "first": "n2559-02",
+     "last": "n2625",
+     "words": 3297,
+     "entries": 28,
+     "batch": 29
+    }
+   ]
+  },
+  {
+   "key": "he-02",
+   "file": "05-he",
+   "page": 2,
+   "of": 2,
+   "first": "n2626",
+   "last": "n2723",
+   "from": "הימום",
+   "to": "התליטים",
+   "print": [
+    227,
+    235
+   ],
+   "words": 3596,
+   "to_translate": 3408,
+   "entries": 43,
+   "see": 55,
+   "pieces": [
+    {
+     "key": "he-02",
+     "first": "n2626",
+     "last": "n2723",
+     "words": 3408,
+     "entries": 43,
+     "batch": 30
+    }
+   ]
+  },
+  {
+   "key": "vav",
+   "file": "06-vav",
+   "page": 1,
+   "of": 1,
+   "first": "n2723-02",
+   "last": "n2760",
+   "from": "וארדוניא",
+   "to": "ותם",
+   "print": [
+    235,
+    239
+   ],
+   "words": 1822,
+   "to_translate": 1759,
+   "entries": 21,
+   "see": 17,
+   "pieces": [
+    {
+     "key": "vav",
+     "first": "n2723-02",
+     "last": "n2760",
+     "words": 1759,
+     "entries": 21,
+     "batch": 76
+    }
+   ]
+  },
+  {
+   "key": "zayin-01",
+   "file": "07-zayin",
+   "page": 1,
+   "of": 2,
+   "first": "n2761",
+   "last": "n2786",
+   "from": "זאטוט",
+   "to": "זומית",
+   "print": [
+    239,
+    244
+   ],
+   "words": 1947,
+   "to_translate": 1898,
+   "entries": 14,
+   "see": 12,
+   "pieces": [
+    {
+     "key": "zayin-01",
+     "first": "n2761",
+     "last": "n2786",
+     "words": 1898,
+     "entries": 14,
+     "batch": 77
+    }
+   ]
+  },
+  {
+   "key": "zayin-02",
+   "file": "07-zayin",
+   "page": 2,
+   "of": 2,
+   "first": "n2787",
+   "last": "n2845",
+   "from": "זומליסטרון",
+   "to": "זריון",
+   "print": [
+    244,
+    249
+   ],
+   "words": 2019,
+   "to_translate": 1908,
+   "entries": 28,
+   "see": 31,
+   "pieces": [
+    {
+     "key": "zayin-02",
+     "first": "n2787",
+     "last": "n2845",
+     "words": 1908,
+     "entries": 28,
+     "batch": 78
+    }
+   ]
+  },
+  {
+   "key": "het",
+   "file": "08-het",
+   "page": 1,
+   "of": 1,
+   "first": "n2845-02",
+   "last": "n2909",
+   "from": "חאסטו",
+   "to": "חרסות",
+   "print": [
+    249,
+    253
+   ],
+   "words": 1774,
+   "to_translate": 1651,
+   "entries": 28,
+   "see": 37,
+   "pieces": [
+    {
+     "key": "het",
+     "first": "n2845-02",
+     "last": "n2909",
+     "words": 1651,
+     "entries": 28,
+     "batch": 78
+    }
+   ]
+  },
+  {
+   "key": "tet-01",
+   "file": "09-tet",
+   "page": 1,
+   "of": 4,
+   "first": "n2910",
+   "last": "n2981",
+   "from": "טאטריות",
+   "to": "טורתוק",
+   "print": [
+    253,
+    260
+   ],
+   "words": 2783,
+   "to_translate": 2637,
+   "entries": 30,
+   "see": 42,
+   "pieces": [
+    {
+     "key": "tet-01",
+     "first": "n2910",
+     "last": "n2981",
+     "words": 2637,
+     "entries": 30,
+     "batch": 31
+    }
+   ]
+  },
+  {
+   "key": "tet-02",
+   "file": "09-tet",
+   "page": 2,
+   "of": 4,
+   "first": "n2982",
+   "last": "n3052",
+   "from": "טטלפוש",
+   "to": "טירקסון",
+   "print": [
+    260,
+    266
+   ],
+   "words": 2536,
+   "to_translate": 2410,
+   "entries": 34,
+   "see": 37,
+   "pieces": [
+    {
+     "key": "tet-02",
+     "first": "n2982",
+     "last": "n3052",
+     "words": 2410,
+     "entries": 34,
+     "batch": 32
+    }
+   ]
+  },
+  {
+   "key": "tet-03",
+   "file": "09-tet",
+   "page": 3,
+   "of": 4,
+   "first": "n3053",
+   "last": "n3141",
+   "from": "טכני",
+   "to": "טרייאקונטא",
+   "print": [
+    266,
+    272
+   ],
+   "words": 2593,
+   "to_translate": 2434,
+   "entries": 43,
+   "see": 46,
+   "pieces": [
+    {
+     "key": "tet-03",
+     "first": "n3053",
+     "last": "n3141",
+     "words": 2434,
+     "entries": 43,
+     "batch": 33
+    }
+   ]
+  },
+  {
+   "key": "tet-04",
+   "file": "09-tet",
+   "page": 4,
+   "of": 4,
+   "first": "n3142",
+   "last": "n3219",
+   "from": "טרייה",
+   "to": "טרשי",
+   "print": [
+    273,
+    279
+   ],
+   "words": 2656,
+   "to_translate": 2514,
+   "entries": 35,
+   "see": 43,
+   "pieces": [
+    {
+     "key": "tet-04",
+     "first": "n3142",
+     "last": "n3219",
+     "words": 2514,
+     "entries": 35,
+     "batch": 34
+    }
+   ]
+  },
+  {
+   "key": "yod",
+   "file": "10-yod",
+   "page": 1,
+   "of": 1,
+   "first": "n3220",
+   "last": "n3254",
+   "from": "יאסין",
+   "to": "ירסא",
+   "print": [
+    279,
+    281
+   ],
+   "words": 756,
+   "to_translate": 704,
+   "entries": 20,
+   "see": 15,
+   "pieces": [
+    {
+     "key": "yod",
+     "first": "n3220",
+     "last": "n3254",
+     "words": 704,
+     "entries": 20,
+     "batch": 79
+    }
+   ]
+  },
+  {
+   "key": "kaf-01",
+   "file": "11-kaf",
+   "page": 1,
+   "of": 3,
+   "first": "n3255",
+   "last": "n3339",
+   "from": "כאלירקין",
+   "to": "ככלי",
+   "print": [
+    281,
+    287
+   ],
+   "words": 2551,
+   "to_translate": 2381,
+   "entries": 32,
+   "see": 53,
+   "pieces": [
+    {
+     "key": "kaf-01",
+     "first": "n3255",
+     "last": "n3339",
+     "words": 2381,
+     "entries": 32,
+     "batch": 35
+    }
+   ]
+  },
+  {
+   "key": "kaf-02",
+   "file": "11-kaf",
+   "page": 2,
+   "of": 3,
+   "first": "n3340",
+   "last": "n3412",
+   "from": "כלאמין",
+   "to": "כספתיאס",
+   "print": [
+    287,
+    294
+   ],
+   "words": 2762,
+   "to_translate": 2640,
+   "entries": 36,
+   "see": 37,
+   "pieces": [
+    {
+     "key": "kaf-02",
+     "first": "n3340",
+     "last": "n3412",
+     "words": 2640,
+     "entries": 36,
+     "batch": 36
+    }
+   ]
+  },
+  {
+   "key": "kaf-03",
+   "file": "11-kaf",
+   "page": 3,
+   "of": 3,
+   "first": "n3413",
+   "last": "n3480",
+   "from": "כפא",
+   "to": "כתילקין",
+   "print": [
+    294,
+    301
+   ],
+   "words": 2754,
+   "to_translate": 2653,
+   "entries": 37,
+   "see": 31,
+   "pieces": [
+    {
+     "key": "kaf-03",
+     "first": "n3413",
+     "last": "n3480",
+     "words": 2653,
+     "entries": 37,
+     "batch": 37
+    }
+   ]
+  },
+  {
+   "key": "lamed-01",
+   "file": "12-lamed",
+   "page": 1,
+   "of": 3,
+   "first": "n3481",
+   "last": "n3522",
+   "from": "לאוטומיא",
+   "to": "להטמיא",
+   "print": [
+    301,
+    306
+   ],
+   "words": 2401,
+   "to_translate": 2328,
+   "entries": 21,
+   "see": 21,
+   "pieces": [
+    {
+     "key": "lamed-01",
+     "first": "n3481",
+     "last": "n3522",
+     "words": 2328,
+     "entries": 21,
+     "batch": 38
+    }
+   ]
+  },
+  {
+   "key": "lamed-02",
+   "file": "12-lamed",
+   "page": 2,
+   "of": 3,
+   "first": "n3523",
+   "last": "n3601",
+   "from": "לובדקוס",
+   "to": "לטרגיה",
+   "print": [
+    306,
+    313
+   ],
+   "words": 2650,
+   "to_translate": 2485,
+   "entries": 28,
+   "see": 51,
+   "pieces": [
+    {
+     "key": "lamed-02",
+     "first": "n3523",
+     "last": "n3601",
+     "words": 2485,
+     "entries": 28,
+     "batch": 39
+    }
+   ]
+  },
+  {
+   "key": "lamed-03",
+   "file": "12-lamed",
+   "page": 3,
+   "of": 3,
+   "first": "n3602",
+   "last": "n3681",
+   "from": "ליבדה",
+   "to": "לקרה",
+   "print": [
+    313,
+    319
+   ],
+   "words": 2717,
+   "to_translate": 2583,
+   "entries": 39,
+   "see": 41,
+   "pieces": [
+    {
+     "key": "lamed-03",
+     "first": "n3602",
+     "last": "n3681",
+     "words": 2583,
+     "entries": 39,
+     "batch": 40
+    }
+   ]
+  },
+  {
+   "key": "mem-01",
+   "file": "13-mem",
+   "page": 1,
+   "of": 6,
+   "first": "n3682",
+   "last": "n3749",
+   "from": "מאגניות",
+   "to": "מוליי",
+   "print": [
+    319,
+    326
+   ],
+   "words": 2658,
+   "to_translate": 2516,
+   "entries": 27,
+   "see": 41,
+   "pieces": [
+    {
+     "key": "mem-01",
+     "first": "n3682",
+     "last": "n3749",
+     "words": 2516,
+     "entries": 27,
+     "batch": 41
+    }
+   ]
+  },
+  {
+   "key": "mem-02",
+   "file": "13-mem",
+   "page": 2,
+   "of": 6,
+   "first": "n3750",
+   "last": "n3801",
+   "from": "מולייר",
+   "to": "מטלייה",
+   "print": [
+    326,
+    332
+   ],
+   "words": 2565,
+   "to_translate": 2485,
+   "entries": 29,
+   "see": 23,
+   "pieces": [
+    {
+     "key": "mem-02",
+     "first": "n3750",
+     "last": "n3801",
+     "words": 2485,
+     "entries": 29,
+     "batch": 42
+    }
+   ]
+  },
+  {
+   "key": "mem-03",
+   "file": "13-mem",
+   "page": 3,
+   "of": 6,
+   "first": "n3802",
+   "last": "n3867",
+   "from": "מטקסא",
+   "to": "מיתרין",
+   "print": [
+    332,
+    338
+   ],
+   "words": 2621,
+   "to_translate": 2485,
+   "entries": 27,
+   "see": 39,
+   "pieces": [
+    {
+     "key": "mem-03",
+     "first": "n3802",
+     "last": "n3867",
+     "words": 2485,
+     "entries": 27,
+     "batch": 43
+    }
+   ]
+  },
+  {
+   "key": "mem-04",
+   "file": "13-mem",
+   "page": 4,
+   "of": 6,
+   "first": "n3868",
+   "last": "n3924",
+   "from": "מכורסינון",
+   "to": "מנפים",
+   "print": [
+    338,
+    344
+   ],
+   "words": 2504,
+   "to_translate": 2400,
+   "entries": 25,
+   "see": 32,
+   "pieces": [
+    {
+     "key": "mem-04",
+     "first": "n3868",
+     "last": "n3924",
+     "words": 2400,
+     "entries": 25,
+     "batch": 44
+    }
+   ]
+  },
+  {
+   "key": "mem-05",
+   "file": "13-mem",
+   "page": 5,
+   "of": 6,
+   "first": "n3925",
+   "last": "n3956",
+   "from": "מסא",
+   "to": "מערבלי",
+   "print": [
+    344,
+    347
+   ],
+   "words": 2635,
+   "to_translate": 2599,
+   "entries": 21,
+   "see": 11,
+   "pieces": [
+    {
+     "key": "mem-05",
+     "first": "n3925",
+     "last": "n3956",
+     "words": 2599,
+     "entries": 21,
+     "batch": 45
+    }
+   ]
+  },
+  {
+   "key": "mem-06",
+   "file": "13-mem",
+   "page": 6,
+   "of": 6,
+   "first": "n3957",
+   "last": "n4021",
+   "from": "מפרוני",
+   "to": "מתיסטים",
+   "print": [
+    347,
+    354
+   ],
+   "words": 2643,
+   "to_translate": 2543,
+   "entries": 37,
+   "see": 28,
+   "pieces": [
+    {
+     "key": "mem-06",
+     "first": "n3957",
+     "last": "n4021",
+     "words": 2543,
+     "entries": 37,
+     "batch": 46
+    }
+   ]
+  },
+  {
+   "key": "nun-01",
+   "file": "14-nun",
+   "page": 1,
+   "of": 2,
+   "first": "n4021-02",
+   "last": "n4068",
+   "from": "נאטאי",
+   "to": "נימוס",
+   "print": [
+    354,
+    361
+   ],
+   "words": 2912,
+   "to_translate": 2842,
+   "entries": 28,
+   "see": 20,
+   "pieces": [
+    {
+     "key": "nun-01",
+     "first": "n4021-02",
+     "last": "n4068",
+     "words": 2842,
+     "entries": 28,
+     "batch": 47
+    }
+   ]
+  },
+  {
+   "key": "nun-02",
+   "file": "14-nun",
+   "page": 2,
+   "of": 2,
+   "first": "n4069",
+   "last": "n4157",
+   "from": "נימוקו",
+   "to": "נשתיק",
+   "print": [
+    361,
+    368
+   ],
+   "words": 3027,
+   "to_translate": 2859,
+   "entries": 38,
+   "see": 51,
+   "pieces": [
+    {
+     "key": "nun-02",
+     "first": "n4069",
+     "last": "n4157",
+     "words": 2859,
+     "entries": 38,
+     "batch": 48
+    }
+   ]
+  },
+  {
+   "key": "samekh-01",
+   "file": "15-samekh",
+   "page": 1,
+   "of": 6,
+   "first": "n4157-02",
+   "last": "n4224",
+   "from": "סאפון",
+   "to": "סומכוס",
+   "print": [
+    368,
+    376
+   ],
+   "words": 3095,
+   "to_translate": 2972,
+   "entries": 30,
+   "see": 38,
+   "pieces": [
+    {
+     "key": "samekh-01",
+     "first": "n4157-02",
+     "last": "n4224",
+     "words": 2972,
+     "entries": 30,
+     "batch": 49
+    }
+   ]
+  },
+  {
+   "key": "samekh-02",
+   "file": "15-samekh",
+   "page": 2,
+   "of": 6,
+   "first": "n4225",
+   "last": "n4312",
+   "from": "סומנא",
+   "to": "סימאי",
+   "print": [
+    376,
+    384
+   ],
+   "words": 3089,
+   "to_translate": 2947,
+   "entries": 45,
+   "see": 43,
+   "pieces": [
+    {
+     "key": "samekh-02",
+     "first": "n4225",
+     "last": "n4312",
+     "words": 2947,
+     "entries": 45,
+     "batch": 50
+    }
+   ]
+  },
+  {
+   "key": "samekh-03",
+   "file": "15-samekh",
+   "page": 3,
+   "of": 6,
+   "first": "n4313",
+   "last": "n4357",
+   "from": "סימבק",
+   "to": "סיפפטא",
+   "print": [
+    384,
+    391
+   ],
+   "words": 3038,
+   "to_translate": 2966,
+   "entries": 22,
+   "see": 23,
+   "pieces": [
+    {
+     "key": "samekh-03",
+     "first": "n4313",
+     "last": "n4357",
+     "words": 2966,
+     "entries": 22,
+     "batch": 51
+    }
+   ]
+  },
+  {
+   "key": "samekh-04",
+   "file": "15-samekh",
+   "page": 4,
+   "of": 6,
+   "first": "n4358",
+   "last": "n4442",
+   "from": "סיקוס",
+   "to": "סמרטיקי",
+   "print": [
+    391,
+    399
+   ],
+   "words": 3195,
+   "to_translate": 3029,
+   "entries": 42,
+   "see": 43,
+   "pieces": [
+    {
+     "key": "samekh-04",
+     "first": "n4358",
+     "last": "n4442",
+     "words": 3029,
+     "entries": 42,
+     "batch": 52
+    }
+   ]
+  },
+  {
+   "key": "samekh-05",
+   "file": "15-samekh",
+   "page": 5,
+   "of": 6,
+   "first": "n4443",
+   "last": "n4488",
+   "from": "סנאקנין",
+   "to": "ססגונא",
+   "print": [
+    399,
+    405
+   ],
+   "words": 2720,
+   "to_translate": 2645,
+   "entries": 26,
+   "see": 20,
+   "pieces": [
+    {
+     "key": "samekh-05",
+     "first": "n4443",
+     "last": "n4488",
+     "words": 2645,
+     "entries": 26,
+     "batch": 53
+    }
+   ]
+  },
+  {
+   "key": "samekh-06",
+   "file": "15-samekh",
+   "page": 6,
+   "of": 6,
+   "first": "n4489",
+   "last": "n4576",
+   "from": "ספג",
+   "to": "סתידראות",
+   "print": [
+    406,
+    414
+   ],
+   "words": 3369,
+   "to_translate": 3232,
+   "entries": 46,
+   "see": 42,
+   "pieces": [
+    {
+     "key": "samekh-06",
+     "first": "n4489",
+     "last": "n4576",
+     "words": 3232,
+     "entries": 46,
+     "batch": 54
+    }
+   ]
+  },
+  {
+   "key": "ayin",
+   "file": "16-ayin",
+   "page": 1,
+   "of": 1,
+   "first": "n4577",
+   "last": "n4643",
+   "from": "עבוסטי",
+   "to": "ערצוביא",
+   "print": [
+    414,
+    419
+   ],
+   "words": 1841,
+   "to_translate": 1748,
+   "entries": 38,
+   "see": 29,
+   "pieces": [
+    {
+     "key": "ayin",
+     "first": "n4577",
+     "last": "n4643",
+     "words": 1748,
+     "entries": 38,
+     "batch": 79
+    }
+   ]
+  },
+  {
+   "key": "pe-01",
+   "file": "17-pe",
+   "page": 1,
+   "of": 10,
+   "first": "n4644",
+   "last": "n4730",
+   "from": "פאבי",
+   "to": "פומעום",
+   "print": [
+    419,
+    427
+   ],
+   "words": 3074,
+   "to_translate": 2924,
+   "entries": 40,
+   "see": 47,
+   "pieces": [
+    {
+     "key": "pe-01",
+     "first": "n4644",
+     "last": "n4730",
+     "words": 2924,
+     "entries": 40,
+     "batch": 55
+    }
+   ]
+  },
+  {
+   "key": "pe-02",
+   "file": "17-pe",
+   "page": 2,
+   "of": 10,
+   "first": "n4731",
+   "last": "n4781",
+   "from": "פונדא",
+   "to": "פורני",
+   "print": [
+    427,
+    435
+   ],
+   "words": 3138,
+   "to_translate": 3072,
+   "entries": 31,
+   "see": 20,
+   "pieces": [
+    {
+     "key": "pe-02",
+     "first": "n4731",
+     "last": "n4781",
+     "words": 3072,
+     "entries": 31,
+     "batch": 56
+    }
+   ]
+  },
+  {
+   "key": "pe-03",
+   "file": "17-pe",
+   "page": 3,
+   "of": 10,
+   "first": "n4782",
+   "last": "n4861",
+   "from": "פורניות",
+   "to": "פיטקרי",
+   "print": [
+    435,
+    442
+   ],
+   "words": 3100,
+   "to_translate": 2950,
+   "entries": 35,
+   "see": 45,
+   "pieces": [
+    {
+     "key": "pe-03",
+     "first": "n4782",
+     "last": "n4861",
+     "words": 2950,
+     "entries": 35,
+     "batch": 57
+    }
+   ]
+  },
+  {
+   "key": "pe-04",
+   "file": "17-pe",
+   "page": 4,
+   "of": 10,
+   "first": "n4862",
+   "last": "n4925",
+   "from": "פיטרא",
+   "to": "פיסין",
+   "print": [
+    442,
+    450
+   ],
+   "words": 3162,
+   "to_translate": 3056,
+   "entries": 37,
+   "see": 27,
+   "pieces": [
+    {
+     "key": "pe-04",
+     "first": "n4862",
+     "last": "n4925",
+     "words": 3056,
+     "entries": 37,
+     "batch": 58
+    }
+   ]
+  },
+  {
+   "key": "pe-05",
+   "file": "17-pe",
+   "page": 5,
+   "of": 10,
+   "first": "n4926",
+   "last": "n4999",
+   "from": "פיסקין",
+   "to": "פלטין",
+   "print": [
+    450,
+    457
+   ],
+   "words": 3044,
+   "to_translate": 2917,
+   "entries": 37,
+   "see": 37,
+   "pieces": [
+    {
+     "key": "pe-05",
+     "first": "n4926",
+     "last": "n4999",
+     "words": 2917,
+     "entries": 37,
+     "batch": 59
+    }
+   ]
+  },
+  {
+   "key": "pe-06",
+   "file": "17-pe",
+   "page": 6,
+   "of": 10,
+   "first": "n5000",
+   "last": "n5086",
+   "from": "פלטיני",
+   "to": "פניקיא",
+   "print": [
+    457,
+    465
+   ],
+   "words": 3036,
+   "to_translate": 2904,
+   "entries": 49,
+   "see": 38,
+   "pieces": [
+    {
+     "key": "pe-06",
+     "first": "n5000",
+     "last": "n5086",
+     "words": 2904,
+     "entries": 49,
+     "batch": 60
+    }
+   ]
+  },
+  {
+   "key": "pe-07",
+   "file": "17-pe",
+   "page": 7,
+   "of": 10,
+   "first": "n5087",
+   "last": "n5141",
+   "from": "פנס",
+   "to": "פסתרא",
+   "print": [
+    465,
+    474
+   ],
+   "words": 3470,
+   "to_translate": 3379,
+   "entries": 28,
+   "see": 27,
+   "pieces": [
+    {
+     "key": "pe-07",
+     "first": "n5087",
+     "last": "n5141",
+     "words": 3379,
+     "entries": 28,
+     "batch": 61
+    }
+   ]
+  },
+  {
+   "key": "pe-08",
+   "file": "17-pe",
+   "page": 8,
+   "of": 10,
+   "first": "n5142",
+   "last": "n5203",
+   "from": "פעוט",
+   "to": "פרהסיא",
+   "print": [
+    474,
+    481
+   ],
+   "words": 2816,
+   "to_translate": 2739,
+   "entries": 38,
+   "see": 24,
+   "pieces": [
+    {
+     "key": "pe-08",
+     "first": "n5142",
+     "last": "n5203",
+     "words": 2739,
+     "entries": 38,
+     "batch": 62
+    }
+   ]
+  },
+  {
+   "key": "pe-09",
+   "file": "17-pe",
+   "page": 9,
+   "of": 10,
+   "first": "n5204",
+   "last": "n5289",
+   "from": "פרואר",
+   "to": "פרכייא",
+   "print": [
+    481,
+    489
+   ],
+   "words": 3080,
+   "to_translate": 2955,
+   "entries": 48,
+   "see": 38,
+   "pieces": [
+    {
+     "key": "pe-09",
+     "first": "n5204",
+     "last": "n5289",
+     "words": 2955,
+     "entries": 48,
+     "batch": 63
+    }
+   ]
+  },
+  {
+   "key": "pe-10",
+   "file": "17-pe",
+   "page": 10,
+   "of": 10,
+   "first": "n5290",
+   "last": "n5355",
+   "from": "פרכיל",
+   "to": "פתרנין",
+   "print": [
+    489,
+    497
+   ],
+   "words": 3133,
+   "to_translate": 3047,
+   "entries": 40,
+   "see": 26,
+   "pieces": [
+    {
+     "key": "pe-10",
+     "first": "n5290",
+     "last": "n5355",
+     "words": 3047,
+     "entries": 40,
+     "batch": 64
+    }
+   ]
+  },
+  {
+   "key": "tsade",
+   "file": "18-tsade",
+   "page": 1,
+   "of": 1,
+   "first": "n5356",
+   "last": "n5370",
+   "from": "צוצרה",
+   "to": "צתרה",
+   "print": [
+    497,
+    498
+   ],
+   "words": 377,
+   "to_translate": 349,
+   "entries": 7,
+   "see": 8,
+   "pieces": [
+    {
+     "key": "tsade",
+     "first": "n5356",
+     "last": "n5370",
+     "words": 349,
+     "entries": 7,
+     "batch": 79
+    }
+   ]
+  },
+  {
+   "key": "qof-01",
+   "file": "19-qof",
+   "page": 1,
+   "of": 9,
+   "first": "n5371",
+   "last": "n5449",
+   "from": "קאטאבה",
+   "to": "קולמוס",
+   "print": [
+    498,
+    506
+   ],
+   "words": 3454,
+   "to_translate": 3347,
+   "entries": 46,
+   "see": 33,
+   "pieces": [
+    {
+     "key": "qof-01",
+     "first": "n5371",
+     "last": "n5449",
+     "words": 3347,
+     "entries": 46,
+     "batch": 65
+    }
+   ]
+  },
+  {
+   "key": "qof-02",
+   "file": "19-qof",
+   "page": 2,
+   "of": 9,
+   "first": "n5450",
+   "last": "n5511",
+   "from": "קולמן מסיא",
+   "to": "קוסטנר",
+   "print": [
+    507,
+    515
+   ],
+   "words": 3123,
+   "to_translate": 3024,
+   "entries": 33,
+   "see": 29,
+   "pieces": [
+    {
+     "key": "qof-02",
+     "first": "n5450",
+     "last": "n5511",
+     "words": 3024,
+     "entries": 33,
+     "batch": 66
+    }
+   ]
+  },
+  {
+   "key": "qof-03",
+   "file": "19-qof",
+   "page": 3,
+   "of": 9,
+   "first": "n5512",
+   "last": "n5577",
+   "from": "קוסטר",
+   "to": "קודור",
+   "print": [
+    515,
+    523
+   ],
+   "words": 3453,
+   "to_translate": 3387,
+   "entries": 45,
+   "see": 21,
+   "pieces": [
+    {
+     "key": "qof-03",
+     "first": "n5512",
+     "last": "n5577",
+     "words": 3387,
+     "entries": 45,
+     "batch": 67
+    }
+   ]
+  },
+  {
+   "key": "qof-04",
+   "file": "19-qof",
+   "page": 4,
+   "of": 9,
+   "first": "n5578",
+   "last": "n5647",
+   "from": "קטאבה",
+   "to": "קילרין",
+   "print": [
+    523,
+    531
+   ],
+   "words": 3182,
+   "to_translate": 3102,
+   "entries": 46,
+   "see": 24,
+   "pieces": [
+    {
+     "key": "qof-04",
+     "first": "n5578",
+     "last": "n5647",
+     "words": 3102,
+     "entries": 46,
+     "batch": 68
+    }
+   ]
+  },
+  {
+   "key": "qof-05",
+   "file": "19-qof",
+   "page": 5,
+   "of": 9,
+   "first": "n5648",
+   "last": "n5699",
+   "from": "קימוליא",
+   "to": "קירטלום",
+   "print": [
+    531,
+    539
+   ],
+   "words": 3212,
+   "to_translate": 3168,
+   "entries": 39,
+   "see": 14,
+   "pieces": [
+    {
+     "key": "qof-05",
+     "first": "n5648",
+     "last": "n5699",
+     "words": 3168,
+     "entries": 39,
+     "batch": 69
+    }
+   ]
+  },
+  {
+   "key": "qof-06",
+   "file": "19-qof",
+   "page": 6,
+   "of": 9,
+   "first": "n5700",
+   "last": "n5785",
+   "from": "קירי",
+   "to": "קלס",
+   "print": [
+    539,
+    547
+   ],
+   "words": 3401,
+   "to_translate": 3256,
+   "entries": 44,
+   "see": 42,
+   "pieces": [
+    {
+     "key": "qof-06",
+     "first": "n5700",
+     "last": "n5785",
+     "words": 3256,
+     "entries": 44,
+     "batch": 70
+    }
+   ]
+  },
+  {
+   "key": "qof-07",
+   "file": "19-qof",
+   "page": 7,
+   "of": 9,
+   "first": "n5786",
+   "last": "n5860",
+   "from": "קלסטר",
+   "to": "קנתרן",
+   "print": [
+    548,
+    556
+   ],
+   "words": 3087,
+   "to_translate": 2980,
+   "entries": 41,
+   "see": 34,
+   "pieces": [
+    {
+     "key": "qof-07",
+     "first": "n5786",
+     "last": "n5860",
+     "words": 2980,
+     "entries": 41,
+     "batch": 71
+    }
+   ]
+  },
+  {
+   "key": "qof-08",
+   "file": "19-qof",
+   "page": 8,
+   "of": 9,
+   "first": "n5861",
+   "last": "n5943",
+   "from": "קסגלגם",
+   "to": "קרויה",
+   "print": [
+    556,
+    564
+   ],
+   "words": 3350,
+   "to_translate": 3205,
+   "entries": 40,
+   "see": 43,
+   "pieces": [
+    {
+     "key": "qof-08",
+     "first": "n5861",
+     "last": "n5943",
+     "words": 3205,
+     "entries": 40,
+     "batch": 72
+    }
+   ]
+  },
+  {
+   "key": "qof-09",
+   "file": "19-qof",
+   "page": 9,
+   "of": 9,
+   "first": "n5944",
+   "last": "n6029",
+   "from": "קרוכין",
+   "to": "קתרום",
+   "print": [
+    564,
+    573
+   ],
+   "words": 3367,
+   "to_translate": 3246,
+   "entries": 50,
+   "see": 36,
+   "pieces": [
+    {
+     "key": "qof-09",
+     "first": "n5944",
+     "last": "n6029",
+     "words": 3246,
+     "entries": 50,
+     "batch": 73
+    }
+   ]
+  },
+  {
+   "key": "resh",
+   "file": "20-resh",
+   "page": 1,
+   "of": 1,
+   "first": "n6029-02",
+   "last": "n6078",
+   "from": "ראומטיקום",
+   "to": "רתיכי",
+   "print": [
+    573,
+    579
+   ],
+   "words": 2360,
+   "to_translate": 2282,
+   "entries": 26,
+   "see": 24,
+   "pieces": [
+    {
+     "key": "resh",
+     "first": "n6029-02",
+     "last": "n6078",
+     "words": 2282,
+     "entries": 26,
+     "batch": 74
+    }
+   ]
+  },
+  {
+   "key": "shin",
+   "file": "21-shin",
+   "page": 1,
+   "of": 1,
+   "first": "n6079",
+   "last": "n6134",
+   "from": "שבז",
+   "to": "שתותיה",
+   "print": [
+    579,
+    583
+   ],
+   "words": 1687,
+   "to_translate": 1613,
+   "entries": 32,
+   "see": 24,
+   "pieces": [
+    {
+     "key": "shin",
+     "first": "n6079",
+     "last": "n6134",
+     "words": 1613,
+     "entries": 32,
+     "batch": 80
+    }
+   ]
+  },
+  {
+   "key": "tav-01",
+   "file": "22-tav",
+   "page": 1,
+   "of": 2,
+   "first": "n6135",
+   "last": "n6190",
+   "from": "תאוטני",
+   "to": "תכלא",
+   "print": [
+    583,
+    589
+   ],
+   "words": 2050,
+   "to_translate": 1972,
+   "entries": 31,
+   "see": 25,
+   "pieces": [
+    {
+     "key": "tav-01",
+     "first": "n6135",
+     "last": "n6190",
+     "words": 1972,
+     "entries": 31,
+     "batch": 80
+    }
+   ]
+  },
+  {
+   "key": "tav-02",
+   "file": "22-tav",
+   "page": 2,
+   "of": 2,
+   "first": "n6191",
+   "last": "n6237",
+   "from": "תלאילן",
+   "to": "תרקיא",
+   "print": [
+    589,
+    594
+   ],
+   "words": 2294,
+   "to_translate": 2217,
+   "entries": 24,
+   "see": 23,
+   "pieces": [
+    {
+     "key": "tav-02",
+     "first": "n6191",
+     "last": "n6237",
+     "words": 2217,
+     "entries": 24,
+     "batch": 75
+    }
+   ]
+  },
+  {
+   "key": "addenda",
+   "file": "23-addenda",
+   "page": 1,
+   "of": 1,
+   "first": "n6238",
+   "last": "n6329",
+   "from": "אבדיקוס",
+   "to": "קלמוזמסיא",
+   "print": [
+    594,
+    615
+   ],
+   "words": 1622,
+   "to_translate": 1622,
+   "entries": 92,
+   "see": 0,
+   "pieces": [
+    {
+     "key": "addenda",
+     "first": "n6238",
+     "last": "n6329",
+     "words": 1622,
+     "entries": 92,
+     "batch": 81
+    }
+   ]
+  }
+ ],
+ "words": 241521,
+ "to_translate": 230333,
+ "batches": 81
+}

@@ -1,0 +1,628 @@
+{
+ "letter": "18-tsade",
+ "source": "Itkin, Samuel Krauss – digital edition (CC BY 4.0)",
+ "entries": [
+  {
+   "id": "n5356",
+   "anchor": "letter-tsade",
+   "kind": "letter",
+   "sign": "",
+   "heads": [
+    "צ"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 21,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5356p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צ</b> ʒade, steht für σ u. <i>s</i> in Abwechselung mit ז׳ ש׳ ס׳ (§ 16) besonders vor emphatischen Lauten (§ 190).",
+     "html": "<b>צ</b> ʒade, steht für σ u. <i>s</i> in Abwechselung mit ז׳ ש׳ ס׳ (§ 16) besonders vor emphatischen Lauten (§ 190)."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n5357",
+   "anchor": "tsutsrh",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "צוצרה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5357p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צוצרה</b> s. כסוסטרא u. כצוצטרא.",
+     "html": "<b>צוצרה</b> s. <a class=\"dref\" data-q=\"כסוסטרא\">כסוסטרא</a> u. <a class=\"dref\" data-q=\"כצוצטרא\">כצוצטרא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "כסוסטרא",
+     "hom": [],
+     "to": [
+      "n3406"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "כצוצטרא",
+     "hom": [],
+     "to": [],
+     "how": "none"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n5358",
+   "anchor": "tsuthrh",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "צותרה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 18,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5358p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צותרה</b> <i>ʒuthrā, Adj.,</i> σαθρός hinfällig, schwach. Thr r zu I, 5 הדין סבא צ (Ar. liest צייתורא).",
+     "html": "<b>צותרה</b> <i>ʒuthrā, <abbr class=\"gab\" data-t=\"Adjektiv\">Adj.</abbr>,</i> σαθρός hinfällig, schwach. <abbr class=\"gab\" data-t=\"Threni rabba (Klagelieder)\">Thr r</abbr> zu I, 5 הדין סבא צ (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. liest צייתורא)."
+    },
+    {
+     "id": "n5358p2",
+     "part": "note",
+     "by": "loew",
+     "text": "[Mussafia.]",
+     "html": "<span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Mussafia, מוסף הערוך (Ergänzung zum Aruch)\"><span class=\"loew\">Mussafia</span></abbr><span class=\"loew\">.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Adj.": "Adjektiv",
+    "Thr r": "Threni rabba (Klagelieder)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Mussafia": "Mussafia, מוסף הערוך (Ergänzung zum Aruch)"
+   }
+  },
+  {
+   "id": "n5359",
+   "anchor": "tsibriih",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ציברייה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5359p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ציברייה</b> s. ביברייה.",
+     "html": "<b>ציברייה</b> s. <a class=\"dref\" data-q=\"ביברייה\">ביברייה</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ביברייה",
+     "hom": [],
+     "to": [
+      "n1827"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n5360",
+   "anchor": "tsiuqi",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ציוקי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5360p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ציוקי</b> s. סידקי.",
+     "html": "<b>ציוקי</b> s. <a class=\"dref\" data-q=\"סידקי\">סידקי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "סידקי",
+     "hom": [],
+     "to": [
+      "n4294"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n5361",
+   "anchor": "tsiithura",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "צייתורא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5361p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צייתורא</b> s. צותרה.",
+     "html": "<b>צייתורא</b> s. <a class=\"dref\" data-q=\"צותרה\">צותרה</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "צותרה",
+     "hom": [],
+     "to": [
+      "n5358"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n5362",
+   "anchor": "tsipuri",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "ציפורי",
+    "צפורי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5362p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ציפורי</b> u. <b>צפורי</b> s. פיטורי.",
+     "html": "<b>ציפורי</b> u. <b>צפורי</b> s. <a class=\"dref\" data-q=\"פיטורי\">פיטורי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "פיטורי",
+     "hom": [],
+     "to": [
+      "n4855"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n5363",
+   "anchor": "tsmnsh",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "צמנש"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5363p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צמנש</b> s. ערנה.",
+     "html": "<b>צמנש</b> s. <a class=\"dref\" data-q=\"ערנה\">ערנה</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ערנה",
+     "hom": [],
+     "to": [
+      "n4641"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n5364",
+   "anchor": "tspun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "צפון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 23,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5364p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צפון</b> <i>ʒāpōn, m.,</i> σάπων Seife, s. ספון. Davon Denominat. צפן <i>Verb</i> im Hiphil, s. bei ספון.",
+     "html": "<b>צפון</b> <i>ʒāpōn, m.,</i> σάπων Seife, s. <a class=\"dref\" data-q=\"ספון\">ספון</a>. Davon Denominat. צפן <i>Verb</i> im Hiphil, s. bei ספון."
+    },
+    {
+     "id": "n5364p2",
+     "part": "note",
+     "by": "both",
+     "text": "[صابون ZDMG. LI, 311], ib. L, 610.",
+     "html": "<span class=\"loew\">[صابون </span><abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\"><span class=\"loew\">ZDMG</span></abbr><span class=\"loew\">. LI, 311]</span>, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> L, 610."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ספון",
+     "hom": [],
+     "to": [
+      "n4494"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+    "ib.": "ibidem (ebenda)"
+   }
+  },
+  {
+   "id": "n5365",
+   "anchor": "tspira",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "צפירא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 12,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5365p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צפירא</b> <i>ʒĕpērā, f.,</i> σπεῖρα Cohorte. Mech zu XV, 2. Vgl. אספר I.",
+     "html": "<b>צפירא</b> <i>ʒĕpērā, f.,</i> σπεῖρα Cohorte. <abbr class=\"gab\" data-t=\"Mechiltha, ed. Weiss, Wien 1865; die Seitenzahlen beziehen sich auf ed. Friedmann, Wien 1870\">Mech</abbr> zu XV, 2. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> אספר I."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Mech": "Mechiltha, ed. Weiss, Wien 1865; die Seitenzahlen beziehen sich auf ed. Friedmann, Wien 1870",
+    "Vgl.": "vergleiche"
+   }
+  },
+  {
+   "id": "n5366",
+   "anchor": "tspn",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "צפן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5366p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צפן</b> s. ספון.",
+     "html": "<b>צפן</b> s. <a class=\"dref\" data-q=\"ספון\">ספון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "ספון",
+     "hom": [],
+     "to": [
+      "n4494"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n5367",
+   "anchor": "tsrupnh",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "צרופנה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5367p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צרופנה</b> s. אגריפינה.",
+     "html": "<b>צרופנה</b> s. <a class=\"dref\" data-q=\"אגריפינה\">אגריפינה</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אגריפינה",
+     "hom": [],
+     "to": [
+      "n0144"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n5368",
+   "anchor": "tsrip",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "צריף"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 96,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5368p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>צריף</b>, aram. צריפה, <i>pl.</i> צריפין, in der Regel von römischen Bauten gebraucht, viell. σάρπος hölzernes Haus. [צריף ist kein Fremdwort.] Esth r zu I, 9 שני צריפים גדולים ברומי, bSabb 56ᵇ צריף, jAz 39ᶜ₄₂ צריפין, Cant r zu I, 6. bSukka 19ᵇ כמין צ׳. bErub 55ᵇ יושבי צריפין, jE. 22ᶜ₁₈ שלשה צריפין opp. בורגנין (s. d. W.). Ex r c. 20, 1 הצריפין. In jSchekal 48ᵈ₂₁ צריפין in Wortspiel mit dem Ortsnamen גנות צריפין, als Ort auch in bMenach 64ᵇ, wo vorher וחדא ידא אצריפה (aram.). bBm 42ᵃ. bSukka 13ᵇ צריפי דאורבני, bBb 6ᵃ u. ö.",
+     "html": "<b>צריף</b>, aram. צריפה, <i>pl.</i> צריפין, in der Regel von römischen Bauten gebraucht, viell. σάρπος hölzernes Haus. <span class=\"loew\">[צריף ist kein Fremdwort.]</span> <abbr class=\"gab\" data-t=\"Esther rabba\">Esth r</abbr> zu I, 9 שני צריפים גדולים ברומי, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 56b\">56ᵇ</a> צריף, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 1:1:11\">39ᶜ₄₂</a> צריפין, <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu I, 6. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sukka\">bSukka</abbr> <a class=\"dsrc\" data-sref=\"Sukkah 19b\">19ᵇ</a> כמין צ׳. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Erubin\">bErub</abbr> <a class=\"dsrc\" data-sref=\"Eruvin 55b\">55ᵇ</a> יושבי צריפין, jE. 22ᶜ₁₈ שלשה צריפין opp. בורגנין (s. d. W.). <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 20\">20, 1</a> הצריפין. In <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Schekalim\">jSchekal</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shekalim 5:1:6\">48ᵈ₂₁</a> צריפין in Wortspiel mit dem Ortsnamen גנות צריפין, als Ort auch in <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Menachoth\">bMenach</abbr> <a class=\"dsrc\" data-sref=\"Menachot 64b\">64ᵇ</a>, wo vorher וחדא ידא אצריפה (aram.). <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba mezia\">bBm</abbr> <a class=\"dsrc\" data-sref=\"Bava Metzia 42a\">42ᵃ</a>. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sukka\">bSukka</abbr> <a class=\"dsrc\" data-sref=\"Sukkah 13b\">13ᵇ</a> צריפי דאורבני, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba bathra\">bBb</abbr> <a class=\"dsrc\" data-sref=\"Bava Batra 6a\">6ᵃ</a> u. ö."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "56ᵇ",
+     "Shabbat 56b"
+    ],
+    [
+     "39ᶜ₄₂",
+     "Jerusalem Talmud Avodah Zarah 1:1:11"
+    ],
+    [
+     "19ᵇ",
+     "Sukkah 19b"
+    ],
+    [
+     "55ᵇ",
+     "Eruvin 55b"
+    ],
+    [
+     "20, 1",
+     "Shemot Rabbah 20"
+    ],
+    [
+     "48ᵈ₂₁",
+     "Jerusalem Talmud Shekalim 5:1:6"
+    ],
+    [
+     "64ᵇ",
+     "Menachot 64b"
+    ],
+    [
+     "42ᵃ",
+     "Bava Metzia 42a"
+    ],
+    [
+     "13ᵇ",
+     "Sukkah 13b"
+    ],
+    [
+     "6ᵃ",
+     "Bava Batra 6a"
+    ]
+   ],
+   "abbr": {
+    "Esth r": "Esther rabba",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara",
+    "Cant r": "Canticum rabba (Hohelied)",
+    "bSukka": "Babylonischer Talmud, Traktat Sukka",
+    "bErub": "Babylonischer Talmud, Traktat Erubin",
+    "Ex r c.": "Exodus rabba (Midrasch Rabba)",
+    "jSchekal": "Jerusalemer Talmud (Jeruschalmi), Traktat Schekalim",
+    "bMenach": "Babylonischer Talmud, Traktat Menachoth",
+    "bBm": "Babylonischer Talmud, Traktat Baba mezia",
+    "bBb": "Babylonischer Talmud, Traktat Baba bathra"
+   }
+  },
+  {
+   "id": "n5369",
+   "anchor": "tsripa",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "צריפא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 28,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5369p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>צריפא</b> <i>ʒĕrīpā, n. pr.</i> eines egyptischen Götzen: Σεράπις. [??] bAz 11ᵇ צ׳ שבאשקלון, vgl. סראפים.",
+     "html": "<b>צריפא</b> <i>ʒĕrīpā, n. pr.</i> eines egyptischen Götzen: Σεράπις. <abbr class=\"gab\" data-t=\"unwahrscheinliche Identification (Löw, „Abkürzungen“)\"><span class=\"loew\">[??]</span></abbr> <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Aboda Zara\">bAz</abbr> <a class=\"dsrc\" data-sref=\"Avodah Zarah 11b\">11ᵇ</a> צ׳ שבאשקלון, <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> סראפים."
+    },
+    {
+     "id": "n5369p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "Vgl. Neubauer, Géogr. p. 69. Halévy in Revue Sémitique VI, 177 semit. <i>Sarpanit.</i>",
+     "html": "<abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> Neubauer, Géogr. p. 69. Halévy in Revue Sémitique VI, 177 semit. <i>Sarpanit.</i>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "11ᵇ",
+     "Avodah Zarah 11b"
+    ]
+   ],
+   "abbr": {
+    "[??]": "unwahrscheinliche Identification (Löw, „Abkürzungen“)",
+    "bAz": "Babylonischer Talmud, Traktat Aboda Zara",
+    "vgl.": "vergleiche",
+    "Vgl.": "vergleiche"
+   }
+  },
+  {
+   "id": "n5370",
+   "anchor": "tsthrh",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "צתרה",
+    "צתרי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 151,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n5370p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>צתרה</b>, <b>צתרי</b> <i>ʒathri,</i> auch ציתרי, <i>f.,</i> σατύριον Saturei, eine Majoranart. jSchebiith 37ᵇ₆₂, bSabb 128ᵃ. jTerum 47ᵇ₄ מי צתרי. bAz 29ᵃ ציתרי.",
+     "html": "<b>צתרה</b>, <b>צתרי</b> <i>ʒathri,</i> auch ציתרי, <i>f.,</i> σατύριον Saturei, eine Majoranart. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Schebiith\">jSchebiith</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sheviit 7:1:2\">37ᵇ₆₂</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 128a\">128ᵃ</a>. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth\">jTerum</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Terumot 10:2:6\">47ᵇ₄</a> מי צתרי. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Aboda Zara\">bAz</abbr> <a class=\"dsrc\" data-sref=\"Avodah Zarah 29a\">29ᵃ</a> ציתרי."
+    },
+    {
+     "id": "n5370p2",
+     "part": "note",
+     "by": "both",
+     "text": "[Es scheint, gegen Vollers ZDMG. L, 615, umgekehrt das lat. satureia aus dem Semitischen entlehnt zu sein; σατύριον aber, Diosc. I, 475, ist <i>eine ganz andere Pflanze,</i> die florem liliaceum und radicem bulbosum hat, von Satureia himmelweit verschieden ist und für die Orchidee <i>Aceras anthropophora</i> Br. gilt. Fraas, Synopsis 279.] Syr. ܨܬܪܐ s. J. Löw Aram. Pflanzenn. S. 325. [Gottheil List of plants 3₆; auch neusyrisch; aus dem syr. ܨܬܪܐ ¹) in’s Arab. صعتر ²) (Fraenkel 143) und armenische cotor ZDMG. XLVI, 239. Ob es mit dem assyr. zassari (Delitzsch HWB 260: Gartengewächs) identisch ist?]",
+     "html": "<span class=\"loew\">[Es scheint, gegen Vollers </span><abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\"><span class=\"loew\">ZDMG</span></abbr><span class=\"loew\">. L, 615, umgekehrt das lat. satureia aus dem Semitischen entlehnt zu sein; σατύριον aber, Diosc. I, 475, ist </span><i><span class=\"loew\">eine ganz andere Pflanze,</span></i><span class=\"loew\"> die florem liliaceum und radicem bulbosum hat, von Satureia himmelweit verschieden ist und für die Orchidee </span><i><span class=\"loew\">Aceras anthropophora</span></i><span class=\"loew\"> Br. gilt. Fraas, Synopsis 279.]</span> <abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܨܬܪܐ s. J. Löw <abbr class=\"gab\" data-t=\"aramäisch\">Aram.</abbr> Pflanzenn. S. 325. <span class=\"loew\">[Gottheil List of plants 3₆; auch neusyrisch; aus dem syr. ܨܬܪܐ ¹) in’s </span><abbr class=\"gab\" data-t=\"arabisch\"><span class=\"loew\">Arab.</span></abbr><span class=\"loew\"> صعتر ²) (</span><abbr class=\"gab\" data-t=\"Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886\"><span class=\"loew\">Fraenkel</span></abbr><span class=\"loew\"> 143) und armenische cotor </span><abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\"><span class=\"loew\">ZDMG</span></abbr><span class=\"loew\">. XLVI, 239. Ob es mit dem assyr. zassari (Delitzsch HWB 260: Gartengewächs) identisch ist?]</span>"
+    },
+    {
+     "id": "n5370p3",
+     "part": "footnote",
+     "by": "krauss",
+     "text": "¹) Pinsker Likkute Kadm. 207. 211. Bei Boissier Flora orientalis IV, 553 zatar: <i>Origanum Maru</i> L; IV, 560 zatar fârisy: <i>Thymus capitatus</i> Lk. et Hfmg. IV, 559: zaeterân <i>Thymus decussatus</i> Benth.",
+     "html": "¹) Pinsker Likkute Kadm. 207. 211. Bei Boissier Flora orientalis IV, 553 zatar: <i>Origanum Maru</i> L; IV, 560 zatar fârisy: <i>Thymus capitatus</i> Lk. et Hfmg. IV, 559: zaeterân <i>Thymus decussatus</i> Benth."
+    },
+    {
+     "id": "n5370p4",
+     "part": "footnote",
+     "by": "krauss",
+     "text": "²) Gaon Cassel 42ᵃ.",
+     "html": "²) Gaon Cassel 42ᵃ."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "37ᵇ₆₂",
+     "Jerusalem Talmud Sheviit 7:1:2"
+    ],
+    [
+     "128ᵃ",
+     "Shabbat 128a"
+    ],
+    [
+     "47ᵇ₄",
+     "Jerusalem Talmud Terumot 10:2:6"
+    ],
+    [
+     "29ᵃ",
+     "Avodah Zarah 29a"
+    ]
+   ],
+   "abbr": {
+    "jSchebiith": "Jerusalemer Talmud (Jeruschalmi), Traktat Schebiith",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "jTerum": "Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth",
+    "bAz": "Babylonischer Talmud, Traktat Aboda Zara",
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+    "Syr.": "syrisch",
+    "Aram.": "aramäisch",
+    "Arab.": "arabisch",
+    "Fraenkel": "Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886"
+   }
+  }
+ ]
+}

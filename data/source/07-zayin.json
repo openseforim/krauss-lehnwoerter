@@ -1,0 +1,4239 @@
+{
+ "letter": "07-zayin",
+ "source": "Itkin, Samuel Krauss – digital edition (CC BY 4.0)",
+ "entries": [
+  {
+   "id": "n2761",
+   "anchor": "letter-zayin",
+   "kind": "letter",
+   "sign": "",
+   "heads": [
+    "ז"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 23,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2761p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>ז</b> Zajin, gewöhnlich für ζ (§ 7), mitunter auch für σ (§ 16D), weshalb es auch mit ס u. צ wechselt (§ 16).",
+     "html": "<b>ז</b> Zajin, gewöhnlich für ζ (§ 7), mitunter auch für σ (§ 16D), weshalb es auch mit ס u. צ wechselt (§ 16)."
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2762",
+   "anchor": "zatut",
+   "kind": "entry",
+   "sign": "*",
+   "heads": [
+    "זאטוט"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 247,
+   "loew": true,
+   "addendum": "loew",
+   "paras": [
+    {
+     "id": "n2762p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>*זאטוט</b>, in bMeg 9ᵃ זאטוטי בני ישראל (als Leseart der LXX angeführt), Tanch שמות 22, Sopherim I, 8 u. Jalk Gen § 3 (זטוטי), ferner in Sifre Dt § 356 ספר זעטוטים, jTaan 68ᵈ₄₇ זעטוטי, Aboth di R.N.V. I c. 46, Sopherim VI, 4, Jalk Dt § 963 (Elia Levita u. [nach ihm] Mussaf. citiren זעטוט auch aus Trg j Exod XXIV, 11) — scheint aus נאטוט corrumpirt zu sein: νεώτατοι (<i>pl.</i>) Jünglinge.",
+     "html": "<b>*זאטוט</b>, in <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Megilla\">bMeg</abbr> <a class=\"dsrc\" data-sref=\"Megillah 9a\">9ᵃ</a> זאטוטי בני ישראל (als Leseart der <abbr class=\"gab\" data-t=\"Septuaginta\">LXX</abbr> angeführt), <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> שמות 22, Sopherim I, 8 u. <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 3\">Gen § 3</a> (זטוטי), ferner in <a class=\"dsrc\" data-sref=\"Sifrei Devarim 356\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Dt § 356</a> ספר זעטוטים, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Taanith\">jTaan</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Taanit 4:5:7\">68ᵈ₄₇</a> זעטוטי, <abbr class=\"gab\" data-t=\"Traktat Aboth\">Aboth</abbr> di R.N.V. I c. 46, Sopherim VI, 4, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 963\">Dt § 963</a> (Elia Levita u. <span class=\"loew\">[nach ihm]</span> Mussaf. citiren זעטוט auch aus <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> <abbr class=\"gab\" data-t=\"das Buch Exodus (mit „r“: Exodus rabba)\">Exod</abbr> <a class=\"dsrc\" data-sref=\"Exodus 24:11\">XXIV, 11</a>) — scheint aus נאטוט corrumpirt zu sein: νεώτατοι (<i>pl.</i>) Jünglinge."
+    },
+    {
+     "id": "n2762p2",
+     "part": "note",
+     "by": "both",
+     "text": "L. Trg. Wb. I, 226ᵇ u. Nhbr. Wb. I, 507ᵇ giebt ζητητής, vgl. ZDMG. XIV, 276; Perles, Beiträge etc. p. 5 leitet das W. aus dem Zend ab; νεώτατοι giebt K. in Aruch III, 283ᵇ u. REJ. XXII, 210; vgl. S. Krauss in der Steinschneiderschen Festschrift S. 157. [זאטוטי nach den älteren Quellen LA des hebr. Textes, nicht, wie b. irrig hat, der LXX, giebt nicht ein griechisches Wort wieder. In der mündlichen tannaitischen Tradition konnte <i>n</i> und <i>z</i> nicht verwechselt werden, νεώτατοι ist darum unbedingt abzuweisen. Das Textwort נערי war in einem natürlich mündlichen Targum durch זאטוטי <i>Kinder</i> wiedergegeben worden und das dem Schreiber bekannte Targumwort floss ihm statt des Textwortes aus der Feder. ז׳ aber gehört, wie schon Bxt vermutete, zu זוטא, ܙܘܛܐ und BB 1329 bietet ܙܥܛܘܛܐ puerulus (vgl. ܙܘܛܘܛܐ = ܙܥܛܘܛܐ), was זאטוט als aramäisch erweist und alle Combinationen mit griechischen Wörtern ausschliesst. Die alte jTargumlesart aber hat uns E. Levita erhalten.]",
+     "html": "L. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr>. <abbr class=\"gab\" data-t=\"Wörterbuch\">Wb.</abbr> I, 226ᵇ u. Nhbr. <abbr class=\"gab\" data-t=\"Wörterbuch\">Wb.</abbr> I, 507ᵇ giebt ζητητής, <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\">ZDMG</abbr>. XIV, 276; <abbr class=\"gab\" data-t=\"Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde\">Perles</abbr>, Beiträge etc. p. 5 leitet das W. aus dem Zend ab; νεώτατοι giebt K. in <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr> III, 283ᵇ u. <abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\">REJ</abbr>. XXII, 210; <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> S. Krauss in der Steinschneiderschen Festschrift S. 157. <span class=\"loew\">[זאטוטי nach den älteren Quellen LA des hebr. Textes, nicht, wie b. irrig hat, der </span><abbr class=\"gab\" data-t=\"Septuaginta\"><span class=\"loew\">LXX</span></abbr><span class=\"loew\">, giebt nicht ein griechisches Wort wieder. In der mündlichen tannaitischen Tradition konnte </span><i><span class=\"loew\">n</span></i><span class=\"loew\"> und </span><i><span class=\"loew\">z</span></i><span class=\"loew\"> nicht verwechselt werden, νεώτατοι ist darum unbedingt abzuweisen. Das Textwort נערי war in einem natürlich mündlichen Targum durch זאטוטי </span><i><span class=\"loew\">Kinder</span></i><span class=\"loew\"> wiedergegeben worden und das dem Schreiber bekannte Targumwort floss ihm statt des Textwortes aus der Feder. ז׳ aber gehört, wie schon </span><abbr class=\"gab\" data-t=\"Buxtorf, Lexicon Chald. Talmud. et Rabbin., Basel 1639, auch ed. Fischer, Leipzig 1875\"><span class=\"loew\">Bxt</span></abbr><span class=\"loew\"> vermutete, zu זוטא, ܙܘܛܐ und </span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 1329 bietet ܙܥܛܘܛܐ puerulus (</span><abbr class=\"gab\" data-t=\"vergleiche\"><span class=\"loew\">vgl.</span></abbr><span class=\"loew\"> ܙܘܛܘܛܐ = ܙܥܛܘܛܐ), was זאטוט als aramäisch erweist und alle Combinationen mit griechischen Wörtern ausschliesst. Die alte jTargumlesart aber hat uns E. Levita erhalten.]</span>"
+    },
+    {
+     "id": "n2762p3",
+     "part": "addendum",
+     "by": "loew",
+     "text": "<b>Nachtrag:</b> [In Sopher. I liest auch MV 688₁₇ so. Mit ע aber 696₄ (Sopher. VI), Eschkol II, 61.]",
+     "html": "<b>Nachtrag:</b> <span class=\"loew\">[In </span><abbr class=\"gab\" data-t=\"Traktat Sopherim\"><span class=\"loew\">Sopher</span></abbr><span class=\"loew\">. I liest auch </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 688₁₇ so. Mit ע aber 696₄ (</span><abbr class=\"gab\" data-t=\"Traktat Sopherim\"><span class=\"loew\">Sopher</span></abbr><span class=\"loew\">. VI), Eschkol II, 61.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "9ᵃ",
+     "Megillah 9a"
+    ],
+    [
+     "Gen § 3",
+     "Yalkut Shimoni on Torah 3"
+    ],
+    [
+     "Sifre Dt § 356",
+     "Sifrei Devarim 356"
+    ],
+    [
+     "68ᵈ₄₇",
+     "Jerusalem Talmud Taanit 4:5:7"
+    ],
+    [
+     "Dt § 963",
+     "Yalkut Shimoni on Torah 963"
+    ],
+    [
+     "XXIV, 11",
+     "Exodus 24:11"
+    ]
+   ],
+   "abbr": {
+    "bMeg": "Babylonischer Talmud, Traktat Megilla",
+    "LXX": "Septuaginta",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "jTaan": "Jerusalemer Talmud (Jeruschalmi), Traktat Taanith",
+    "Aboth": "Traktat Aboth",
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)",
+    "Exod": "das Buch Exodus (mit „r“: Exodus rabba)",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Wb.": "Wörterbuch",
+    "vgl.": "vergleiche",
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+    "Perles": "Perles, Beiträge zur rabbinischen Sprach- und Alterthumskunde; Etymologische Studien, Breslau 1871; Miscellen zur rabbinischen Sagenkunde",
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "REJ": "Revue des Études Juives, Paris",
+    "Bxt": "Buxtorf, Lexicon Chald. Talmud. et Rabbin., Basel 1639, auch ed. Fischer, Leipzig 1875",
+    "BB": "Bar Bahlul, ed. Duval (syrisches Wörterbuch)",
+    "Sopher": "Traktat Sopherim",
+    "MV": "Machzor Vitry, Berlin 1893–1896"
+   }
+  },
+  {
+   "id": "n2763",
+   "anchor": "zbl",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זבל"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 134,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2763p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זבל</b>, nebst dem daraus gebildeten Nomen זבוֹל (זיבוֹל), scheint aus σύμβολον gebildet zu sein u. bedeutet ein Fest begehen, opfern; speciell das Nilusfest in Aegypten. Cant r zu I, 1 יום נבוֹל וזבוֹל היה יום טיאטרון היה, der Nilustag (Νειλῷα), Festtag, Theatertag; nach einer anderen Ansicht ib. יום טיאטרוֹן של נילוֹס; Gen r c. 87, 9 die erste Ansicht יום נבוֹל של נילוֹס היה, Pesikta r c. 6 p. 23ᵃ יום זבוֹל נילוֹס, Jalk Gen § 146 גידוֹל, Tanch וישב 9 זבוחו, bSota 36ᵇ nur חגם; vgl. bAz 18ᵇ שמזבלין שם זיבוֹל לע״ז (TAz II, 5 שמזבחין, ältere Agg. שמזבלין), jBerach 13ᵇ₇₀ שמזבלין.",
+     "html": "<b>זבל</b>, nebst dem daraus gebildeten Nomen זבוֹל (זיבוֹל), scheint aus σύμβολον gebildet zu sein u. bedeutet ein Fest begehen, opfern; speciell das Nilusfest in Aegypten. <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu I, 1 יום נבוֹל וזבוֹל היה יום טיאטרון היה, der Nilustag (Νειλῷα), Festtag, Theatertag; nach einer anderen Ansicht <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> יום טיאטרוֹן של נילוֹס; <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 87\">87, 9</a> die erste Ansicht יום נבוֹל של נילוֹס היה, <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 6 p. 23ᵃ יום זבוֹל נילוֹס, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 146\">Gen § 146</a> גידוֹל, <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> וישב 9 זבוחו, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sota\">bSota</abbr> <a class=\"dsrc\" data-sref=\"Sotah 36b\">36ᵇ</a> nur חגם; <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Aboda Zara\">bAz</abbr> <a class=\"dsrc\" data-sref=\"Avodah Zarah 18b\">18ᵇ</a> שמזבלין שם זיבוֹל לע״ז (<abbr class=\"gab\" data-t=\"Tosefta, Traktat Aboda Zara\">TAz</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Avodah Zarah 2\">II, 5</a> שמזבחין, ältere <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> שמזבלין), <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth\">jBerach</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Berakhot 9:1:19\">13ᵇ₇₀</a> שמזבלין."
+    },
+    {
+     "id": "n2763p2",
+     "part": "note",
+     "by": "both",
+     "text": "Sachs II, 101; doch ist die Sache sehr bedenklich, [höchst unwahrscheinlich]. Andere Erklärungen findet man in Forschungen (Ben Chan. 1867) p. 179, Hechaluz X, 57, bei Straschun in מתתיה p. 61.",
+     "html": "<abbr class=\"gab\" data-t=\"Sachs, M., Beiträge zur Sprach- und Alterthumsforschung, Berlin 1852, 1854\">Sachs</abbr> II, 101; doch ist die Sache sehr bedenklich, <span class=\"loew\">[höchst unwahrscheinlich]</span>. Andere Erklärungen findet man in Forschungen (Ben <abbr class=\"gab\" data-t=\"Chananel, Commentar zum babylonischen Talmud, ed. Wilna (Romm)\">Chan.</abbr> 1867) p. 179, Hechaluz X, 57, bei Straschun in מתתיה p. 61."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "87, 9",
+     "Bereshit Rabbah 87"
+    ],
+    [
+     "Gen § 146",
+     "Yalkut Shimoni on Torah 146"
+    ],
+    [
+     "36ᵇ",
+     "Sotah 36b"
+    ],
+    [
+     "18ᵇ",
+     "Avodah Zarah 18b"
+    ],
+    [
+     "II, 5",
+     "Tosefta Avodah Zarah 2"
+    ],
+    [
+     "13ᵇ₇₀",
+     "Jerusalem Talmud Berakhot 9:1:19"
+    ]
+   ],
+   "abbr": {
+    "Cant r": "Canticum rabba (Hohelied)",
+    "ib.": "ibidem (ebenda)",
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "bSota": "Babylonischer Talmud, Traktat Sota",
+    "vgl.": "vergleiche",
+    "bAz": "Babylonischer Talmud, Traktat Aboda Zara",
+    "TAz": "Tosefta, Traktat Aboda Zara",
+    "Agg.": "Ausgaben",
+    "jBerach": "Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth",
+    "Sachs": "Sachs, M., Beiträge zur Sprach- und Alterthumsforschung, Berlin 1852, 1854",
+    "Chan.": "Chananel, Commentar zum babylonischen Talmud, ed. Wilna (Romm)"
+   }
+  },
+  {
+   "id": "n2764",
+   "anchor": "zg",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זג",
+    "זגא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2764p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זג, זגא</b> s. זוג.",
+     "html": "<b>זג, זגא</b> s. <a class=\"dref\" data-q=\"זוג\">זוג</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוג",
+     "hom": [],
+     "to": [
+      "n2767"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2765",
+   "anchor": "zgdum",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זגדום",
+    "זגדן",
+    "זגדום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2765p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זגדום, זגדן, זגדום</b> s זוגדם.",
+     "html": "<b>זגדום, זגדן, זגדום</b> s זוגדם."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוגדם",
+     "hom": [],
+     "to": [
+      "n2770"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2766",
+   "anchor": "zgdiia",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זגדייא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2766p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זגדייא</b> s. זוגדם.",
+     "html": "<b>זגדייא</b> s. <a class=\"dref\" data-q=\"זוגדם\">זוגדם</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוגדם",
+     "hom": [],
+     "to": [
+      "n2770"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2767",
+   "anchor": "zug",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוג"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 666,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2767p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוג</b> <i>zūg</i>², <i>m.</i>, <i>pl.</i> זוגות, aram. זוגא, <i>pl.</i> זוגין, ζυγόν, ζυγά 1) = <i>jugum</i> Joch, Gespann, Trg II Reg V, 17 ז׳ כודנוון, ib. IX, 25, Trg II Sam XVI, 1 וזוגא חמרין, Trg j Lev XV, 9 זוגא ומרכבא; Trg I Reg XX, 20; Trg II Sam VI, 13 שתא זוגין (David Kimchi liest דרגין); daher בר זוגא = <i>socius</i> der Gefährte: Trg ψ LXVIII, 7, j Gen I, 21; בן ז׳ Gen r c. 32, 6, בן זוגות ib. c. 7, 5; בת זוגא = <i>socia</i> die Gefährtin: Trg j II Gen II, 18, 20 (Agg. בר זוג); auch זוג (זוגא) allein = Genosse: Trg II Esth VII, 10; jGen I, 27 דכר וזוגא; bSota 2ᵃ זוג ראשון, זוג שני, bGitt 90ᵇ; bKethub 63ᵃ זוגתך (Grundf. זוגה f.). Demgemäss geschlechtliche Paarung oder Ehe זווג (s. d. W.), mit dem Verb זווג (s d. W.). — 2) Paar a) von leblosen Dingen: MErub X, 1, TErub XI, 14, bE. 95ᵃ; Gen r c. 7, 4; ib. c. 11, 9 בן זוג (entsprechendes Paar); MSabb XII, 3 בי זוגי, TS. XI, 6; TKilaim I, 1 כל הזוגות; TPesach IV, 3 זוגות, bP. 64ᵇ זוגי כליות; ib. 110ᵃ; Dt r c. 2, 31 mehrerem. זוגות; Midr ψ VII, 11 זוג, ib. בר זוג, ib. זוגי. TNegaim IV, 1. Darum Instrumente aus zwei gleichen Theilen: MKelim XIII, 1 ז׳ של ספרים, TBm X, 11, bBm 116ᵃ (Ar. hat זווא, s. unten), bSchebuoth 46ᵇ; bAz 75ᵇ, (Agg. זוזא, Ar. זווא), bErub 97ᵃ זווי זווי <i>pl.</i> (s. Dikd. Soph.); ib. 37ᵃ זווי (Ms. M., Agg. זוזי). TSabb IX, 11, TNazir IV, 3, MNegaim IV, 4, MNidda VI, 12, bSabb 9ᵇ; Schuhe: Thr r zu I, 1 זוגא; Trg Jud XVII, 10 von Kleidern זוג לבושין; Gen r c. 92, 6 זוגוי, Jalk Gen § 150 crmp. זגוהי. bSabb 129ᵇ בזוגי (Tosaf. zu Erub 56ᵃ, Agg. בזווי, Ms. M. בזוזיה) gleiche Zahl von Stunden. jAz 39ᶜ₅₆ בזווי אחרי (von Kleidern); vgl. noch bSabb 19ᵇ כרכי דזווי (Ms. Oxf. דזוגי, Raschi Var. דזיוי), ib. 156ᵇ. In diesem Sinne auch סוג geschrieben (s. d. W.). Häufig משום זוגות (z. B. bPesach 110ᵃ), d. i. gewisse <i>Paare</i> bringen Unheil oder bringen es nicht. b) von lebenden Dingen, u. z. von Thieren: MJoma VI, 1, jJ. 43ᶜ₇, jChag 78ᵃ₁₁ זוגיה, TMenach V, 1; von Menschen: MRh II, 6, jRh 58ᵇ₄₈, bRh 22ᵇ זוג אחר, ib. כל הזוגות; Num r c. 4, 21 זוג אחד של בני אדם, jTaan 69ᵃ₅₇ שמונים זוגים (die <i>m.</i> Pluralbildung hierim Unterschiede von folg. זוגות), jSota 17ᵃ₅₀ בן זוג, bGitt 90ᵇ; besonders ein Gelehrtenpaar: TSanh IX, 1 זוגות זוגות, bBeza 17ᵃ כאותו זוג, bNedar 76ᵇ, bTaan 21ᵇ, 23ᵃ u. bSanh 43ᵃ זוגא דרבנן (Agg. auch זווא, crmp. זוזא); bMeg 7ᵃ; bSukka 4ᵇ; bSabb 54ᵇ זוגא (Ar. זווא); bBerach 22ᵇ; bKethub 71ᵃ <i>pl.</i> זוגי (Ar. זווי). bPesach 111ᵃ זווי (Paare), Agg. crmp. ודאי. bSanh 12ᵃ זוג בא מרקת, jMk 82ᵃ₂₆ זוג, ib. Z. 27 שני זוגות; ferner ist זוגות Benennung der beiden Häupter des Synedrion: bNazir 56ᵇ, MPea II, 6, jMaas sch 56ᵈ₄₃, jSota 24ᵃ₂₈, TChag I, 8. In bNidda 21ᵇ statt זוגא der Agg. liest Ar. זווא, in bJoma 85ᵇ hat Ms. M. זוגא, ebenfalls richtig; bMk 28ᵃ u. bKethub 71ᵃ. bMeg 16ᵃ zweim. זווא (nach Ms. M.) Scheere. — בר זוג zu einem Verb zusammengesetzt: verbinden, copuliren: Trg j I Dt XXXII, 4 מכרזג l. מברזג (j II זווג), ib. XXXIV, 6 (Var. למזווגא). j II Gen. II, 18 מכרזגא. S. auch דיזוגי.",
+     "html": "<b>זוג</b> <i>zūg</i>², <i>m.</i>, <i>pl.</i> זוגות, aram. זוגא, <i>pl.</i> זוגין, ζυγόν, ζυγά 1) = <i>jugum</i> Joch, Gespann, <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> II Reg <a class=\"dsrc\" data-sref=\"II Kings 5:17\">V, 17</a> ז׳ כודנוון, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> IX, 25, <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> II Sam <a class=\"dsrc\" data-sref=\"II Samuel 16:1\">XVI, 1</a> וזוגא חמרין, <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> Lev <a class=\"dsrc\" data-sref=\"Leviticus 15:9\">XV, 9</a> זוגא ומרכבא; <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> I Reg <a class=\"dsrc\" data-sref=\"I Kings 20:20\">XX, 20</a>; <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> II Sam <a class=\"dsrc\" data-sref=\"II Samuel 6:13\">VI, 13</a> שתא זוגין (David Kimchi liest דרגין); daher בר זוגא = <i>socius</i> der Gefährte: <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> <a class=\"dsrc\" data-sref=\"Psalms 68:7\">LXVIII, 7</a>, j Gen <a class=\"dsrc\" data-sref=\"Genesis 1:21\">I, 21</a>; בן ז׳ <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 32\">32, 6</a>, בן זוגות <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> c. 7, 5; בת זוגא = <i>socia</i> die Gefährtin: <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> II Gen <a class=\"dsrc\" data-sref=\"Genesis 2:18\">II, 18</a>, <a class=\"dsrc\" data-sref=\"Genesis 2:20\">20</a> (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> בר זוג); auch זוג (זוגא) allein = Genosse: <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> II Esth <a class=\"dsrc\" data-sref=\"Esther 7:10\">VII, 10</a>; jGen I, 27 דכר וזוגא; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sota\">bSota</abbr> <a class=\"dsrc\" data-sref=\"Sotah 2a\">2ᵃ</a> זוג ראשון, זוג שני, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Gittin\">bGitt</abbr> <a class=\"dsrc\" data-sref=\"Gittin 90b\">90ᵇ</a>; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Kethuboth\">bKethub</abbr> <a class=\"dsrc\" data-sref=\"Ketubot 63a\">63ᵃ</a> זוגתך (Grundf. זוגה f.). Demgemäss geschlechtliche Paarung oder Ehe זווג (s. d. W.), mit dem Verb זווג (s d. W.). — 2) Paar a) von leblosen Dingen: <abbr class=\"gab\" data-t=\"Mischna, Traktat Erubin\">MErub</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Eruvin 10:1\">X, 1</a>, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Erubin\">TErub</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Eruvin 11\">XI, 14</a>, bE. 95ᵃ; <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 7\">7, 4</a>; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> c. 11, 9 בן זוג (entsprechendes Paar); <abbr class=\"gab\" data-t=\"Mischna, Traktat Sabbath (Schabbat)\">MSabb</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Shabbat 12:3\">XII, 3</a> בי זוגי, TS. XI, 6; <abbr class=\"gab\" data-t=\"Tosefta, Traktat Kilajim\">TKilaim</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Kilayim 1\">I, 1</a> כל הזוגות; <abbr class=\"gab\" data-t=\"Tosefta, Traktat Pesachim\">TPesach</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Pesachim 4\">IV, 3</a> זוגות, bP. 64ᵇ זוגי כליות; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 110ᵃ; <abbr class=\"gab\" data-t=\"Deuteronomium rabba (Midrasch Rabba)\">Dt r c.</abbr> <a class=\"dsrc\" data-sref=\"Devarim Rabbah 2\">2, 31</a> mehrerem. זוגות; <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 7\">VII, 11</a> זוג, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> בר זוג, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> זוגי. <abbr class=\"gab\" data-t=\"Tosefta, Traktat Negaim\">TNegaim</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Negaim 4\">IV, 1</a>. Darum Instrumente aus zwei gleichen Theilen: <abbr class=\"gab\" data-t=\"Mischna, Traktat Kelim\">MKelim</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Kelim 13:1\">XIII, 1</a> ז׳ של ספרים, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Baba mezia\">TBm</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Bava Metzia 10\">X, 11</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba mezia\">bBm</abbr> <a class=\"dsrc\" data-sref=\"Bava Metzia 116a\">116ᵃ</a> (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. hat זווא, s. unten), <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Schebuoth\">bSchebuoth</abbr> <a class=\"dsrc\" data-sref=\"Shevuot 46b\">46ᵇ</a>; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Aboda Zara\">bAz</abbr> <a class=\"dsrc\" data-sref=\"Avodah Zarah 75b\">75ᵇ</a>, (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> זוזא, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. זווא), <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Erubin\">bErub</abbr> <a class=\"dsrc\" data-sref=\"Eruvin 97a\">97ᵃ</a> זווי זווי <i>pl.</i> (s. Dikd. <abbr class=\"gab\" data-t=\"Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888\">Soph</abbr>.); <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 37ᵃ זווי (<abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\">Ms. M.</abbr>, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> זוזי). <abbr class=\"gab\" data-t=\"Tosefta, Traktat Sabbath (Schabbat)\">TSabb</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Shabbat 9\">IX, 11</a>, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Nazir\">TNazir</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Nazir 4\">IV, 3</a>, <abbr class=\"gab\" data-t=\"Mischna, Traktat Negaim\">MNegaim</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Negaim 4:4\">IV, 4</a>, <abbr class=\"gab\" data-t=\"Mischna, Traktat Nidda\">MNidda</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Niddah 6:12\">VI, 12</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 9b\">9ᵇ</a>; Schuhe: <abbr class=\"gab\" data-t=\"Threni rabba (Klagelieder)\">Thr r</abbr> zu I, 1 זוגא; <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Jud XVII, 10 von Kleidern זוג לבושין; <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 92\">92, 6</a> זוגוי, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 150\">Gen § 150</a> crmp. זגוהי. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 129b\">129ᵇ</a> בזוגי (Tosaf. zu <abbr class=\"gab\" data-t=\"Traktat Erubin\">Erub</abbr> 56ᵃ, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> בזווי, <abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\">Ms. M.</abbr> בזוזיה) gleiche Zahl von Stunden. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 1:1:11\">39ᶜ₅₆</a> בזווי אחרי (von Kleidern); <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> noch <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 19b\">19ᵇ</a> כרכי דזווי (<abbr class=\"gab\" data-t=\"Handschrift (Manuskript)\">Ms.</abbr> Oxf. דזוגי, Raschi <abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> דזיוי), <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 156ᵇ. In diesem Sinne auch סוג geschrieben (s. d. W.). Häufig משום זוגות (z. B. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Pesachim\">bPesach</abbr> <a class=\"dsrc\" data-sref=\"Pesachim 110a\">110ᵃ</a>), d. i. gewisse <i>Paare</i> bringen Unheil oder bringen es nicht. b) von lebenden Dingen, u. z. von Thieren: <abbr class=\"gab\" data-t=\"Mischna, Traktat Joma\">MJoma</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Yoma 6:1\">VI, 1</a>, jJ. 43ᶜ₇, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Chagiga\">jChag</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Chagigah 2:2:6\">78ᵃ₁₁</a> זוגיה, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Menachoth\">TMenach</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Menachot 5\">V, 1</a>; von Menschen: <abbr class=\"gab\" data-t=\"Mischna, Traktat Rosch haschana\">MRh</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Rosh Hashanah 2:6\">II, 6</a>, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Rosch haschana\">jRh</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Rosh Hashanah 2:5:2\">58ᵇ₄₈</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Rosch haschana\">bRh</abbr> <a class=\"dsrc\" data-sref=\"Rosh Hashanah 22b\">22ᵇ</a> זוג אחר, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> כל הזוגות; <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 4\">4, 21</a> זוג אחד של בני אדם, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Taanith\">jTaan</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Taanit 4:5:13\">69ᵃ₅₇</a> שמונים זוגים (die <i>m.</i> Pluralbildung hierim Unterschiede von folg. זוגות), <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sota\">jSota</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sotah 1:4:5\">17ᵃ₅₀</a> בן זוג, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Gittin\">bGitt</abbr> <a class=\"dsrc\" data-sref=\"Gittin 90b\">90ᵇ</a>; besonders ein Gelehrtenpaar: <abbr class=\"gab\" data-t=\"Tosefta, Traktat Sanhedrin\">TSanh</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Sanhedrin 9\">IX, 1</a> זוגות זוגות, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Beza\">bBeza</abbr> <a class=\"dsrc\" data-sref=\"Beitzah 17a\">17ᵃ</a> כאותו זוג, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nedarim\">bNedar</abbr> <a class=\"dsrc\" data-sref=\"Nedarim 76b\">76ᵇ</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Taanith\">bTaan</abbr> <a class=\"dsrc\" data-sref=\"Taanit 21b\">21ᵇ</a>, 23ᵃ u. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sanhedrin\">bSanh</abbr> <a class=\"dsrc\" data-sref=\"Sanhedrin 43a\">43ᵃ</a> זוגא דרבנן (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> auch זווא, crmp. זוזא); <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Megilla\">bMeg</abbr> <a class=\"dsrc\" data-sref=\"Megillah 7a\">7ᵃ</a>; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sukka\">bSukka</abbr> <a class=\"dsrc\" data-sref=\"Sukkah 4b\">4ᵇ</a>; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 54b\">54ᵇ</a> זוגא (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. זווא); <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Berachoth\">bBerach</abbr> <a class=\"dsrc\" data-sref=\"Berakhot 22b\">22ᵇ</a>; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Kethuboth\">bKethub</abbr> <a class=\"dsrc\" data-sref=\"Ketubot 71a\">71ᵃ</a> <i>pl.</i> זוגי (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. זווי). <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Pesachim\">bPesach</abbr> <a class=\"dsrc\" data-sref=\"Pesachim 111a\">111ᵃ</a> זווי (Paare), <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> crmp. ודאי. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sanhedrin\">bSanh</abbr> <a class=\"dsrc\" data-sref=\"Sanhedrin 12a\">12ᵃ</a> זוג בא מרקת, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Moed katan\">jMk</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Moed Katan 3:1:14\">82ᵃ₂₆</a> זוג, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> Z. 27 שני זוגות; ferner ist זוגות Benennung der beiden Häupter des Synedrion: <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nazir\">bNazir</abbr> <a class=\"dsrc\" data-sref=\"Nazir 56b\">56ᵇ</a>, <abbr class=\"gab\" data-t=\"Mischna, Traktat Pea\">MPea</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Peah 2:6\">II, 6</a>, jMaas sch 56ᵈ₄₃, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sota\">jSota</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sotah 9:6:3\">24ᵃ₂₈</a>, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Chagiga\">TChag</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Chagigah 1\">I, 8</a>. In <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nidda\">bNidda</abbr> <a class=\"dsrc\" data-sref=\"Niddah 21b\">21ᵇ</a> statt זוגא der <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> liest <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. זווא, in <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Joma\">bJoma</abbr> <a class=\"dsrc\" data-sref=\"Yoma 85b\">85ᵇ</a> hat <abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\">Ms. M.</abbr> זוגא, ebenfalls richtig; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Moed katan\">bMk</abbr> <a class=\"dsrc\" data-sref=\"Moed Katan 28a\">28ᵃ</a> u. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Kethuboth\">bKethub</abbr> <a class=\"dsrc\" data-sref=\"Ketubot 71a\">71ᵃ</a>. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Megilla\">bMeg</abbr> <a class=\"dsrc\" data-sref=\"Megillah 16a\">16ᵃ</a> zweim. זווא (nach <abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\">Ms. M.</abbr>) Scheere. — בר זוג zu einem Verb zusammengesetzt: verbinden, copuliren: <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> I Dt <a class=\"dsrc\" data-sref=\"Deuteronomy 32:4\">XXXII, 4</a> מכרזג l. מברזג (j II זווג), <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> XXXIV, 6 (<abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> למזווגא). j II Gen. <a class=\"dsrc\" data-sref=\"Genesis 2:18\">II, 18</a> מכרזגא. S. auch דיזוגי."
+    },
+    {
+     "id": "n2767p2",
+     "part": "note",
+     "by": "both",
+     "text": "Syr. ܙܘܓܐ, arab. زَوْج [ZDMG. LI, 298 vulg. جوز] Fraenkel S. 106 f., wo auch von סואים bei Hai zu MKelim XVI, 3 (sonst סוגין) die Rede ist, unter Hinweis auf arab. زَوّ. Hieher gehört obige Stelle aus bNidda 21ᵇ (bMk 28ᵃ) u. זאוא = Gattin bei Nöldeke, Mand. Gramm. p. 41; vgl. auch Landau s. v. זווא u. N. Brüll, Jahrb. I, 81 Anm. 26. Armen. <i>zoig-kʿ</i> mit mehreren Derivaten, darunter auch ein Verb, bei H. p. 302 No. 23. Vgl. ζυγά LXX Lev XIX, 36.",
+     "html": "<abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܙܘܓܐ, arab. زَوْج <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\"><span class=\"loew\">ZDMG</span></abbr><span class=\"loew\">. LI, 298 vulg. جوز]</span> <abbr class=\"gab\" data-t=\"Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886\">Fraenkel</abbr> S. 106 f., wo auch von סואים bei Hai zu <abbr class=\"gab\" data-t=\"Mischna, Traktat Kelim\">MKelim</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Kelim 16:3\">XVI, 3</a> (sonst סוגין) die Rede ist, unter Hinweis auf arab. زَوّ. Hieher gehört obige Stelle aus <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nidda\">bNidda</abbr> <a class=\"dsrc\" data-sref=\"Niddah 21b\">21ᵇ</a> (<abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Moed katan\">bMk</abbr> <a class=\"dsrc\" data-sref=\"Moed Katan 28a\">28ᵃ</a>) u. זאוא = Gattin bei Nöldeke, Mand. Gramm. p. 41; <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> auch <abbr class=\"gab\" data-t=\"Landau, M. J., Rabbinisch-aramäisch-deutsches Wörterbuch, Prag 1824\">Landau</abbr> s. v. זווא u. N. Brüll, <abbr class=\"gab\" data-t=\"Jahrbuch\">Jahrb.</abbr> I, 81 <abbr class=\"gab\" data-t=\"Anmerkung\">Anm.</abbr> 26. <abbr class=\"gab\" data-t=\"armenisch\">Armen.</abbr> <i>zoig-kʿ</i> mit mehreren Derivaten, darunter auch ein Verb, bei H. p. 302 No. 23. <abbr class=\"gab\" data-t=\"vergleiche\">Vgl.</abbr> ζυγά <abbr class=\"gab\" data-t=\"Septuaginta\">LXX</abbr> Lev <a class=\"dsrc\" data-sref=\"Leviticus 19:36\">XIX, 36</a>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "V, 17",
+     "II Kings 5:17"
+    ],
+    [
+     "XVI, 1",
+     "II Samuel 16:1"
+    ],
+    [
+     "XV, 9",
+     "Leviticus 15:9"
+    ],
+    [
+     "XX, 20",
+     "I Kings 20:20"
+    ],
+    [
+     "VI, 13",
+     "II Samuel 6:13"
+    ],
+    [
+     "LXVIII, 7",
+     "Psalms 68:7"
+    ],
+    [
+     "I, 21",
+     "Genesis 1:21"
+    ],
+    [
+     "32, 6",
+     "Bereshit Rabbah 32"
+    ],
+    [
+     "II, 18",
+     "Genesis 2:18"
+    ],
+    [
+     "20",
+     "Genesis 2:20"
+    ],
+    [
+     "VII, 10",
+     "Esther 7:10"
+    ],
+    [
+     "2ᵃ",
+     "Sotah 2a"
+    ],
+    [
+     "90ᵇ",
+     "Gittin 90b"
+    ],
+    [
+     "63ᵃ",
+     "Ketubot 63a"
+    ],
+    [
+     "X, 1",
+     "Mishnah Eruvin 10:1"
+    ],
+    [
+     "XI, 14",
+     "Tosefta Eruvin 11"
+    ],
+    [
+     "7, 4",
+     "Bereshit Rabbah 7"
+    ],
+    [
+     "XII, 3",
+     "Mishnah Shabbat 12:3"
+    ],
+    [
+     "I, 1",
+     "Tosefta Kilayim 1"
+    ],
+    [
+     "IV, 3",
+     "Tosefta Pesachim 4"
+    ],
+    [
+     "2, 31",
+     "Devarim Rabbah 2"
+    ],
+    [
+     "VII, 11",
+     "Midrash Tehillim 7"
+    ],
+    [
+     "IV, 1",
+     "Tosefta Negaim 4"
+    ],
+    [
+     "XIII, 1",
+     "Mishnah Kelim 13:1"
+    ],
+    [
+     "X, 11",
+     "Tosefta Bava Metzia 10"
+    ],
+    [
+     "116ᵃ",
+     "Bava Metzia 116a"
+    ],
+    [
+     "46ᵇ",
+     "Shevuot 46b"
+    ],
+    [
+     "75ᵇ",
+     "Avodah Zarah 75b"
+    ],
+    [
+     "97ᵃ",
+     "Eruvin 97a"
+    ],
+    [
+     "IX, 11",
+     "Tosefta Shabbat 9"
+    ],
+    [
+     "IV, 3",
+     "Tosefta Nazir 4"
+    ],
+    [
+     "IV, 4",
+     "Mishnah Negaim 4:4"
+    ],
+    [
+     "VI, 12",
+     "Mishnah Niddah 6:12"
+    ],
+    [
+     "9ᵇ",
+     "Shabbat 9b"
+    ],
+    [
+     "92, 6",
+     "Bereshit Rabbah 92"
+    ],
+    [
+     "Gen § 150",
+     "Yalkut Shimoni on Torah 150"
+    ],
+    [
+     "129ᵇ",
+     "Shabbat 129b"
+    ],
+    [
+     "39ᶜ₅₆",
+     "Jerusalem Talmud Avodah Zarah 1:1:11"
+    ],
+    [
+     "19ᵇ",
+     "Shabbat 19b"
+    ],
+    [
+     "110ᵃ",
+     "Pesachim 110a"
+    ],
+    [
+     "VI, 1",
+     "Mishnah Yoma 6:1"
+    ],
+    [
+     "78ᵃ₁₁",
+     "Jerusalem Talmud Chagigah 2:2:6"
+    ],
+    [
+     "V, 1",
+     "Tosefta Menachot 5"
+    ],
+    [
+     "II, 6",
+     "Mishnah Rosh Hashanah 2:6"
+    ],
+    [
+     "58ᵇ₄₈",
+     "Jerusalem Talmud Rosh Hashanah 2:5:2"
+    ],
+    [
+     "22ᵇ",
+     "Rosh Hashanah 22b"
+    ],
+    [
+     "4, 21",
+     "Bamidbar Rabbah 4"
+    ],
+    [
+     "69ᵃ₅₇",
+     "Jerusalem Talmud Taanit 4:5:13"
+    ],
+    [
+     "17ᵃ₅₀",
+     "Jerusalem Talmud Sotah 1:4:5"
+    ],
+    [
+     "90ᵇ",
+     "Gittin 90b"
+    ],
+    [
+     "IX, 1",
+     "Tosefta Sanhedrin 9"
+    ],
+    [
+     "17ᵃ",
+     "Beitzah 17a"
+    ],
+    [
+     "76ᵇ",
+     "Nedarim 76b"
+    ],
+    [
+     "21ᵇ",
+     "Taanit 21b"
+    ],
+    [
+     "43ᵃ",
+     "Sanhedrin 43a"
+    ],
+    [
+     "7ᵃ",
+     "Megillah 7a"
+    ],
+    [
+     "4ᵇ",
+     "Sukkah 4b"
+    ],
+    [
+     "54ᵇ",
+     "Shabbat 54b"
+    ],
+    [
+     "22ᵇ",
+     "Berakhot 22b"
+    ],
+    [
+     "71ᵃ",
+     "Ketubot 71a"
+    ],
+    [
+     "111ᵃ",
+     "Pesachim 111a"
+    ],
+    [
+     "12ᵃ",
+     "Sanhedrin 12a"
+    ],
+    [
+     "82ᵃ₂₆",
+     "Jerusalem Talmud Moed Katan 3:1:14"
+    ],
+    [
+     "56ᵇ",
+     "Nazir 56b"
+    ],
+    [
+     "II, 6",
+     "Mishnah Peah 2:6"
+    ],
+    [
+     "24ᵃ₂₈",
+     "Jerusalem Talmud Sotah 9:6:3"
+    ],
+    [
+     "I, 8",
+     "Tosefta Chagigah 1"
+    ],
+    [
+     "21ᵇ",
+     "Niddah 21b"
+    ],
+    [
+     "85ᵇ",
+     "Yoma 85b"
+    ],
+    [
+     "28ᵃ",
+     "Moed Katan 28a"
+    ],
+    [
+     "71ᵃ",
+     "Ketubot 71a"
+    ],
+    [
+     "16ᵃ",
+     "Megillah 16a"
+    ],
+    [
+     "XXXII, 4",
+     "Deuteronomy 32:4"
+    ],
+    [
+     "II, 18",
+     "Genesis 2:18"
+    ],
+    [
+     "XVI, 3",
+     "Mishnah Kelim 16:3"
+    ],
+    [
+     "21ᵇ",
+     "Niddah 21b"
+    ],
+    [
+     "28ᵃ",
+     "Moed Katan 28a"
+    ],
+    [
+     "XIX, 36",
+     "Leviticus 19:36"
+    ]
+   ],
+   "abbr": {
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "ib.": "ibidem (ebenda)",
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)",
+    "ψ": "Psalm (Tehillim)",
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Agg.": "Ausgaben",
+    "bSota": "Babylonischer Talmud, Traktat Sota",
+    "bGitt": "Babylonischer Talmud, Traktat Gittin",
+    "bKethub": "Babylonischer Talmud, Traktat Kethuboth",
+    "MErub": "Mischna, Traktat Erubin",
+    "TErub": "Tosefta, Traktat Erubin",
+    "MSabb": "Mischna, Traktat Sabbath (Schabbat)",
+    "TKilaim": "Tosefta, Traktat Kilajim",
+    "TPesach": "Tosefta, Traktat Pesachim",
+    "Dt r c.": "Deuteronomium rabba (Midrasch Rabba)",
+    "Midr ψ": "Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891",
+    "TNegaim": "Tosefta, Traktat Negaim",
+    "MKelim": "Mischna, Traktat Kelim",
+    "TBm": "Tosefta, Traktat Baba mezia",
+    "bBm": "Babylonischer Talmud, Traktat Baba mezia",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "bSchebuoth": "Babylonischer Talmud, Traktat Schebuoth",
+    "bAz": "Babylonischer Talmud, Traktat Aboda Zara",
+    "bErub": "Babylonischer Talmud, Traktat Erubin",
+    "Soph": "Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888",
+    "Ms. M.": "Handschrift München (s. D. S.)",
+    "TSabb": "Tosefta, Traktat Sabbath (Schabbat)",
+    "TNazir": "Tosefta, Traktat Nazir",
+    "MNegaim": "Mischna, Traktat Negaim",
+    "MNidda": "Mischna, Traktat Nidda",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "Thr r": "Threni rabba (Klagelieder)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Erub": "Traktat Erubin",
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara",
+    "vgl.": "vergleiche",
+    "Ms.": "Handschrift (Manuskript)",
+    "Var.": "Variante",
+    "bPesach": "Babylonischer Talmud, Traktat Pesachim",
+    "MJoma": "Mischna, Traktat Joma",
+    "jChag": "Jerusalemer Talmud (Jeruschalmi), Traktat Chagiga",
+    "TMenach": "Tosefta, Traktat Menachoth",
+    "MRh": "Mischna, Traktat Rosch haschana",
+    "jRh": "Jerusalemer Talmud (Jeruschalmi), Traktat Rosch haschana",
+    "bRh": "Babylonischer Talmud, Traktat Rosch haschana",
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "jTaan": "Jerusalemer Talmud (Jeruschalmi), Traktat Taanith",
+    "jSota": "Jerusalemer Talmud (Jeruschalmi), Traktat Sota",
+    "TSanh": "Tosefta, Traktat Sanhedrin",
+    "bBeza": "Babylonischer Talmud, Traktat Beza",
+    "bNedar": "Babylonischer Talmud, Traktat Nedarim",
+    "bTaan": "Babylonischer Talmud, Traktat Taanith",
+    "bSanh": "Babylonischer Talmud, Traktat Sanhedrin",
+    "bMeg": "Babylonischer Talmud, Traktat Megilla",
+    "bSukka": "Babylonischer Talmud, Traktat Sukka",
+    "bBerach": "Babylonischer Talmud, Traktat Berachoth",
+    "jMk": "Jerusalemer Talmud (Jeruschalmi), Traktat Moed katan",
+    "bNazir": "Babylonischer Talmud, Traktat Nazir",
+    "MPea": "Mischna, Traktat Pea",
+    "TChag": "Tosefta, Traktat Chagiga",
+    "bNidda": "Babylonischer Talmud, Traktat Nidda",
+    "bJoma": "Babylonischer Talmud, Traktat Joma",
+    "bMk": "Babylonischer Talmud, Traktat Moed katan",
+    "Syr.": "syrisch",
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+    "Fraenkel": "Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886",
+    "Landau": "Landau, M. J., Rabbinisch-aramäisch-deutsches Wörterbuch, Prag 1824",
+    "Jahrb.": "Jahrbuch",
+    "Anm.": "Anmerkung",
+    "Armen.": "armenisch",
+    "Vgl.": "vergleiche",
+    "LXX": "Septuaginta"
+   }
+  },
+  {
+   "id": "n2768",
+   "anchor": "zuga",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוגא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 53,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2768p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוגא</b> <i>zūg²ā</i>, <i>n. pr.</i> eines Mannes: Ζύγος. 1) Ein Amoräer. jNidda 50ᶜ₇₂, jMaas sch 52ᵃ₅₀, jDemai 22ᶜ₃₈ ז׳ דקיסרין. 2) Geleitname eines Gamliel. jDemai 22ᵈ₄, jTerum 48ᵇ₂₆, Sabb 4ᵈ₁₆, Schekal 47ᶜ₄₁, Berach 10ᶜ₂₈, Sukka 53ᶜ₃₂, Beza 63ᵇ₆₉.",
+     "html": "<b>זוגא</b> <i>zūg²ā</i>, <i>n. pr.</i> eines Mannes: Ζύγος. 1) Ein Amoräer. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Nidda\">jNidda</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Niddah 3:1:1\">50ᶜ₇₂</a>, jMaas sch 52ᵃ₅₀, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Demai\">jDemai</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Demai 2:1:3\">22ᶜ₃₈</a> ז׳ דקיסרין. 2) Geleitname eines Gamliel. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Demai\">jDemai</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Demai 2:1:15\">22ᵈ₄</a>, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth\">jTerum</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Terumot 11:5:4\">48ᵇ₂₆</a>, <abbr class=\"gab\" data-t=\"Traktat Sabbath\">Sabb</abbr> 4ᵈ₁₆, Schekal 47ᶜ₄₁, Berach 10ᶜ₂₈, Sukka 53ᶜ₃₂, Beza 63ᵇ₆₉."
+    },
+    {
+     "id": "n2768p2",
+     "part": "note",
+     "by": "both",
+     "text": "Zunz, Ges. Schr. II, 10. [Frankel, Mebo jer. 71ᵇ. In der Zusammenstellung mit Gamliel nicht Ζύγος].",
+     "html": "Zunz, Ges. Schr. II, 10. <span class=\"loew\">[Frankel, Mebo jer. 71ᵇ. In der Zusammenstellung mit Gamliel nicht Ζύγος]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "50ᶜ₇₂",
+     "Jerusalem Talmud Niddah 3:1:1"
+    ],
+    [
+     "22ᶜ₃₈",
+     "Jerusalem Talmud Demai 2:1:3"
+    ],
+    [
+     "22ᵈ₄",
+     "Jerusalem Talmud Demai 2:1:15"
+    ],
+    [
+     "48ᵇ₂₆",
+     "Jerusalem Talmud Terumot 11:5:4"
+    ]
+   ],
+   "abbr": {
+    "jNidda": "Jerusalemer Talmud (Jeruschalmi), Traktat Nidda",
+    "jDemai": "Jerusalemer Talmud (Jeruschalmi), Traktat Demai",
+    "jTerum": "Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth",
+    "Sabb": "Traktat Sabbath"
+   }
+  },
+  {
+   "id": "n2769",
+   "anchor": "zugdum",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זוגדום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2769p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוגדום</b> s. זוגדם.",
+     "html": "<b>זוגדום</b> s. <a class=\"dref\" data-q=\"זוגדם\">זוגדם</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוגדם",
+     "hom": [],
+     "to": [
+      "n2770"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2770",
+   "anchor": "zugdm",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוגדם"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 122,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2770p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוגדם</b> <i>zug²ḏoŝ</i>, <i>m.</i>, viell. aus זוג (s. d. W.) u. גד zusammengesetzt: mit ungleichen Augen. MBechor VII, 3 והזוגדום (Ar. זגדום, Ms. Kaufm. זַגְּדֵם, doch auch Sifra אמור II, 3 p. 95ᶜ זגדום, bBechor 43ᵇ זגדן), ib. 44ᵃ זגדום, ib. aram. זגדייא, TB. V, 2 סגרים (l. סגדים).",
+     "html": "<b>זוגדם</b> <i>zug²ḏoŝ</i>, <i>m.</i>, viell. aus זוג (s. d. W.) u. גד zusammengesetzt: mit ungleichen Augen. <abbr class=\"gab\" data-t=\"Mischna, Traktat Bechoroth\">MBechor</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Bekhorot 7:3\">VII, 3</a> והזוגדום (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. זגדום, <abbr class=\"gab\" data-t=\"Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)\">Ms. Kaufm.</abbr> זַגְּדֵם, doch auch <abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifra</abbr> אמור II, 3 p. 95ᶜ זגדום, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Bechoroth\">bBechor</abbr> <a class=\"dsrc\" data-sref=\"Bekhorot 43b\">43ᵇ</a> זגדן), <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 44ᵃ זגדום, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> aram. זגדייא, TB. V, 2 סגרים (l. סגדים)."
+    },
+    {
+     "id": "n2770p2",
+     "part": "note",
+     "by": "both",
+     "text": "Jastrow 380ᵃ, wie syr. גדודא PSm 652. L. I, 519ᵇ u. K. III, 271ᵃ geben ζεῦγος + δίς. [Brüll VII, 65 σκαραμύσσω! <i>Alles unbefriedigend.</i> Zu K.'s Vermuthung: سگ ديد Hundeblick vgl. ܢܐܣܪܘܢܗ ܣܓܕܝܣܐܝܬ wie einen Hund an die Kette legen: سگ ديس Hoffmann, Auszüge aus syr. Akten, Anm. 562. Authentische Sacherklärung ist nur die bei T und b: von verschiedener Augenbraue; was b dazu setzt, ist Volksetymologie, darum die Combination mit גד zu verwerfen].",
+     "html": "<abbr class=\"gab\" data-t=\"Jastrow, A dictionary of the Targumim, the Talmud etc. (geht nur bis כ)\">Jastrow</abbr> 380ᵃ, wie syr. גדודא <abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\">PSm</abbr> 652. <abbr class=\"gab\" data-t=\"Levy, Neuhebräisches und Chaldäisches Wörterbuch\">L</abbr>. I, 519ᵇ u. <abbr class=\"gab\" data-t=\"Kohut (Aruch completum)\">K</abbr>. III, 271ᵃ geben ζεῦγος + δίς. <span class=\"loew\">[Brüll VII, 65 σκαραμύσσω! </span><i><span class=\"loew\">Alles unbefriedigend.</span></i><span class=\"loew\"> Zu K.'s Vermuthung: سگ ديد Hundeblick </span><abbr class=\"gab\" data-t=\"vergleiche\"><span class=\"loew\">vgl.</span></abbr><span class=\"loew\"> ܢܐܣܪܘܢܗ ܣܓܕܝܣܐܝܬ wie einen Hund an die Kette legen: سگ ديس Hoffmann, Auszüge aus syr. Akten, </span><abbr class=\"gab\" data-t=\"Anmerkung\"><span class=\"loew\">Anm.</span></abbr><span class=\"loew\"> 562. Authentische Sacherklärung ist nur die bei T und b: von verschiedener Augenbraue; was b dazu setzt, ist Volksetymologie, darum die Combination mit גד zu verwerfen]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "VII, 3",
+     "Mishnah Bekhorot 7:3"
+    ],
+    [
+     "43ᵇ",
+     "Bekhorot 43b"
+    ]
+   ],
+   "abbr": {
+    "MBechor": "Mischna, Traktat Bechoroth",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Ms. Kaufm.": "Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)",
+    "Sifra": "Sifre / Sifra (halachischer Midrasch)",
+    "bBechor": "Babylonischer Talmud, Traktat Bechoroth",
+    "ib.": "ibidem (ebenda)",
+    "Jastrow": "Jastrow, A dictionary of the Targumim, the Talmud etc. (geht nur bis כ)",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "L": "Levy, Neuhebräisches und Chaldäisches Wörterbuch",
+    "K": "Kohut (Aruch completum)",
+    "vgl.": "vergleiche",
+    "Anm.": "Anmerkung"
+   }
+  },
+  {
+   "id": "n2771",
+   "anchor": "zugh",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוגה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 9,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2771p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוגה</b> s. זוגא; wegen זוגתך bKethub 63ᵃ s. זוג.",
+     "html": "<b>זוגה</b> s. <a class=\"dref\" data-q=\"זוגא\">זוגא</a>; wegen זוגתך <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Kethuboth\">bKethub</abbr> <a class=\"dsrc\" data-sref=\"Ketubot 63a\">63ᵃ</a> s. <a class=\"dref\" data-q=\"זוג\">זוג</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוגא",
+     "hom": [],
+     "to": [
+      "n2768"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "זוג",
+     "hom": [],
+     "to": [
+      "n2767"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "63ᵃ",
+     "Ketubot 63a"
+    ]
+   ],
+   "abbr": {
+    "bKethub": "Babylonischer Talmud, Traktat Kethuboth"
+   }
+  },
+  {
+   "id": "n2772",
+   "anchor": "zuua",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זווא",
+    "זווי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2772p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זווא, זווי</b> s. זוג.",
+     "html": "<b>זווא, זווי</b> s. <a class=\"dref\" data-q=\"זוג\">זוג</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוג",
+     "hom": [],
+     "to": [
+      "n2767"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2773",
+   "anchor": "zuug",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זווג"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 446,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2773p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זווג</b> <i>Verb</i>, gebildet aus זוג (s. d. W.), A) Hebr. 1) <i>Piel</i> זיווג verbinden, zusammenpaaren, begatten. TKilaim V, 11 המזווג את הכלאים, TMakk V, 1, TBm VIII, 12, bBm 90ᵇ המזווג בכלאים. Pesikta 11ᵇ מזווג זווגים, Lev r c. 8, 1, Tanch תשא 5, Gen r c. 68, 4, Jalk ψ § 794. Pesikta 12ᵃ מזווגן, וזיווגה, לזווגן, Lev r c. 8, 1 לזווגם, ib. זווגן בלילה l. זווגתן. bSota 2ᵃ אין מזווגין לו לאדם. Midr ψ XXV, 11 ומזווגן. Tanch שמות 3 וזיווג להם נשים. jKidd 64ᶜ₅₉ ומזווגן. jGitt 44ᵈ₄₅ שזיווג, ib. Z. 46 לזויג, זיווג. jSchekal 49ᵃ₇₁ שזיוג אותו המשמר. Ib. 48ᵈ₅₅ מזווג את הפתילות (Babli-Agg., Jerusch-Agg. מזייג), jJoma 39ᵈ₄₇; jMk 80ᵈ₆₂ מזויג את האומריות heften. Num r c. 2, 1 משה ואהרן מזווגין (passiv). TBm III, 24 לזווגן, ib. לזווגו. Cant r zu III, 6 זיווג את הארי in feindlichem Sinne (s. weiter unten): dahin beordern. Sonst in freundlichem Sinne: stärken, trösten, wie Tanch ויחי 14 משה זיווג שבט לוי כנגד מלכות יון, Pesikta r c. 30 p. 141ᵃ בא יואל וזיווג לה, ib. מזדווג zweim., viell. zu lesen מזווג. 2) Hith<i>pael</i> הזדווג (<i>Nithp.</i> נזדווג) sich mit Jemand verbinden, sich Jem. zugesellen, sich paaren. jJoma 43ᶜ₁₁ שיזדווג לו חבירו; bSanh 40ᵃ מזדווגין זוגות זוגות, jS. 22ᵈ₇₆. j Taan 64ᵃ₁₂ נזדווג. Pesikta 191ᵃ אם נזדווג לך יום טוב, ib. אם נזד׳ לך יום רע; Ex r c. 48, 1 ומה ימים מזדווגין לה, ib. מזדווגות; Tanch קדושים 9 להזדווג. Sifre Numeri § 90 נזדווגו משפחות משפחות. Ex r c. 15, 8 מזדווגין, ib. להזדווג. Pesikta r c. 6 p. 23ᵇ נזדווג vom Herausgeber emendirt שנזדרז. Pesikta 147ᵃ שנזדווגתם; bRh 11ᵃ שמזדווגין; Tanch וישב 8 מזדווגת (von der Begattung). Zumeist in feindlichem Sinne: Midr ψ X, 1 אין הרשעים מזדווגין כו׳; ib. II, 2 u. II, 3; ib. VII, 6; ib. XVII, 9. Ib. II, 4, Pesikta 79ᵃ, Tanch אמור 13, Lev r c. 27, 1. Ib. c. 11, 7, Tanch יתרו 5. Dt r c. 1, 16, ib. c. 1, 19, ib. mehrerem. jAz 40ᶜ₅₇ נזדווג לו גוי לישראל; Pesikta 149ᵃ נזדווגו לירושלים; Ex r c. 1, 9, Tanch שמות 5; Pesikta 27ᵃ נזדווג; ib. 121ᵃ; ib. 138ᵃ; Cant r zu I, 1 ג׳ שטנים נזדווגו לו; Esth r Einl. Absatz 11. B) Aram. <i>Pael</i> זוג, זווג, זויג: Midr Sam c. 5, 13 מזווגא, Trg j Dt XVI, 21 למזווגא, ib. XXXIV, 6 וזוג, ib. j II XXXII, 4 מזויג; j I XXXIII, 7; Trg ψ LXVIII, 7 דמזויג, <i>part. pass.</i> Trg j Ex XXVI, 24 מזווגין, ib. XXXVI, 29, j II Num VII, 3 מזווגן. <i>Ithpael</i> אזדווג: Trg j Dt V, 27, Trg j Ex XXI, 13, Trg ψ XXXVII, 1 למזדווג. [ܙܰܘܶܓ].",
+     "html": "<b>זווג</b> <i>Verb</i>, gebildet aus זוג (s. d. W.), A) <abbr class=\"gab\" data-t=\"hebräisch\">Hebr.</abbr> 1) <i>Piel</i> זיווג verbinden, zusammenpaaren, begatten. <abbr class=\"gab\" data-t=\"Tosefta, Traktat Kilajim\">TKilaim</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Kilayim 5\">V, 11</a> המזווג את הכלאים, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Makkoth\">TMakk</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Makkot 5\">V, 1</a>, <abbr class=\"gab\" data-t=\"Tosefta, Traktat Baba mezia\">TBm</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Bava Metzia 8\">VIII, 12</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba mezia\">bBm</abbr> <a class=\"dsrc\" data-sref=\"Bava Metzia 90b\">90ᵇ</a> המזווג בכלאים. <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 11ᵇ מזווג זווגים, <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 8\">8, 1</a>, <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> תשא 5, <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 68\">68, 4</a>, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> § 794. <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 12ᵃ מזווגן, וזיווגה, לזווגן, <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 8\">8, 1</a> לזווגם, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> זווגן בלילה l. זווגתן. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sota\">bSota</abbr> <a class=\"dsrc\" data-sref=\"Sotah 2a\">2ᵃ</a> אין מזווגין לו לאדם. <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 25\">XXV, 11</a> ומזווגן. <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> שמות 3 וזיווג להם נשים. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Kidduschin\">jKidd</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Kiddushin 3:9:3\">64ᶜ₅₉</a> ומזווגן. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Gittin\">jGitt</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Gittin 3:1:3\">44ᵈ₄₅</a> שזיווג, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> Z. 46 לזויג, זיווג. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Schekalim\">jSchekal</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shekalim 5:1:19\">49ᵃ₇₁</a> שזיוג אותו המשמר. <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">Ib.</abbr> 48ᵈ₅₅ מזווג את הפתילות (Babli-<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>, Jerusch-<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> מזייג), <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Joma\">jJoma</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Yoma 2:1:14\">39ᵈ₄₇</a>; <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Moed katan\">jMk</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Moed Katan 1:5:3\">80ᵈ₆₂</a> מזויג את האומריות heften. <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 2\">2, 1</a> משה ואהרן מזווגין (passiv). <abbr class=\"gab\" data-t=\"Tosefta, Traktat Baba mezia\">TBm</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Bava Metzia 3\">III, 24</a> לזווגן, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> לזווגו. <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu III, 6 זיווג את הארי in feindlichem Sinne (s. weiter unten): dahin beordern. Sonst in freundlichem Sinne: stärken, trösten, wie <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> ויחי 14 משה זיווג שבט לוי כנגד מלכות יון, <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 30 p. 141ᵃ בא יואל וזיווג לה, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> מזדווג zweim., viell. zu lesen מזווג. 2) Hith<i>pael</i> הזדווג (<i>Nithp.</i> נזדווג) sich mit Jemand verbinden, sich Jem. zugesellen, sich paaren. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Joma\">jJoma</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Yoma 6:1:9\">43ᶜ₁₁</a> שיזדווג לו חבירו; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sanhedrin\">bSanh</abbr> <a class=\"dsrc\" data-sref=\"Sanhedrin 40a\">40ᵃ</a> מזדווגין זוגות זוגות, jS. 22ᵈ₇₆. j <abbr class=\"gab\" data-t=\"Traktat Taanith\">Taan</abbr> 64ᵃ₁₂ נזדווג. <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 191ᵃ אם נזדווג לך יום טוב, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> אם נזד׳ לך יום רע; <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 48\">48, 1</a> ומה ימים מזדווגין לה, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> מזדווגות; <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> קדושים 9 להזדווג. <abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Numeri § 90 נזדווגו משפחות משפחות. <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 15\">15, 8</a> מזדווגין, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> להזדווג. <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 6 p. 23ᵇ נזדווג vom Herausgeber emendirt שנזדרז. <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 147ᵃ שנזדווגתם; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Rosch haschana\">bRh</abbr> <a class=\"dsrc\" data-sref=\"Rosh Hashanah 11a\">11ᵃ</a> שמזדווגין; <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> וישב 8 מזדווגת (von der Begattung). Zumeist in feindlichem Sinne: <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 10\">X, 1</a> אין הרשעים מזדווגין כו׳; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> II, 2 u. II, 3; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> VII, 6; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> XVII, 9. <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">Ib.</abbr> II, 4, <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 79ᵃ, <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> אמור 13, <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 27\">27, 1</a>. <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">Ib.</abbr> c. 11, 7, <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> יתרו 5. <abbr class=\"gab\" data-t=\"Deuteronomium rabba (Midrasch Rabba)\">Dt r c. 1,</abbr> <a class=\"dsrc\" data-sref=\"Devarim Rabbah 1\">16</a>, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> c. 1, 19, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> mehrerem. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 2:1:2\">40ᶜ₅₇</a> נזדווג לו גוי לישראל; <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 149ᵃ נזדווגו לירושלים; <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 1\">1, 9</a>, <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> שמות 5; <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 27ᵃ נזדווג; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 121ᵃ; <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 138ᵃ; <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu I, 1 ג׳ שטנים נזדווגו לו; <abbr class=\"gab\" data-t=\"Esther rabba\">Esth r</abbr> <abbr class=\"gab\" data-t=\"Einleitung\">Einl.</abbr> Absatz 11. B) <abbr class=\"gab\" data-t=\"aramäisch\">Aram.</abbr> <i>Pael</i> זוג, זווג, זויג: <abbr class=\"gab\" data-t=\"Midrasch Samuel, ed. Buber, Krakau 1893\">Midr Sam</abbr> c. 5, 13 מזווגא, <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> Dt <a class=\"dsrc\" data-sref=\"Deuteronomy 16:21\">XVI, 21</a> למזווגא, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> XXXIV, 6 וזוג, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> j II XXXII, 4 מזויג; j I XXXIII, 7; <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> <a class=\"dsrc\" data-sref=\"Psalms 68:7\">LXVIII, 7</a> דמזויג, <i>part. pass.</i> <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> Ex <a class=\"dsrc\" data-sref=\"Exodus 26:24\">XXVI, 24</a> מזווגין, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> XXXVI, 29, j II Num <a class=\"dsrc\" data-sref=\"Numbers 7:3\">VII, 3</a> מזווגן. <i>Ithpael</i> אזדווג: <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> Dt <a class=\"dsrc\" data-sref=\"Deuteronomy 5:27\">V, 27</a>, <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> Ex <a class=\"dsrc\" data-sref=\"Exodus 21:13\">XXI, 13</a>, <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> <a class=\"dsrc\" data-sref=\"Psalms 37:1\">XXXVII, 1</a> למזדווג. <span class=\"loew\">[ܙܰܘܶܓ]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "V, 11",
+     "Tosefta Kilayim 5"
+    ],
+    [
+     "V, 1",
+     "Tosefta Makkot 5"
+    ],
+    [
+     "VIII, 12",
+     "Tosefta Bava Metzia 8"
+    ],
+    [
+     "90ᵇ",
+     "Bava Metzia 90b"
+    ],
+    [
+     "8, 1",
+     "Vayikra Rabbah 8"
+    ],
+    [
+     "68, 4",
+     "Bereshit Rabbah 68"
+    ],
+    [
+     "8, 1",
+     "Vayikra Rabbah 8"
+    ],
+    [
+     "2ᵃ",
+     "Sotah 2a"
+    ],
+    [
+     "XXV, 11",
+     "Midrash Tehillim 25"
+    ],
+    [
+     "64ᶜ₅₉",
+     "Jerusalem Talmud Kiddushin 3:9:3"
+    ],
+    [
+     "44ᵈ₄₅",
+     "Jerusalem Talmud Gittin 3:1:3"
+    ],
+    [
+     "49ᵃ₇₁",
+     "Jerusalem Talmud Shekalim 5:1:19"
+    ],
+    [
+     "39ᵈ₄₇",
+     "Jerusalem Talmud Yoma 2:1:14"
+    ],
+    [
+     "80ᵈ₆₂",
+     "Jerusalem Talmud Moed Katan 1:5:3"
+    ],
+    [
+     "2, 1",
+     "Bamidbar Rabbah 2"
+    ],
+    [
+     "III, 24",
+     "Tosefta Bava Metzia 3"
+    ],
+    [
+     "43ᶜ₁₁",
+     "Jerusalem Talmud Yoma 6:1:9"
+    ],
+    [
+     "40ᵃ",
+     "Sanhedrin 40a"
+    ],
+    [
+     "48, 1",
+     "Shemot Rabbah 48"
+    ],
+    [
+     "15, 8",
+     "Shemot Rabbah 15"
+    ],
+    [
+     "11ᵃ",
+     "Rosh Hashanah 11a"
+    ],
+    [
+     "X, 1",
+     "Midrash Tehillim 10"
+    ],
+    [
+     "27, 1",
+     "Vayikra Rabbah 27"
+    ],
+    [
+     "16",
+     "Devarim Rabbah 1"
+    ],
+    [
+     "40ᶜ₅₇",
+     "Jerusalem Talmud Avodah Zarah 2:1:2"
+    ],
+    [
+     "1, 9",
+     "Shemot Rabbah 1"
+    ],
+    [
+     "XVI, 21",
+     "Deuteronomy 16:21"
+    ],
+    [
+     "LXVIII, 7",
+     "Psalms 68:7"
+    ],
+    [
+     "XXVI, 24",
+     "Exodus 26:24"
+    ],
+    [
+     "VII, 3",
+     "Numbers 7:3"
+    ],
+    [
+     "V, 27",
+     "Deuteronomy 5:27"
+    ],
+    [
+     "XXI, 13",
+     "Exodus 21:13"
+    ],
+    [
+     "XXXVII, 1",
+     "Psalms 37:1"
+    ]
+   ],
+   "abbr": {
+    "Hebr.": "hebräisch",
+    "TKilaim": "Tosefta, Traktat Kilajim",
+    "TMakk": "Tosefta, Traktat Makkoth",
+    "TBm": "Tosefta, Traktat Baba mezia",
+    "bBm": "Babylonischer Talmud, Traktat Baba mezia",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "ψ": "Psalm (Tehillim)",
+    "ib.": "ibidem (ebenda)",
+    "bSota": "Babylonischer Talmud, Traktat Sota",
+    "Midr ψ": "Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891",
+    "jKidd": "Jerusalemer Talmud (Jeruschalmi), Traktat Kidduschin",
+    "jGitt": "Jerusalemer Talmud (Jeruschalmi), Traktat Gittin",
+    "jSchekal": "Jerusalemer Talmud (Jeruschalmi), Traktat Schekalim",
+    "Ib.": "ibidem (ebenda)",
+    "Agg.": "Ausgaben",
+    "jJoma": "Jerusalemer Talmud (Jeruschalmi), Traktat Joma",
+    "jMk": "Jerusalemer Talmud (Jeruschalmi), Traktat Moed katan",
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "Cant r": "Canticum rabba (Hohelied)",
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)",
+    "bSanh": "Babylonischer Talmud, Traktat Sanhedrin",
+    "Taan": "Traktat Taanith",
+    "Ex r c.": "Exodus rabba (Midrasch Rabba)",
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "bRh": "Babylonischer Talmud, Traktat Rosch haschana",
+    "Dt r c. 1,": "Deuteronomium rabba (Midrasch Rabba)",
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara",
+    "Esth r": "Esther rabba",
+    "Einl.": "Einleitung",
+    "Aram.": "aramäisch",
+    "Midr Sam": "Midrasch Samuel, ed. Buber, Krakau 1893",
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)"
+   }
+  },
+  {
+   "id": "n2774",
+   "anchor": "zuug-2",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זווג"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 25,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2774p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זווג</b> <i>zeβeg²</i>, <i>m.</i>, Neubild. von זוג, Heirath. bSota 2ᵃ; bGitt 90ᵃ; bSanh 22ᵃ; Jalk Jud § 70; viell. wie זיווג (s. folgendes W.) zu lesen.",
+     "html": "<b>זווג</b> <i>zeβeg²</i>, <i>m.</i>, <abbr class=\"gab\" data-t=\"Neubildung\">Neubild.</abbr> von זוג, Heirath. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sota\">bSota</abbr> <a class=\"dsrc\" data-sref=\"Sotah 2a\">2ᵃ</a>; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Gittin\">bGitt</abbr> <a class=\"dsrc\" data-sref=\"Gittin 90a\">90ᵃ</a>; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sanhedrin\">bSanh</abbr> <a class=\"dsrc\" data-sref=\"Sanhedrin 22a\">22ᵃ</a>; <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 70\">Jud § 70</a>; viell. wie זיווג (s. folgendes W.) zu lesen."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "2ᵃ",
+     "Sotah 2a"
+    ],
+    [
+     "90ᵃ",
+     "Gittin 90a"
+    ],
+    [
+     "22ᵃ",
+     "Sanhedrin 22a"
+    ],
+    [
+     "Jud § 70",
+     "Yalkut Shimoni on Nach 70"
+    ]
+   ],
+   "abbr": {
+    "Neubild.": "Neubildung",
+    "bSota": "Babylonischer Talmud, Traktat Sota",
+    "bGitt": "Babylonischer Talmud, Traktat Gittin",
+    "bSanh": "Babylonischer Talmud, Traktat Sanhedrin",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig"
+   }
+  },
+  {
+   "id": "n2775",
+   "anchor": "zuug-3",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זווג",
+    "זיווג"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 63,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2775p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זווג</b>, <b>זיווג</b> <i>m.</i>, <i>pl.</i> זיווגים, gebildet von זוג Verb, Verbindung, Paarung, Ehe, Ehehälfte, Heirath. Gen r 68, 3 זיווגו של איש, ib. שזיווגו. Ib c. 68, 4 זיווגים (s. זוג). Midr ψ LIX, 2 zweim. הזיווג. Tanch שמות 10 זווגן; bPesach 49ᵃ. Figürlich Midr ψ VII, 11 זיווג (von der Lüge); Pesikta r c. 30 p. 140ᵇ זיווג לירושלים, ib. זיווגך. Syr. ܙܘܘܓܐ.",
+     "html": "<b>זווג</b>, <b>זיווג</b> <i>m.</i>, <i>pl.</i> זיווגים, gebildet von זוג Verb, Verbindung, Paarung, Ehe, Ehehälfte, Heirath. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 68\">68, 3</a> זיווגו של איש, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> שזיווגו. Ib c. 68, 4 זיווגים (s. <a class=\"dref\" data-q=\"זוג\">זוג</a>). <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 59\">LIX, 2</a> zweim. הזיווג. <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> שמות 10 זווגן; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Pesachim\">bPesach</abbr> <a class=\"dsrc\" data-sref=\"Pesachim 49a\">49ᵃ</a>. Figürlich <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 7\">VII, 11</a> זיווג (von der Lüge); <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 30 p. 140ᵇ זיווג לירושלים, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> זיווגך. <abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܙܘܘܓܐ."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוג",
+     "hom": [],
+     "to": [
+      "n2767"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "68, 3",
+     "Bereshit Rabbah 68"
+    ],
+    [
+     "LIX, 2",
+     "Midrash Tehillim 59"
+    ],
+    [
+     "49ᵃ",
+     "Pesachim 49a"
+    ],
+    [
+     "VII, 11",
+     "Midrash Tehillim 7"
+    ]
+   ],
+   "abbr": {
+    "Gen r": "Genesis rabba (Midrasch Rabba)",
+    "ib.": "ibidem (ebenda)",
+    "Midr ψ": "Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "bPesach": "Babylonischer Talmud, Traktat Pesachim",
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)",
+    "Syr.": "syrisch"
+   }
+  },
+  {
+   "id": "n2776",
+   "anchor": "zuui",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זווי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2776p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זווי</b> s. זוג.",
+     "html": "<b>זווי</b> s. <a class=\"dref\" data-q=\"זוג\">זוג</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוג",
+     "hom": [],
+     "to": [
+      "n2767"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2777",
+   "anchor": "zuua-2",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זווא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2777p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זווא</b> s. זווא u. זוג.",
+     "html": "<b>זווא</b> s. <a class=\"dref\" data-q=\"זווא\">זווא</a> u. <a class=\"dref\" data-q=\"זוג\">זוג</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זווא",
+     "hom": [],
+     "to": [
+      "n2772"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "זוג",
+     "hom": [],
+     "to": [
+      "n2767"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2778",
+   "anchor": "zuta",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זוטא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2778p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוטא</b> s זיטא.",
+     "html": "<b>זוטא</b> s זיטא."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זיטא",
+     "hom": [],
+     "to": [
+      "n2813"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2779",
+   "anchor": "zutus",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוטוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 18,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2779p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זוטוס</b> <i>zōtoŝ</i>, <i>n. pr.</i> eines Mannes: <i>Ἰζάτης</i>, Prinz von Adiabene. Gen r c. 46, 8. [PSm. 143 ܐܝܙܛܣ.]",
+     "html": "<b>זוטוס</b> <i>zōtoŝ</i>, <i>n. pr.</i> eines Mannes: <i>Ἰζάτης</i>, Prinz von Adiabene. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 46\">46, 8</a>. <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\">. 143 ܐܝܙܛܣ.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "46, 8",
+     "Bereshit Rabbah 46"
+    ]
+   ],
+   "abbr": {
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X"
+   }
+  },
+  {
+   "id": "n2780",
+   "anchor": "zum",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 20,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2780p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זום</b> <i>zōm</i>, <b>זומא</b> <i>zōmā</i>, <i>m.</i>, <i>ζωμός</i> Brühe. Num r c. 7, 4 הזום של בשר. MPesach III, 1 s. זומן.",
+     "html": "<b>זום</b> <i>zōm</i>, <b>זומא</b> <i>zōmā</i>, <i>m.</i>, <i>ζωμός</i> Brühe. <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 7\">7, 4</a> הזום של בשר. <abbr class=\"gab\" data-t=\"Mischna, Traktat Pesachim\">MPesach</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Pesachim 3:1\">III, 1</a> s. <a class=\"dref\" data-q=\"זומן\">זומן</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זומן",
+     "hom": [],
+     "to": [
+      "n2788"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "7, 4",
+     "Bamidbar Rabbah 7"
+    ],
+    [
+     "III, 1",
+     "Mishnah Pesachim 3:1"
+    ]
+   ],
+   "abbr": {
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "MPesach": "Mischna, Traktat Pesachim"
+   }
+  },
+  {
+   "id": "n2781",
+   "anchor": "zuma",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זומא"
+   ],
+   "hom": "I",
+   "page": null,
+   "words": 6,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2781p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זומא</b> I. s. זום u. זומן.",
+     "html": "<b>זומא</b> I. s. <a class=\"dref\" data-q=\"זום\">זום</a> u. <a class=\"dref\" data-q=\"זומן\">זומן</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זום",
+     "hom": [],
+     "to": [
+      "n2780"
+     ],
+     "how": "headword"
+    },
+    {
+     "q": "זומן",
+     "hom": [],
+     "to": [
+      "n2788"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2782",
+   "anchor": "zuma-2",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זומא"
+   ],
+   "hom": "II",
+   "page": null,
+   "words": 51,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2782p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זומא</b> II. <i>zōmā</i>, <i>n. pr.</i> eines Mannes: *<i>Ζωμός</i>. Gen r c. 2, 6 ר׳ שמעון בן ז׳, ib. kurzweg בן ז׳, MAboth IV, 1 u. sonst. Zunz, Ges. Schr. II, 10 schwankt zwischen Zōmus u. <i>Ζούμμος</i>, auch hält er das W. für möglicherweise semitisch. <i>Ζωμός</i> in Lexx. nicht verzeichnet. [Nicht gr.]",
+     "html": "<b>זומא</b> II. <i>zōmā</i>, <i>n. pr.</i> eines Mannes: *<i>Ζωμός</i>. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 2\">2, 6</a> ר׳ שמעון בן ז׳, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> kurzweg בן ז׳, <abbr class=\"gab\" data-t=\"Mischna, Traktat Aboth\">MAboth</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Pirkei Avot 4:1\">IV, 1</a> u. sonst. Zunz, Ges. Schr. II, 10 schwankt zwischen Zōmus u. <i>Ζούμμος</i>, auch hält er das W. für möglicherweise semitisch. <i>Ζωμός</i> in Lexx. nicht verzeichnet. <span class=\"loew\">[Nicht gr.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "2, 6",
+     "Bereshit Rabbah 2"
+    ],
+    [
+     "IV, 1",
+     "Mishnah Pirkei Avot 4:1"
+    ]
+   ],
+   "abbr": {
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "ib.": "ibidem (ebenda)",
+    "MAboth": "Mischna, Traktat Aboth"
+   }
+  },
+  {
+   "id": "n2783",
+   "anchor": "zumalistrun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זומאליסטרון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2783p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זומאליסטרון</b> s. זומליסטרון.",
+     "html": "<b>זומאליסטרון</b> s. <a class=\"dref\" data-q=\"זומליסטרון\">זומליסטרון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זומליסטרון",
+     "hom": [],
+     "to": [
+      "n2787"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2784",
+   "anchor": "zumuth",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זומות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2784p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זומות</b> s. זימיא.",
+     "html": "<b>זומות</b> s. <a class=\"dref\" data-q=\"זימיא\">זימיא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זימיא",
+     "hom": [],
+     "to": [
+      "n2821"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2785",
+   "anchor": "zumi",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זומי",
+    "זומי ליסטרא",
+    "ז׳ לסטרון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 7,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2785p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זומי</b>, <b>זומי ליסטרא</b>, <b>ז׳ לסטרון</b> s. זומליסטרון.",
+     "html": "<b>זומי</b>, <b>זומי ליסטרא</b>, <b>ז׳ לסטרון</b> s. <a class=\"dref\" data-q=\"זומליסטרון\">זומליסטרון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זומליסטרון",
+     "hom": [],
+     "to": [
+      "n2787"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2786",
+   "anchor": "zumith",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זומית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 21,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2786p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זומית</b> <i>f.</i>, Neubild. aus זומא I: Brühe, Lake. bNedar 55ᵇ המליח . . . הזומית, in bBerach 36ᵃ u. 40ᵇ הזמית.",
+     "html": "<b>זומית</b> <i>f.</i>, <abbr class=\"gab\" data-t=\"Neubildung\">Neubild.</abbr> aus זומא I: Brühe, Lake. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Nedarim\">bNedar</abbr> <a class=\"dsrc\" data-sref=\"Nedarim 55b\">55ᵇ</a> המליח . . . הזומית, in <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Berachoth\">bBerach</abbr> <a class=\"dsrc\" data-sref=\"Berakhot 36a\">36ᵃ</a> u. 40ᵇ הזמית."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "55ᵇ",
+     "Nedarim 55b"
+    ],
+    [
+     "36ᵃ",
+     "Berakhot 36a"
+    ]
+   ],
+   "abbr": {
+    "Neubild.": "Neubildung",
+    "bNedar": "Babylonischer Talmud, Traktat Nedarim",
+    "bBerach": "Babylonischer Talmud, Traktat Berachoth"
+   }
+  },
+  {
+   "id": "n2787",
+   "anchor": "zumlistrun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זומליסטרון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 93,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2787p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זומליסטרון</b> <i>zōmliŝtrōn</i>, <i>f.</i>, <i>ζωμόλιστρον</i> = <i>ζωμάρυστρον</i> = <i>ζωμήρυσις</i> eine Kelle zum Abschöpfen der Fleischbrühe. MKelim XIII, 2 ז׳ (Ar., Ms. Kaufm. זוֹמָא נִצְטְרָה, Agg. זומא לסטרא, זומי ל׳), ib XXV, 3 (Ar. Var. זומניסטרה), TK. bb III, 6 זילמסטרון (l. זומל׳). TSabb XIV, 1 (getrennt) זומה ליסטרון (Var. זומא), jS. 16ᵃ₅₂ וזומי ליסטרא, bS. 123ᵇ זומלסטרון (Ar., ed. pr. זומאלסטרון, Agg. זוהמא ליסטרן mit Anlehn. an semit. זוהמא), bHoraj 13ᵇ, bBm 33ᵃ. Dissimil. s. § 197 u vgl. S. 288. CGL III, 20, 54 <i>ζωμάλιστρος</i> (coll. 92, 28 <i>zomaristros</i>), Kuhn's Zeitschr. XXXIII, 235.",
+     "html": "<b>זומליסטרון</b> <i>zōmliŝtrōn</i>, <i>f.</i>, <i>ζωμόλιστρον</i> = <i>ζωμάρυστρον</i> = <i>ζωμήρυσις</i> eine Kelle zum Abschöpfen der Fleischbrühe. <abbr class=\"gab\" data-t=\"Mischna, Traktat Kelim\">MKelim</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Kelim 13:2\">XIII, 2</a> ז׳ (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>., <abbr class=\"gab\" data-t=\"Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)\">Ms. Kaufm.</abbr> זוֹמָא נִצְטְרָה, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> זומא לסטרא, זומי ל׳), ib XXV, 3 (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. <abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> זומניסטרה), <abbr class=\"gab\" data-t=\"Tosefta, Traktat Kelim bb\">TK. bb</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Kelim Bava Batra 3\">III, 6</a> זילמסטרון (l. זומל׳). <abbr class=\"gab\" data-t=\"Tosefta, Traktat Sabbath (Schabbat)\">TSabb</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Shabbat 14\">XIV, 1</a> (getrennt) זומה ליסטרון (<abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> זומא), jS. 16ᵃ₅₂ וזומי ליסטרא, bS. 123ᵇ זומלסטרון (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>., ed. pr. זומאלסטרון, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> זוהמא ליסטרן mit Anlehn. an semit. זוהמא), <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Horajoth\">bHoraj</abbr> <a class=\"dsrc\" data-sref=\"Horayot 13b\">13ᵇ</a>, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba mezia\">bBm</abbr> <a class=\"dsrc\" data-sref=\"Bava Metzia 33a\">33ᵃ</a>. Dissimil. s. § 197 u <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> S. 288. CGL III, 20, 54 <i>ζωμάλιστρος</i> (coll. 92, 28 <i>zomaristros</i>), Kuhn's <abbr class=\"gab\" data-t=\"Zeitschrift\">Zeitschr.</abbr> XXXIII, 235."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XIII, 2",
+     "Mishnah Kelim 13:2"
+    ],
+    [
+     "III, 6",
+     "Tosefta Kelim Bava Batra 3"
+    ],
+    [
+     "XIV, 1",
+     "Tosefta Shabbat 14"
+    ],
+    [
+     "13ᵇ",
+     "Horayot 13b"
+    ],
+    [
+     "33ᵃ",
+     "Bava Metzia 33a"
+    ]
+   ],
+   "abbr": {
+    "MKelim": "Mischna, Traktat Kelim",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Ms. Kaufm.": "Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)",
+    "Agg.": "Ausgaben",
+    "Var.": "Variante",
+    "TK. bb": "Tosefta, Traktat Kelim bb",
+    "TSabb": "Tosefta, Traktat Sabbath (Schabbat)",
+    "bHoraj": "Babylonischer Talmud, Traktat Horajoth",
+    "bBm": "Babylonischer Talmud, Traktat Baba mezia",
+    "vgl.": "vergleiche",
+    "Zeitschr.": "Zeitschrift"
+   }
+  },
+  {
+   "id": "n2788",
+   "anchor": "zumn",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זומן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 81,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2788p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זומן</b> <i>zōmon</i>, <i>m.</i>, <i>ζωμός</i> Brühe, Brei, Saft. MPesach III, 1 ז׳ של צבעים (Agg., Ms. Kaufm. זֵימַן; Ar. jedoch, Ms. M. u. Erf. und viele alte Autoren lesen זומא) (s. d. W.), jP. 29ᵈ₃₅ זימי (= <i>ζέμα</i> = <i>ζωμός</i>). Syr. ܙܘܡܐ PSm 1101 = זומא, auf arab. زُوم verweist Fleischer zu L. I, 562ᵃ; span. <i>zumo</i>, walach. <i>zeame</i> = <i>ζέμα</i> Diez Gr.³ I, 59; ngr. <i>ζουμί</i> = <i>ζωμίον</i>; LXX <i>ζύμη</i> [zu streichen!] Lev II, 11. [BB 679: <i>ζωμὶς ἰχθύων</i> ܙܘܡܐ ܕܢܘܢܐ.]",
+     "html": "<b>זומן</b> <i>zōmon</i>, <i>m.</i>, <i>ζωμός</i> Brühe, Brei, Saft. <abbr class=\"gab\" data-t=\"Mischna, Traktat Pesachim\">MPesach</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Pesachim 3:1\">III, 1</a> ז׳ של צבעים (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>, <abbr class=\"gab\" data-t=\"Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)\">Ms. Kaufm.</abbr> זֵימַן; <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. jedoch, <abbr class=\"gab\" data-t=\"Handschrift (Manuskript)\">Ms.</abbr> M. u. Erf. und viele alte Autoren lesen זומא) (s. d. W.), jP. 29ᵈ₃₅ זימי (= <i>ζέμα</i> = <i>ζωμός</i>). <abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܙܘܡܐ <abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\">PSm</abbr> 1101 = זומא, auf arab. زُوم verweist Fleischer zu <abbr class=\"gab\" data-t=\"Levy, Neuhebräisches und Chaldäisches Wörterbuch\">L</abbr>. I, 562ᵃ; span. <i>zumo</i>, walach. <i>zeame</i> = <i>ζέμα</i> Diez Gr.³ I, 59; ngr. <i>ζουμί</i> = <i>ζωμίον</i>; <abbr class=\"gab\" data-t=\"Septuaginta\">LXX</abbr> <i>ζύμη</i> <span class=\"loew\">[zu streichen!]</span> Lev <a class=\"dsrc\" data-sref=\"Leviticus 2:11\">II, 11</a>. <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 679: </span><i><span class=\"loew\">ζωμὶς ἰχθύων</span></i><span class=\"loew\"> ܙܘܡܐ ܕܢܘܢܐ.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "III, 1",
+     "Mishnah Pesachim 3:1"
+    ],
+    [
+     "II, 11",
+     "Leviticus 2:11"
+    ]
+   ],
+   "abbr": {
+    "MPesach": "Mischna, Traktat Pesachim",
+    "Agg.": "Ausgaben",
+    "Ms. Kaufm.": "Handschrift Kaufmann (s. Bd. I, Einl. p. XXXIII, Anm. 1)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Ms.": "Handschrift (Manuskript)",
+    "Syr.": "syrisch",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "L": "Levy, Neuhebräisches und Chaldäisches Wörterbuch",
+    "LXX": "Septuaginta",
+    "BB": "Bar Bahlul, ed. Duval (syrisches Wörterbuch)"
+   }
+  },
+  {
+   "id": "n2789",
+   "anchor": "zun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זון",
+    "זונא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2789p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זון</b> u. <b>זונא</b> s. זוני.",
+     "html": "<b>זון</b> u. <b>זונא</b> s. <a class=\"dref\" data-q=\"זוני\">זוני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוני",
+     "hom": [],
+     "to": [
+      "n2791"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2790",
+   "anchor": "zunara",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זונארא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2790p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זונארא</b> s. זונרא.",
+     "html": "<b>זונארא</b> s. <a class=\"dref\" data-q=\"זונרא\">זונרא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זונרא",
+     "hom": [],
+     "to": [
+      "n2798"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2791",
+   "anchor": "zuni",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוני"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 350,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2791p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוני</b> <i>zōni</i>, <i>f.</i>, <i>pl.</i> זוניאות, <i>ζώνη</i> Gurt, Gürtel. MKelim XXVI, 3 הזון (Umbild. von <i>ζώνη</i>). Cant r zu IV, 4 זוני, ib. מהו זוני, Antwort: זונס = <i>ζώνας</i> <i>acc. pl.</i>, Pesikta r c. 21 p. 133ᵃ זונס, ib. זוניאות; in Num r c. 16, 15 זונים, offenbar = זונין <i>ζώνιον</i>, fälschlich für Plural angesehen, vgl. Lev r c. 13, 2 זונין (Ar. זונס), Agad Beresch c. 16, 2 u. c. 5, 2. Jelamdenu ואתחנן (bei Ar.) זוני; Num r ib. זייני, Tanch שלח 13 זיינו, T. B. Zusatz 1 זיני (ib. זינס l. זונס), richtiger זוני in Pesikta 125ᵇ, Cant r zu IV, 4 Thr r zu II, 13 u. Jelamdenu תצוה (bei Ar.); Tanch תצוה 12 זייני. Ib. זונאיות, Ex r c. 45, 1 זינאות, Pesikta r c. 10 p. 37ᵃ זוניות, ib. c. 33 p. 154ᵃ זוניאות u. זונאיות, Tanch B. וארא 9 זוניאות, Jalk Habak § 563 זונאת l. זונאות, Pirke di RE c. 47 זיינות ועטרות.",
+     "html": "<b>זוני</b> <i>zōni</i>, <i>f.</i>, <i>pl.</i> זוניאות, <i>ζώνη</i> Gurt, Gürtel. <abbr class=\"gab\" data-t=\"Mischna, Traktat Kelim\">MKelim</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Kelim 26:3\">XXVI, 3</a> הזון (Umbild. von <i>ζώνη</i>). <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu IV, 4 זוני, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> מהו זוני, Antwort: זונס = <i>ζώνας</i> <i>acc. pl.</i>, <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 21 p. 133ᵃ זונס, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> זוניאות; in <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 16\">16, 15</a> זונים, offenbar = זונין <i>ζώνιον</i>, fälschlich für Plural angesehen, <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 13\">13, 2</a> זונין (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. זונס), Agad Beresch c. 16, 2 u. c. 5, 2. <abbr class=\"gab\" data-t=\"Jelamdenu, häufig bei Ar. angeführt; zur Zeit noch nicht wieder aufgefunden\">Jelamdenu</abbr> ואתחנן (bei <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>.) זוני; <abbr class=\"gab\" data-t=\"Numeri rabba\">Num r</abbr> <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> זייני, <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> שלח 13 זיינו, T. B. Zusatz 1 זיני (<abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> זינס l. זונס), richtiger זוני in <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 125ᵇ, <abbr class=\"gab\" data-t=\"Canticum rabba (Hohelied)\">Cant r</abbr> zu IV, 4 <abbr class=\"gab\" data-t=\"Threni rabba (Klagelieder)\">Thr r</abbr> zu II, 13 u. <abbr class=\"gab\" data-t=\"Jelamdenu, häufig bei Ar. angeführt; zur Zeit noch nicht wieder aufgefunden\">Jelamdenu</abbr> תצוה (bei <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>.); <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> תצוה 12 זייני. <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">Ib.</abbr> זונאיות, <abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\">Ex r c.</abbr> <a class=\"dsrc\" data-sref=\"Shemot Rabbah 45\">45, 1</a> זינאות, <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 10 p. 37ᵃ זוניות, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> c. 33 p. 154ᵃ זוניאות u. זונאיות, <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> B. וארא 9 זוניאות, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 563\">Habak § 563</a> זונאת l. זונאות, Pirke di RE c. 47 זיינות ועטרות."
+    },
+    {
+     "id": "n2791p2",
+     "part": "note",
+     "by": "both",
+     "text": "Cant r c. 1, 25 zu I, 4 זיין שנתן להם לישראל בחורב, ib. zu V, 7 רדיד durch זין erklärt, Midr ψ CIII, 5 זינאות abwechselnd mit זין, ebenso Jalk ψ § 858 זיינין, Num r c. 4 Ende בזינו, Tanch B. לך לך 23 זייני — überall זון resp. זוני herzustellen, doch ist es möglich, dass die allgemeinere Bedeutung: Schmuck oder Waffen eine Differenzierung herbeigeführt hat. Pesikta r c. 21 p. 103ᵃ מוסרו זונא (l. אוסרו זוני), ib. זונס. Pesikta 72ᵃ אסר זוניתיה <i>(aram.)</i> Agg., Ar. זונסתיה Grundf. זונס (doch auch Var. זוסתיה) eine Neubild. aus זוני; in Lev r c. 28, 6 jedoch מסותיה (M.Keh., ed. Wilna זוסתיה), Pesikta r c. 18 זופיתא (so ed. Prag u. Lemberg, in ed. Skolow, Breslau u. Friedm. p. 93ᵃ jedoch זוניתא), Esth r zu VI, 10 חרציה. TSota III, 4 היא חגרה לו בפנים (ed. Wien, l. בזונים; ed. Z. בציצין, bS. 9ᵃ בצלצול). Syr. ܙܘܢܐ u. ܙܘܢܣ. — Letztere Stelle nach Eisler, Beitr. IV, 47. [Schmuck oder Waffen nicht „allgemeiner Bedeutung.“ sondern das ganz verschiedene זיינא, ܙܰܝܢܳܐ, זַיִן. זוני Jelamd bei Or zarua, K II 303. Siehe zu זונרא.]",
+     "html": "<abbr class=\"gab\" data-t=\"Canticum rabba (Midrasch Rabba)\">Cant r c.</abbr> <a class=\"dsrc\" data-sref=\"Shir HaShirim Rabbah 1\">1, 25</a> zu I, 4 זיין שנתן להם לישראל בחורב, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> zu V, 7 רדיד durch זין erklärt, <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 103\">CIII, 5</a> זינאות abwechselnd mit זין, ebenso <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> § 858 זיינין, <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 4\">4</a> Ende בזינו, <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> B. לך לך 23 זייני — überall זון resp. זוני herzustellen, doch ist es möglich, dass die allgemeinere Bedeutung: Schmuck oder Waffen eine Differenzierung herbeigeführt hat. <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 21 p. 103ᵃ מוסרו זונא (l. אוסרו זוני), <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> זונס. <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 72ᵃ אסר זוניתיה <i>(aram.)</i> <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. זונסתיה Grundf. זונס (doch auch <abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> זוסתיה) eine <abbr class=\"gab\" data-t=\"Neubildung\">Neubild.</abbr> aus זוני; in <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 28\">28, 6</a> jedoch מסותיה (M.Keh., ed. Wilna זוסתיה), <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 18 זופיתא (so ed. Prag u. Lemberg, in ed. Skolow, Breslau u. <abbr class=\"gab\" data-t=\"Friedmann\">Friedm.</abbr> p. 93ᵃ jedoch זוניתא), <abbr class=\"gab\" data-t=\"Esther rabba\">Esth r</abbr> zu VI, 10 חרציה. <abbr class=\"gab\" data-t=\"Tosefta, Traktat Sota\">TSota</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Sotah 3\">III, 4</a> היא חגרה לו בפנים (ed. Wien, l. בזונים; ed. Z. בציצין, bS. 9ᵃ בצלצול). <abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܙܘܢܐ u. ܙܘܢܣ. — Letztere Stelle nach <abbr class=\"gab\" data-t=\"Eisler, Beiträge (s. Einl. p. XL)\">Eisler</abbr>, <abbr class=\"gab\" data-t=\"Beiträge\">Beitr.</abbr> IV, 47. <span class=\"loew\">[Schmuck oder Waffen nicht „allgemeiner Bedeutung.“ sondern das ganz verschiedene זיינא, ܙܰܝܢܳܐ, זַיִן. זוני Jelamd bei Or zarua, </span><abbr class=\"gab\" data-t=\"Kohut (Aruch completum)\"><span class=\"loew\">K</span></abbr><span class=\"loew\"> II 303. Siehe zu זונרא.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XXVI, 3",
+     "Mishnah Kelim 26:3"
+    ],
+    [
+     "16, 15",
+     "Bamidbar Rabbah 16"
+    ],
+    [
+     "13, 2",
+     "Vayikra Rabbah 13"
+    ],
+    [
+     "45, 1",
+     "Shemot Rabbah 45"
+    ],
+    [
+     "Habak § 563",
+     "Yalkut Shimoni on Nach 563"
+    ],
+    [
+     "1, 25",
+     "Shir HaShirim Rabbah 1"
+    ],
+    [
+     "CIII, 5",
+     "Midrash Tehillim 103"
+    ],
+    [
+     "4",
+     "Bamidbar Rabbah 4"
+    ],
+    [
+     "28, 6",
+     "Vayikra Rabbah 28"
+    ],
+    [
+     "III, 4",
+     "Tosefta Sotah 3"
+    ]
+   ],
+   "abbr": {
+    "MKelim": "Mischna, Traktat Kelim",
+    "Cant r": "Canticum rabba (Hohelied)",
+    "ib.": "ibidem (ebenda)",
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)",
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "vgl.": "vergleiche",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Jelamdenu": "Jelamdenu, häufig bei Ar. angeführt; zur Zeit noch nicht wieder aufgefunden",
+    "Num r": "Numeri rabba",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "Thr r": "Threni rabba (Klagelieder)",
+    "Ib.": "ibidem (ebenda)",
+    "Ex r c.": "Exodus rabba (Midrasch Rabba)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Cant r c.": "Canticum rabba (Midrasch Rabba)",
+    "Midr ψ": "Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891",
+    "ψ": "Psalm (Tehillim)",
+    "Agg.": "Ausgaben",
+    "Var.": "Variante",
+    "Neubild.": "Neubildung",
+    "Friedm.": "Friedmann",
+    "Esth r": "Esther rabba",
+    "TSota": "Tosefta, Traktat Sota",
+    "Syr.": "syrisch",
+    "Eisler": "Eisler, Beiträge (s. Einl. p. XL)",
+    "Beitr.": "Beiträge",
+    "K": "Kohut (Aruch completum)"
+   }
+  },
+  {
+   "id": "n2792",
+   "anchor": "zunin",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זונין"
+   ],
+   "hom": "I",
+   "page": null,
+   "words": 20,
+   "loew": false,
+   "addendum": "krauss",
+   "paras": [
+    {
+     "id": "n2792p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זונין</b> I. <i>zōnin</i>, <i>m.</i>, <i>ζώνιον</i> Gürtel, s. זוני.",
+     "html": "<b>זונין</b> I. <i>zōnin</i>, <i>m.</i>, <i>ζώνιον</i> Gürtel, s. <a class=\"dref\" data-q=\"זוני\">זוני</a>."
+    },
+    {
+     "id": "n2792p2",
+     "part": "addendum",
+     "by": "krauss",
+     "text": "<b>Nachtrag:</b> Zu 3) jBerach 7ᵈ₆ ר' זינין החזן. Bacher REJ XXXVI, 203.",
+     "html": "<b>Nachtrag:</b> Zu 3) <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth\">jBerach</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Berakhot 4:1:33\">7ᵈ₆</a> ר' זינין החזן. Bacher <abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\">REJ</abbr> XXXVI, 203."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוני",
+     "hom": [],
+     "to": [
+      "n2791"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "7ᵈ₆",
+     "Jerusalem Talmud Berakhot 4:1:33"
+    ]
+   ],
+   "abbr": {
+    "jBerach": "Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth",
+    "REJ": "Revue des Études Juives, Paris"
+   }
+  },
+  {
+   "id": "n2793",
+   "anchor": "zunin-2",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זונין"
+   ],
+   "hom": "II",
+   "page": null,
+   "words": 39,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2793p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זונין</b> II., richtiger זינון <i>zīnōn</i>, <i>n. pr.</i> eines Mannes: <i>Ζήνων</i>. 1) MAz V, 3 ביתוס בן זונין (im Babli זונן) s. unter ביתוס. 2) bPesach 49ᵃ ז׳ ממונה של ר׳ גמליאל, bSabb 81ᵃ. 3) TPesach II, 11 ז׳ הממונה.",
+     "html": "<b>זונין</b> II., richtiger זינון <i>zīnōn</i>, <i>n. pr.</i> eines Mannes: <i>Ζήνων</i>. 1) <abbr class=\"gab\" data-t=\"Mischna, Traktat Aboda Zara\">MAz</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Avodah Zarah 5:3\">V, 3</a> ביתוס בן זונין (im Babli זונן) s. unter ביתוס. 2) <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Pesachim\">bPesach</abbr> <a class=\"dsrc\" data-sref=\"Pesachim 49a\">49ᵃ</a> ז׳ ממונה של ר׳ גמליאל, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 81a\">81ᵃ</a>. 3) <abbr class=\"gab\" data-t=\"Tosefta, Traktat Pesachim\">TPesach</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Pesachim 2\">II, 11</a> ז׳ הממונה."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "V, 3",
+     "Mishnah Avodah Zarah 5:3"
+    ],
+    [
+     "49ᵃ",
+     "Pesachim 49a"
+    ],
+    [
+     "81ᵃ",
+     "Shabbat 81a"
+    ],
+    [
+     "II, 11",
+     "Tosefta Pesachim 2"
+    ]
+   ],
+   "abbr": {
+    "MAz": "Mischna, Traktat Aboda Zara",
+    "bPesach": "Babylonischer Talmud, Traktat Pesachim",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "TPesach": "Tosefta, Traktat Pesachim"
+   }
+  },
+  {
+   "id": "n2794",
+   "anchor": "zuniruth",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זונירות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2794p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זונירות</b> s. זונרא.",
+     "html": "<b>זונירות</b> s. <a class=\"dref\" data-q=\"זונרא\">זונרא</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זונרא",
+     "hom": [],
+     "to": [
+      "n2798"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2795",
+   "anchor": "zunith",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זונית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2795p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זונית</b> s. זוני.",
+     "html": "<b>זונית</b> s. <a class=\"dref\" data-q=\"זוני\">זוני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוני",
+     "hom": [],
+     "to": [
+      "n2791"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2796",
+   "anchor": "zunn",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זונן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2796p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זונן</b> s. זונין II.",
+     "html": "<b>זונן</b> s. <a class=\"dref\" data-q=\"זונין\">זונין</a> II."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זונין",
+     "hom": [
+      "II"
+     ],
+     "to": [
+      "n2793"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2797",
+   "anchor": "zuns",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זונס",
+    "זונסתיה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2797p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זונס</b> u. <b>זונסתיה</b> s. זוני.",
+     "html": "<b>זונס</b> u. <b>זונסתיה</b> s. <a class=\"dref\" data-q=\"זוני\">זוני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוני",
+     "hom": [],
+     "to": [
+      "n2791"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2798",
+   "anchor": "zunra",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זונרא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 101,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2798p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זונרא</b> <i>zōnārā</i>, <i>m.</i>, <i>aram. pl.</i> זונרין, <i>ζωνάριον</i> Gürtel. Trg Prov XXXI, 24 ז׳ (Agg. auch זונארא). jSanh 29ᵃ₂₂ ז׳. jSabb 8ᵇ₆₄ זונרין מציירין. — Midr ψ CIII, 8 זוניראות (ed. Buber זוניאות), Jalk ψ § 858 זונאות, s. זוני. Syr. ܙܘܢܪܐ, arab. زُنَّار (Fleischer zu L. Trg. Wb. I, 226ᵃ), armen. <i>zunar</i> ZDMG. XLVII, 30. [LI, 298. Midr. ψ ist זוניראות <i>Corruptel</i> der ed. Ven, wie die Hs, Jalk. und Ex. r. 51, 8 und die Parallelstellen (זונאות, זונס, זינס, זונים, זונאת, זונאיות, זינאות) unter זוני beweisen. Die Stellen hätten daselbst nach Bacher Ag. d. Tann. II 118 gruppirt werden müssen.",
+     "html": "<b>זונרא</b> <i>zōnārā</i>, <i>m.</i>, <i>aram. pl.</i> זונרין, <i>ζωνάριον</i> Gürtel. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Prov <a class=\"dsrc\" data-sref=\"Proverbs 31:24\">XXXI, 24</a> ז׳ (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> auch זונארא). <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sanhedrin\">jSanh</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sanhedrin 10:2:17\">29ᵃ₂₂</a> ז׳. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)\">jSabb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Shabbat 6:2:10\">8ᵇ₆₄</a> זונרין מציירין. — <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 103\">CIII, 8</a> זוניראות (ed. Buber זוניאות), <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> § 858 זונאות, s. <a class=\"dref\" data-q=\"זוני\">זוני</a>. <abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܙܘܢܪܐ, arab. زُنَّار (Fleischer zu L. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr>. <abbr class=\"gab\" data-t=\"Wörterbuch\">Wb.</abbr> I, 226ᵃ), armen. <i>zunar</i> <abbr class=\"gab\" data-t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\">ZDMG</abbr>. XLVII, 30. <span class=\"loew\">[LI, 298. Midr. </span><abbr class=\"gab\" data-t=\"Psalm (Tehillim)\"><span class=\"loew\">ψ</span></abbr><span class=\"loew\"> ist זוניראות </span><i><span class=\"loew\">Corruptel</span></i><span class=\"loew\"> der ed. Ven, wie die Hs, </span><abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\"><span class=\"loew\">Jalk</span></abbr><span class=\"loew\">. und </span><abbr class=\"gab\" data-t=\"Exodus rabba (Midrasch Rabba)\"><span class=\"loew\">Ex. r.</span></abbr><span class=\"loew\"> </span><a class=\"dsrc\" data-sref=\"Shemot Rabbah 51\"><span class=\"loew\">51, 8</span></a><span class=\"loew\"> und die Parallelstellen (זונאות, זונס, זינס, זונים, זונאת, זונאיות, זינאות) unter זוני beweisen. Die Stellen hätten daselbst nach Bacher </span><abbr class=\"gab\" data-t=\"Agadath Bereschith, Warschau 1876\"><span class=\"loew\">Ag.</span></abbr><span class=\"loew\"> d. Tann. II 118 gruppirt werden müssen.</span>"
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוני",
+     "hom": [],
+     "to": [
+      "n2791"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "XXXI, 24",
+     "Proverbs 31:24"
+    ],
+    [
+     "29ᵃ₂₂",
+     "Jerusalem Talmud Sanhedrin 10:2:17"
+    ],
+    [
+     "8ᵇ₆₄",
+     "Jerusalem Talmud Shabbat 6:2:10"
+    ],
+    [
+     "CIII, 8",
+     "Midrash Tehillim 103"
+    ],
+    [
+     "51, 8",
+     "Shemot Rabbah 51"
+    ]
+   ],
+   "abbr": {
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Agg.": "Ausgaben",
+    "jSanh": "Jerusalemer Talmud (Jeruschalmi), Traktat Sanhedrin",
+    "jSabb": "Jerusalemer Talmud (Jeruschalmi), Traktat Sabbath (Schabbat)",
+    "Midr ψ": "Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "ψ": "Psalm (Tehillim)",
+    "Syr.": "syrisch",
+    "Wb.": "Wörterbuch",
+    "ZDMG": "Zeitschrift der Deutschen Morgenländischen Gesellschaft",
+    "Ex. r.": "Exodus rabba (Midrasch Rabba)",
+    "Ag.": "Agadath Bereschith, Warschau 1876"
+   }
+  },
+  {
+   "id": "n2799",
+   "anchor": "zusta",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוסטא"
+   ],
+   "hom": "I",
+   "page": null,
+   "words": 81,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2799p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זוסטא</b> I. u. <b>זוסטה</b> <i>zuŝtā</i>, <i>m.</i>, <i>σῆστρον</i> Sieb. jMeg 71ᵇ₆ זוסטה, jNedar 38ᶜ₂₅ זוסטא. N. Brüll, Jahrb. VII, 66. L. I, 525ₐ giebt <i>ζωστήρ</i>. [Aus dem Zusammenhange der Stelle in Ned. geht unzweifelhaft hervor, dass nicht <i>Sieb</i>, das ja ohnehin nicht geliehen werden darf — Mischnah: נפה, כברה — sondern ein eventuell als Sieb verwendbares Ding, am ehesten <i>ζωστήρ</i>, Gurt, gemeint ist. Pne Mosche u. L. haben gegen Brüll, der auf den Zusammenhang nicht einging, recht. Die beiden זוסטא gehören zusammen.]",
+     "html": "<b>זוסטא</b> I. u. <b>זוסטה</b> <i>zuŝtā</i>, <i>m.</i>, <i>σῆστρον</i> Sieb. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Megilla\">jMeg</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Megillah 1:7:2\">71ᵇ₆</a> זוסטה, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Nedarim\">jNedar</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Nedarim 4:1:2\">38ᶜ₂₅</a> זוסטא. N. Brüll, <abbr class=\"gab\" data-t=\"Jahrbuch\">Jahrb.</abbr> VII, 66. <abbr class=\"gab\" data-t=\"Levy, Neuhebräisches und Chaldäisches Wörterbuch\">L</abbr>. I, 525ₐ giebt <i>ζωστήρ</i>. <span class=\"loew\">[Aus dem Zusammenhange der Stelle in Ned. geht unzweifelhaft hervor, dass nicht </span><i><span class=\"loew\">Sieb</span></i><span class=\"loew\">, das ja ohnehin nicht geliehen werden darf — Mischnah: נפה, כברה — sondern ein eventuell als Sieb verwendbares Ding, am ehesten </span><i><span class=\"loew\">ζωστήρ</span></i><span class=\"loew\">, Gurt, gemeint ist. Pne Mosche u. L. haben gegen Brüll, der auf den Zusammenhang nicht einging, recht. Die beiden זוסטא gehören zusammen.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "71ᵇ₆",
+     "Jerusalem Talmud Megillah 1:7:2"
+    ],
+    [
+     "38ᶜ₂₅",
+     "Jerusalem Talmud Nedarim 4:1:2"
+    ]
+   ],
+   "abbr": {
+    "jMeg": "Jerusalemer Talmud (Jeruschalmi), Traktat Megilla",
+    "jNedar": "Jerusalemer Talmud (Jeruschalmi), Traktat Nedarim",
+    "Jahrb.": "Jahrbuch",
+    "L": "Levy, Neuhebräisches und Chaldäisches Wörterbuch"
+   }
+  },
+  {
+   "id": "n2800",
+   "anchor": "zusta-2",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוסטא"
+   ],
+   "hom": "II",
+   "page": null,
+   "words": 21,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2800p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוסטא</b> II. <i>zuŝtā</i>, <i>m.</i>, <i>ζωστήρ</i> Gurt. Num r c. 4, 20 ולובש מקורעים וז׳. Jastrow 388ᵇ giebt זוסמא <i>ζῶσμα</i> = <i>περίζωμα</i>.",
+     "html": "<b>זוסטא</b> II. <i>zuŝtā</i>, <i>m.</i>, <i>ζωστήρ</i> Gurt. <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 4\">4, 20</a> ולובש מקורעים וז׳. <abbr class=\"gab\" data-t=\"Jastrow, A dictionary of the Targumim, the Talmud etc. (geht nur bis כ)\">Jastrow</abbr> 388ᵇ giebt זוסמא <i>ζῶσμα</i> = <i>περίζωμα</i>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "4, 20",
+     "Bamidbar Rabbah 4"
+    ]
+   ],
+   "abbr": {
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "Jastrow": "Jastrow, A dictionary of the Targumim, the Talmud etc. (geht nur bis כ)"
+   }
+  },
+  {
+   "id": "n2801",
+   "anchor": "zusimi",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוסימי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 19,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2801p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוסימי</b> <i>zōŝimaj</i>, <i>n. pr.</i> eines Mannes: <i>Ζώσιμος</i>. jSchebiith 38ᵃ₂₆ לז׳ אודייתא Zosimos der Heizer (?); viell. <i>Ζωσίμη</i> die Heizerin.",
+     "html": "<b>זוסימי</b> <i>zōŝimaj</i>, <i>n. pr.</i> eines Mannes: <i>Ζώσιμος</i>. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Schebiith\">jSchebiith</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sheviit 8:1:4\">38ᵃ₂₆</a> לז׳ אודייתא Zosimos der Heizer (?); viell. <i>Ζωσίμη</i> die Heizerin."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "38ᵃ₂₆",
+     "Jerusalem Talmud Sheviit 8:1:4"
+    ]
+   ],
+   "abbr": {
+    "jSchebiith": "Jerusalemer Talmud (Jeruschalmi), Traktat Schebiith"
+   }
+  },
+  {
+   "id": "n2802",
+   "anchor": "zusthih",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זוסתיה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2802p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוסתיה</b> s. זוני.",
+     "html": "<b>זוסתיה</b> s. <a class=\"dref\" data-q=\"זוני\">זוני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוני",
+     "hom": [],
+     "to": [
+      "n2791"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2803",
+   "anchor": "zuprin",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זופרין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2803p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זופרין</b> s. זפירין.",
+     "html": "<b>זופרין</b> s. <a class=\"dref\" data-q=\"זפירין\">זפירין</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זפירין",
+     "hom": [],
+     "to": [
+      "n2842"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2804",
+   "anchor": "zuran",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זוראן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2804p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זוראן</b> s. זוריון.",
+     "html": "<b>זוראן</b> s. <a class=\"dref\" data-q=\"זוריון\">זוריון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוריון",
+     "hom": [],
+     "to": [
+      "n2805"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2805",
+   "anchor": "zuriun",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זוריון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 60,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2805p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זוריון</b> <i>zurjōn</i>, <i>m.</i>, *<i>ζουρίον</i> = <i>ζοῦρα</i> Hefe. bPesach 107ᵃ מי ז׳ (Agg., Ar. V 127, RSb M ms זריון, Ms. M. זוראן). N. Brüll, Jahrb. VII, 65. Syr. ܙܘܪܐ [Transscription bei BA und BB 684 für <i>ζοῦρα</i>.] § 254. [Meine Zacuto-Aruch Hs. in den Zusätzen: מי זריון מי משרא פי׳ אחר מי׳ צבע. Das Wort nicht griechisch, <i>Hefe</i> sachlich unmöglich.]",
+     "html": "<b>זוריון</b> <i>zurjōn</i>, <i>m.</i>, *<i>ζουρίον</i> = <i>ζοῦρα</i> Hefe. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Pesachim\">bPesach</abbr> <a class=\"dsrc\" data-sref=\"Pesachim 107a\">107ᵃ</a> מי ז׳ (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. V 127, RSb M ms זריון, <abbr class=\"gab\" data-t=\"Handschrift München (s. D. S.)\">Ms. M.</abbr> זוראן). N. Brüll, <abbr class=\"gab\" data-t=\"Jahrbuch\">Jahrb.</abbr> VII, 65. <abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܙܘܪܐ <span class=\"loew\">[Transscription bei BA und </span><abbr class=\"gab\" data-t=\"Bar Bahlul, ed. Duval (syrisches Wörterbuch)\"><span class=\"loew\">BB</span></abbr><span class=\"loew\"> 684 für </span><i><span class=\"loew\">ζοῦρα</span></i><span class=\"loew\">.]</span> § 254. <span class=\"loew\">[Meine Zacuto-</span><abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\"><span class=\"loew\">Aruch</span></abbr><span class=\"loew\"> Hs. in den Zusätzen: מי זריון מי משרא פי׳ אחר מי׳ צבע. Das Wort nicht griechisch, </span><i><span class=\"loew\">Hefe</span></i><span class=\"loew\"> sachlich unmöglich.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "107ᵃ",
+     "Pesachim 107a"
+    ]
+   ],
+   "abbr": {
+    "bPesach": "Babylonischer Talmud, Traktat Pesachim",
+    "Agg.": "Ausgaben",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Ms. M.": "Handschrift München (s. D. S.)",
+    "Jahrb.": "Jahrbuch",
+    "Syr.": "syrisch",
+    "BB": "Bar Bahlul, ed. Duval (syrisches Wörterbuch)",
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)"
+   }
+  },
+  {
+   "id": "n2806",
+   "anchor": "zt",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זט"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 22,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2806p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זט</b> <i>zēt</i>, <i>Verb</i> in gr. Conjugation: <i>ζῆθι</i> lebe! jBerach 10ᵈ₂₂ זט (Ar., Agg. יים, ייסו s. d. W.), eine Wunschformel beim Niessen.",
+     "html": "<b>זט</b> <i>zēt</i>, <i>Verb</i> in gr. Conjugation: <i>ζῆθι</i> lebe! <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth\">jBerach</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Berakhot 6:6:2\">10ᵈ₂₂</a> זט (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>., <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> יים, ייסו s. d. W.), eine Wunschformel beim Niessen."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "10ᵈ₂₂",
+     "Jerusalem Talmud Berakhot 6:6:2"
+    ]
+   ],
+   "abbr": {
+    "jBerach": "Jerusalemer Talmud (Jeruschalmi), Traktat Berachoth",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Agg.": "Ausgaben"
+   }
+  },
+  {
+   "id": "n2807",
+   "anchor": "ztut",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זטוט"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2807p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זטוט</b> s. זאטוט.",
+     "html": "<b>זטוט</b> s. <a class=\"dref\" data-q=\"זאטוט\">זאטוט</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זאטוט",
+     "hom": [],
+     "to": [
+      "n2762"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2808",
+   "anchor": "ziattus",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זיאטטוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2808p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיאטטוס</b> s. זיטוטוס.",
+     "html": "<b>זיאטטוס</b> s. <a class=\"dref\" data-q=\"זיטוטוס\">זיטוטוס</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זיטוטוס",
+     "hom": [],
+     "to": [
+      "n2814"
+     ],
+     "how": "same consonants"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2809",
+   "anchor": "zibuch",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זיבוח",
+    "זיבול"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2809p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיבוח</b>, <b>זיבול</b> s. זבל.",
+     "html": "<b>זיבוח</b>, <b>זיבול</b> s. <a class=\"dref\" data-q=\"זבל\">זבל</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זבל",
+     "hom": [],
+     "to": [
+      "n2763"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2810",
+   "anchor": "ziuthn",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זיותן",
+    "זיוותן"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2810p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיותן</b>, <b>זיוותן</b> s. אוותן.",
+     "html": "<b>זיותן</b>, <b>זיוותן</b> s. <a class=\"dref\" data-q=\"אוותן\">אוותן</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אוותן",
+     "hom": [],
+     "to": [
+      "n0207"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2811",
+   "anchor": "ziziun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זיזיון",
+    "זיזיין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2811p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיזיון</b>, <b>זיזיין</b> s. זיזין.",
+     "html": "<b>זיזיון</b>, <b>זיזיין</b> s. <a class=\"dref\" data-q=\"זיזין\">זיזין</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זיזין",
+     "hom": [],
+     "to": [
+      "n2812"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2812",
+   "anchor": "zizin",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זיזין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 33,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2812p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זיזין</b> <i>zīzin</i>, <i>n. pr.</i> einer Stadt in Palaestina: <i>Ζίζιον</i>. TSchebiith IV, 8 וז׳ (Var. זיזיין, זיזיון), jDemai 22ᵈ₁₉ crmp. חיזיון. Zunz, Ges. Schr. II, 275 [= Kaft wa-Ph. 49ᵇ₂₈. Zeizûn, nw von Edrei.]",
+     "html": "<b>זיזין</b> <i>zīzin</i>, <i>n. pr.</i> einer Stadt in Palaestina: <i>Ζίζιον</i>. <abbr class=\"gab\" data-t=\"Tosefta, Traktat Schebiith\">TSchebiith</abbr> <a class=\"dsrc\" data-sref=\"Tosefta Sheviit 4\">IV, 8</a> וז׳ (<abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> זיזיין, זיזיון), <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Demai\">jDemai</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Demai 2:1:15\">22ᵈ₁₉</a> crmp. חיזיון. Zunz, Ges. Schr. II, 275 <span class=\"loew\">[= Kaft wa-Ph. 49ᵇ₂₈. Zeizûn, nw von Edrei.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "IV, 8",
+     "Tosefta Sheviit 4"
+    ],
+    [
+     "22ᵈ₁₉",
+     "Jerusalem Talmud Demai 2:1:15"
+    ]
+   ],
+   "abbr": {
+    "TSchebiith": "Tosefta, Traktat Schebiith",
+    "Var.": "Variante",
+    "jDemai": "Jerusalemer Talmud (Jeruschalmi), Traktat Demai"
+   }
+  },
+  {
+   "id": "n2813",
+   "anchor": "zita",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זיטא",
+    "זיטה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 28,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2813p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זיטא</b>, <b>זיטה</b> <i>zītā</i>, der gr. Buchstabe <i>ζῆτα</i> (als Zahlzeichen = sieben), der an <i>ζῆν</i>, <i>ζῆθι</i> (leben) anklingt. S. unter איטא. jJebam 5ᵈ₇ זוטא l. זיטא. [Transscription, nicht Lehnwort.]",
+     "html": "<b>זיטא</b>, <b>זיטה</b> <i>zītā</i>, der gr. Buchstabe <i>ζῆτα</i> (als Zahlzeichen = sieben), der an <i>ζῆν</i>, <i>ζῆθι</i> (leben) anklingt. S. unter איטא. <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Jebamoth\">jJebam</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Yevamot 4:2:4\">5ᵈ₇</a> זוטא l. זיטא. <span class=\"loew\">[Transscription, nicht Lehnwort.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "5ᵈ₇",
+     "Jerusalem Talmud Yevamot 4:2:4"
+    ]
+   ],
+   "abbr": {
+    "jJebam": "Jerusalemer Talmud (Jeruschalmi), Traktat Jebamoth"
+   }
+  },
+  {
+   "id": "n2814",
+   "anchor": "zituitus",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זיטויטוס"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 66,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2814p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיטויטוס</b> <i>zitujtoŝ</i>, <i>m.</i>, <i>ζητητός</i> (sc. <i>θανεῖν</i>) ein zum Tode Verurtheilter, ein Flüchtiger. Gen r c. 32, 1 ז׳ וכאילו הוא מת, ib. 38, 1, Midr ψ XXII, 27, Jalk ψ § 631 זיאטטוס. L. I, 527ᵇ u. K. III, 283ᵃ <i>ζητητός</i>, Jastrow 393ᵃ verweist richtig auf Tobit I, 19 u. מתבקש bTaan 29ᵃ. Sachs I, 527ᵇ u. Fürst 114 geben <i>ζημιωτός</i>, welches W. nicht nachweisbar ist.",
+     "html": "<b>זיטויטוס</b> <i>zitujtoŝ</i>, <i>m.</i>, <i>ζητητός</i> (sc. <i>θανεῖν</i>) ein zum Tode Verurtheilter, ein Flüchtiger. <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\">Gen r c.</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 32\">32, 1</a> ז׳ וכאילו הוא מת, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 38, 1, <abbr class=\"gab\" data-t=\"Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891\">Midr ψ</abbr> <a class=\"dsrc\" data-sref=\"Midrash Tehillim 22\">XXII, 27</a>, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <abbr class=\"gab\" data-t=\"Psalm (Tehillim)\">ψ</abbr> § 631 זיאטטוס. <abbr class=\"gab\" data-t=\"Levy, Neuhebräisches und Chaldäisches Wörterbuch\">L</abbr>. I, 527ᵇ u. <abbr class=\"gab\" data-t=\"Kohut (Aruch completum)\">K</abbr>. III, 283ᵃ <i>ζητητός</i>, <abbr class=\"gab\" data-t=\"Jastrow, A dictionary of the Targumim, the Talmud etc. (geht nur bis כ)\">Jastrow</abbr> 393ᵃ verweist richtig auf Tobit I, 19 u. מתבקש <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Taanith\">bTaan</abbr> <a class=\"dsrc\" data-sref=\"Taanit 29a\">29ᵃ</a>. <abbr class=\"gab\" data-t=\"Sachs, M., Beiträge zur Sprach- und Alterthumsforschung, Berlin 1852, 1854\">Sachs</abbr> I, 527ᵇ u. <abbr class=\"gab\" data-t=\"Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890\">Fürst</abbr> 114 geben <i>ζημιωτός</i>, welches W. nicht nachweisbar ist."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "32, 1",
+     "Bereshit Rabbah 32"
+    ],
+    [
+     "XXII, 27",
+     "Midrash Tehillim 22"
+    ],
+    [
+     "29ᵃ",
+     "Taanit 29a"
+    ]
+   ],
+   "abbr": {
+    "Gen r c.": "Genesis rabba (Midrasch Rabba)",
+    "ib.": "ibidem (ebenda)",
+    "Midr ψ": "Midrasch Psalmen (Tehillim), ed. Buber, Wilna 1891",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "ψ": "Psalm (Tehillim)",
+    "L": "Levy, Neuhebräisches und Chaldäisches Wörterbuch",
+    "K": "Kohut (Aruch completum)",
+    "Jastrow": "Jastrow, A dictionary of the Targumim, the Talmud etc. (geht nur bis כ)",
+    "bTaan": "Babylonischer Talmud, Traktat Taanith",
+    "Sachs": "Sachs, M., Beiträge zur Sprach- und Alterthumsforschung, Berlin 1852, 1854",
+    "Fürst": "Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890"
+   }
+  },
+  {
+   "id": "n2815",
+   "anchor": "zitima",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זיטימא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2815p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיטימא</b> s. זיטמא II.",
+     "html": "<b>זיטימא</b> s. <a class=\"dref\" data-q=\"זיטמא\">זיטמא</a> II."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זיטמא",
+     "hom": [
+      "II"
+     ],
+     "to": [
+      "n2817"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2816",
+   "anchor": "zitma",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זיטמא"
+   ],
+   "hom": "I",
+   "page": null,
+   "words": 93,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2816p1",
+     "part": "main",
+     "by": "both",
+     "text": "<b>זיטמא</b> I. crmpt aus לוזמיא <i>luzmijā</i>, <i>f.</i>, <i>βλασφημία</i> Lästerung, Tadel. Num r c. 2, 22 דבר של לוגמיא, Lev r c. 20, 7 דבר של שמצה, Ar. s. v. זנם liest זינימון, so auch in Pesikta 173ᵇ (Ag. זינומיא, l. נוזמייא = לוזמיא, eben darauf ist auch die Var. זיטימא bei Ar. zurückzuführen), Tanch אחרי 6 דבר מקולקל, T. B. 8 u. Jalk Lev § 525 דבר זוהמא. Exc. No. 9. [<i>Βλασφημία</i> ist eine viel zu gewaltsame Emend., gegen die mss. und Ar. Es ist [unleserlich] <i>vituperium</i> nach den LAA זיטימיא, זינומיא, זינימון.]",
+     "html": "<b>זיטמא</b> I. crmpt aus לוזמיא <i>luzmijā</i>, <i>f.</i>, <i>βλασφημία</i> Lästerung, Tadel. <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\"><a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 2:2\">Num r c. 2, 2</a></abbr><a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 2\">2</a> דבר של לוגמיא, <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 20\">20, 7</a> דבר של שמצה, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. s. v. זנם liest זינימון, so auch in <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 173ᵇ (<abbr class=\"gab\" data-t=\"Agadath Bereschith, Warschau 1876\">Ag.</abbr> זינומיא, l. נוזמייא = לוזמיא, eben darauf ist auch die <abbr class=\"gab\" data-t=\"Variante\">Var.</abbr> זיטימא bei <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. zurückzuführen), <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> אחרי 6 דבר מקולקל, T. B. 8 u. <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 525\">Lev § 525</a> דבר זוהמא. Exc. No. 9. <span class=\"loew\">[</span><i><span class=\"loew\">Βλασφημία</span></i><span class=\"loew\"> ist eine viel zu gewaltsame Emend., gegen die mss. und </span><abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\"><span class=\"loew\">Ar</span></abbr><span class=\"loew\">. Es ist [unleserlich] </span><i><span class=\"loew\">vituperium</span></i><span class=\"loew\"> nach den LAA זיטימיא, זינומיא, זינימון.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "Num r c. 2, 2",
+     "Bamidbar Rabbah 2:2"
+    ],
+    [
+     "2",
+     "Bamidbar Rabbah 2"
+    ],
+    [
+     "20, 7",
+     "Vayikra Rabbah 20"
+    ],
+    [
+     "Lev § 525",
+     "Yalkut Shimoni on Torah 525"
+    ]
+   ],
+   "abbr": {
+    "Num r c. 2, 2": "Numeri rabba (Midrasch Rabba)",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "Ag.": "Agadath Bereschith, Warschau 1876",
+    "Var.": "Variante",
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig"
+   }
+  },
+  {
+   "id": "n2817",
+   "anchor": "zitma-2",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זיטמא"
+   ],
+   "hom": "II",
+   "page": null,
+   "words": 28,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2817p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיטמא</b> II. <i>zitmā</i>, <i>f.</i>, ζήτημα Gegenstand einer gerichtlichen Untersuchung, ein Vergehen. Num r c. 4, 6 ז׳ (Mussaf. זיטימא).",
+     "html": "<b>זיטמא</b> II. <i>zitmā</i>, <i>f.</i>, ζήτημα Gegenstand einer gerichtlichen Untersuchung, ein Vergehen. <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 4\">4, 6</a> ז׳ (Mussaf. זיטימא)."
+    },
+    {
+     "id": "n2817p2",
+     "part": "note",
+     "by": "both",
+     "text": "Syr. ܙܛܡܐ, [ܙܛܡܐ, ܙܛܡܛܐ, und davon Neubild. ܙܛܡ, <i>accusavit</i>].",
+     "html": "<abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܙܛܡܐ, <span class=\"loew\">[ܙܛܡܐ, ܙܛܡܛܐ, und davon </span><abbr class=\"gab\" data-t=\"Neubildung\"><span class=\"loew\">Neubild.</span></abbr><span class=\"loew\"> ܙܛܡ, </span><i><span class=\"loew\">accusavit</span></i><span class=\"loew\">]</span>."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "4, 6",
+     "Bamidbar Rabbah 4"
+    ]
+   ],
+   "abbr": {
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "Syr.": "syrisch",
+    "Neubild.": "Neubildung"
+   }
+  },
+  {
+   "id": "n2818",
+   "anchor": "zilai",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זילאי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 45,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2818p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זילאי</b> <i>zilaj</i>, <i>n. pr.</i> eines Mannes: Ζῆλος oder Ζήλιος. bBerach 53ᵇ u. sonst.",
+     "html": "<b>זילאי</b> <i>zilaj</i>, <i>n. pr.</i> eines Mannes: Ζῆλος oder Ζήλιος. <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Berachoth\">bBerach</abbr> <a class=\"dsrc\" data-sref=\"Berakhot 53b\">53ᵇ</a> u. sonst."
+    },
+    {
+     "id": "n2818p2",
+     "part": "note",
+     "by": "both",
+     "text": "Fick, Gr. Personenn. p. 33; Ζηϊλᾶς bei Parthey, Aegypt. Personenn. p. 127; Zunz, Ges. Schr. II, 10. Σῖλας im NT. für Σιλουανός Winer Gramm.⁷ p. 97. [Nicht gr.! S. L. I 515ᵇ.]",
+     "html": "<abbr class=\"gab\" data-t=\"Fick, Griechische Personennamen\">Fick</abbr>, Gr. Personenn. p. 33; Ζηϊλᾶς bei Parthey, Aegypt. Personenn. p. 127; Zunz, Ges. Schr. II, 10. Σῖλας im <abbr class=\"gab\" data-t=\"Novum Testamentum (Neues Testament)\">NT</abbr>. für Σιλουανός Winer Gramm.⁷ p. 97. <span class=\"loew\">[Nicht gr.! S. </span><abbr class=\"gab\" data-t=\"Levy, Neuhebräisches und Chaldäisches Wörterbuch\"><span class=\"loew\">L</span></abbr><span class=\"loew\">. I 515ᵇ.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "53ᵇ",
+     "Berakhot 53b"
+    ]
+   ],
+   "abbr": {
+    "bBerach": "Babylonischer Talmud, Traktat Berachoth",
+    "Fick": "Fick, Griechische Personennamen",
+    "NT": "Novum Testamentum (Neues Testament)",
+    "L": "Levy, Neuhebräisches und Chaldäisches Wörterbuch"
+   }
+  },
+  {
+   "id": "n2819",
+   "anchor": "zilmstrun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זילמסטרון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2819p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זילמסטרון</b> s. זומליסטרון.",
+     "html": "<b>זילמסטרון</b> s. <a class=\"dref\" data-q=\"זומליסטרון\">זומליסטרון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זומליסטרון",
+     "hom": [],
+     "to": [
+      "n2787"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2820",
+   "anchor": "zimi",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זימי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2820p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זימי</b> s. זומן.",
+     "html": "<b>זימי</b> s. <a class=\"dref\" data-q=\"זומן\">זומן</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זומן",
+     "hom": [],
+     "to": [
+      "n2788"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2821",
+   "anchor": "zimia",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זימיא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 129,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2821p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זימיא</b> <i>zimijā</i>, <i>f.</i>, <i>pl.</i> זימיות (זימין), ζημία Geldstrafe, Strafe. Tanch נשא 10 ז׳ למרינה, Num r c. 11, 3. Jelamdenu אחרי Ende (bei Ar.) זימין, Jalk Cant § 985; jPea 15ᵇ₆₂ הזימיות, jSchebiith 35ᵇ₃₉, ib. 36ᵃ₇₁ crmp. זומות, jAz 44ᵇ₄₀, Lev r c. 33, 6 zweim. זימיות (st. במסים l. Aruch לפסין, der noch דימוסיות hat), jBb 12ᵈ₇₄, Pesikta 151ᵃ ובזמיות, Ar. ובזימיות, auch זמיין, Jalk Prov § 935 crmp. המזימיות, Jalk Jerem § 312; Gen r c. 1, 14 crmp. הזמיונות, ebenso jGitt 47ᶜ₅₀ זימיונות. Der Pl. hat überall die Bedeutung Steuer. S. auch זמי.",
+     "html": "<b>זימיא</b> <i>zimijā</i>, <i>f.</i>, <i>pl.</i> זימיות (זימין), ζημία Geldstrafe, Strafe. <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> נשא 10 ז׳ למרינה, <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 11\">11, 3</a>. <abbr class=\"gab\" data-t=\"Jelamdenu, häufig bei Ar. angeführt; zur Zeit noch nicht wieder aufgefunden\">Jelamdenu</abbr> אחרי Ende (bei <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>.) זימין, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 985\">Cant § 985</a>; <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Pea\">jPea</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Peah 1:1:8\">15ᵇ₆₂</a> הזימיות, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Schebiith\">jSchebiith</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Sheviit 4:2:7\">35ᵇ₃₉</a>, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> 36ᵃ₇₁ crmp. זומות, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 4:8:4\">44ᵇ₄₀</a>, <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 33\">33, 6</a> zweim. זימיות (st. במסים l. <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Aruch</abbr> לפסין, der noch דימוסיות hat), <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Baba bathra\">jBb</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Bava Batra 1:1:2\">12ᵈ₇₄</a>, <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 151ᵃ ובזמיות, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. ובזימיות, auch זמיין, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 935\">Prov § 935</a> crmp. המזימיות, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 312\">Jerem § 312</a>; <abbr class=\"gab\" data-t=\"Genesis rabba (Midrasch Rabba)\"><a class=\"dsrc\" data-sref=\"Bereshit Rabbah 1\">Gen r c. 1</a>,</abbr> <a class=\"dsrc\" data-sref=\"Bereshit Rabbah 1\">14</a> crmp. הזמיונות, ebenso <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Gittin\">jGitt</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Gittin 5:9:6\">47ᶜ₅₀</a> זימיונות. Der Pl. hat überall die Bedeutung Steuer. S. auch זמי."
+    },
+    {
+     "id": "n2821p2",
+     "part": "note",
+     "by": "both",
+     "text": "Im Gr. u. Syr. hat ζημία die Bedeutung Steuer nicht (syr. ܙܡܝܐ PSm 1117); vgl. über die Steuer der Juden Marq. Staatsverw. II, 195 (φόρος τῶν σωμάτων); REJ. XXXIV, 212. [MV 338₆. 321₃₅.]",
+     "html": "Im Gr. u. <abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> hat ζημία die Bedeutung Steuer nicht (syr. ܙܡܝܐ <abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\">PSm</abbr> 1117); <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> über die Steuer der Juden Marq. Staatsverw. II, 195 (φόρος τῶν σωμάτων); <abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\">REJ</abbr>. XXXIV, 212. <span class=\"loew\">[</span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 338₆. 321₃₅.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "11, 3",
+     "Bamidbar Rabbah 11"
+    ],
+    [
+     "Cant § 985",
+     "Yalkut Shimoni on Nach 985"
+    ],
+    [
+     "15ᵇ₆₂",
+     "Jerusalem Talmud Peah 1:1:8"
+    ],
+    [
+     "35ᵇ₃₉",
+     "Jerusalem Talmud Sheviit 4:2:7"
+    ],
+    [
+     "44ᵇ₄₀",
+     "Jerusalem Talmud Avodah Zarah 4:8:4"
+    ],
+    [
+     "33, 6",
+     "Vayikra Rabbah 33"
+    ],
+    [
+     "12ᵈ₇₄",
+     "Jerusalem Talmud Bava Batra 1:1:2"
+    ],
+    [
+     "Prov § 935",
+     "Yalkut Shimoni on Nach 935"
+    ],
+    [
+     "Jerem § 312",
+     "Yalkut Shimoni on Nach 312"
+    ],
+    [
+     "Gen r c. 1",
+     "Bereshit Rabbah 1"
+    ],
+    [
+     "14",
+     "Bereshit Rabbah 1"
+    ],
+    [
+     "47ᶜ₅₀",
+     "Jerusalem Talmud Gittin 5:9:6"
+    ]
+   ],
+   "abbr": {
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)",
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "Jelamdenu": "Jelamdenu, häufig bei Ar. angeführt; zur Zeit noch nicht wieder aufgefunden",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "jPea": "Jerusalemer Talmud (Jeruschalmi), Traktat Pea",
+    "jSchebiith": "Jerusalemer Talmud (Jeruschalmi), Traktat Schebiith",
+    "ib.": "ibidem (ebenda)",
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Aruch": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "jBb": "Jerusalemer Talmud (Jeruschalmi), Traktat Baba bathra",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "Gen r c. 1,": "Genesis rabba (Midrasch Rabba)",
+    "jGitt": "Jerusalemer Talmud (Jeruschalmi), Traktat Gittin",
+    "Syr.": "syrisch",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "vgl.": "vergleiche",
+    "REJ": "Revue des Études Juives, Paris",
+    "MV": "Machzor Vitry, Berlin 1893–1896"
+   }
+  },
+  {
+   "id": "n2822",
+   "anchor": "zin",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זין",
+    "זינאות"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2822p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זין, זינאות</b> s. זוני.",
+     "html": "<b>זין, זינאות</b> s. <a class=\"dref\" data-q=\"זוני\">זוני</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוני",
+     "hom": [],
+     "to": [
+      "n2791"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2823",
+   "anchor": "zingai",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זינגאי",
+    "זנגאי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 29,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2823p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זינגאי, זנגאי</b> in Trg j Gen X, 7 u. Trg I Chr I, 9 (ed. Rahmer רנגאי) viell. Einwohner von Ζίγγα in Numidien (Strabo XVII, 831).",
+     "html": "<b>זינגאי, זנגאי</b> in <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> Gen <a class=\"dsrc\" data-sref=\"Genesis 10:7\">X, 7</a> u. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> I Chr <a class=\"dsrc\" data-sref=\"I Chronicles 1:9\">I, 9</a> (ed. Rahmer רנגאי) viell. Einwohner von Ζίγγα in Numidien (Strabo XVII, 831)."
+    },
+    {
+     "id": "n2823p2",
+     "part": "note",
+     "by": "krauss",
+     "text": "Monatsschrift XXXIX, 57.",
+     "html": "<abbr class=\"gab\" data-t=\"Monatsschrift für Geschichte und Wissenschaft des Judenthums\">Monatsschrift</abbr> XXXIX, 57."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "X, 7",
+     "Genesis 10:7"
+    ],
+    [
+     "I, 9",
+     "I Chronicles 1:9"
+    ]
+   ],
+   "abbr": {
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)",
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Monatsschrift": "Monatsschrift für Geschichte und Wissenschaft des Judenthums"
+   }
+  },
+  {
+   "id": "n2824",
+   "anchor": "zinumiia",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זינומייא",
+    "זינומיא"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2824p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זינומייא, זינומיא</b> s. זיטמא I.",
+     "html": "<b>זינומייא, זינומיא</b> s. <a class=\"dref\" data-q=\"זיטמא\">זיטמא</a> I."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זיטמא",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n2816"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2825",
+   "anchor": "zinun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זינון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2825p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זינון</b> s. זונין.",
+     "html": "<b>זינון</b> s. <a class=\"dref\" data-q=\"זונין\">זונין</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זונין",
+     "hom": [],
+     "to": [
+      "n2792",
+      "n2793"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2826",
+   "anchor": "zinimun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זינימון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2826p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זינימון</b> s. זיטמא I.",
+     "html": "<b>זינימון</b> s. <a class=\"dref\" data-q=\"זיטמא\">זיטמא</a> I."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זיטמא",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n2816"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2827",
+   "anchor": "zipirin",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זיפירין",
+    "זיפרין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2827p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיפירין</b> u. <b>זיפרין</b> s. זפירין.",
+     "html": "<b>זיפירין</b> u. <b>זיפרין</b> s. <a class=\"dref\" data-q=\"זפירין\">זפירין</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זפירין",
+     "hom": [],
+     "to": [
+      "n2842"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2828",
+   "anchor": "ziqu",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זיקו"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 6,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2828p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיקו</b> Tanch מטות 3 s. דיקי.",
+     "html": "<b>זיקו</b> <abbr class=\"gab\" data-t=\"Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)\">Tanch</abbr> מטות 3 s. <a class=\"dref\" data-q=\"דיקי\">דיקי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "דיקי",
+     "hom": [],
+     "to": [
+      "n2472"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "Tanch": "Tanchuma, Lublin 1893 (Tanch. B = ed. Buber, Wilna 1885)"
+   }
+  },
+  {
+   "id": "n2829",
+   "anchor": "zir",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זיר"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 98,
+   "loew": true,
+   "addendum": "loew",
+   "paras": [
+    {
+     "id": "n2829p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיר</b> <i>zir</i>, <i>m.</i>, <i>sirus</i> ein Gefäss zur Aufbewahrung des Getreides, ein Mass. Sifra קדושים Perek 8 p. 91ᵇ זו ז׳ הגדול.",
+     "html": "<b>זיר</b> <i>zir</i>, <i>m.</i>, <i>sirus</i> ein Gefäss zur Aufbewahrung des Getreides, ein Mass. <abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifra</abbr> קדושים Perek 8 p. 91ᵇ זו ז׳ הגדול."
+    },
+    {
+     "id": "n2829p2",
+     "part": "note",
+     "by": "both",
+     "text": "N. Brüll, Jahrb. IV. 119, der [nach Freund s. v.] Plin. XVIII, 10 u. Curt. VII, 14 anführt. [זיר ist nicht <i>sirus</i>, σιρός, σειρός, Getreidegrube, Soph. <i>pit</i>, denn das ist sachlich unmöglich. Wenn man sich nicht RAbD u. L. I, 532 anschliessen will, die es für das bh. זֵר halten, so muss man an ܙܰܘܢܳܐ, Handvoll, ein Mass, denken. PSm 1113 El. Nisib. 58 Z. 48 Lag. Brockelm. s. v.]",
+     "html": "N. Brüll, <abbr class=\"gab\" data-t=\"Jahrbuch\">Jahrb.</abbr> IV. 119, der <span class=\"loew\">[nach Freund s. v.]</span> Plin. XVIII, 10 u. Curt. VII, 14 anführt. <span class=\"loew\">[זיר ist nicht </span><i><span class=\"loew\">sirus</span></i><span class=\"loew\">, σιρός, σειρός, Getreidegrube, </span><abbr class=\"gab\" data-t=\"Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888\"><span class=\"loew\">Soph</span></abbr><span class=\"loew\">. </span><i><span class=\"loew\">pit</span></i><span class=\"loew\">, denn das ist sachlich unmöglich. Wenn man sich nicht RAbD u. </span><abbr class=\"gab\" data-t=\"Levy, Neuhebräisches und Chaldäisches Wörterbuch\"><span class=\"loew\">L</span></abbr><span class=\"loew\">. I, 532 anschliessen will, die es für das bh. זֵר halten, so muss man an ܙܰܘܢܳܐ, Handvoll, ein Mass, denken. </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 1113 El. Nisib. 58 Z. 48 </span><abbr class=\"gab\" data-t=\"Lagarde (Targum ed. Lagarde)\"><span class=\"loew\">Lag.</span></abbr><span class=\"loew\"> </span><abbr class=\"gab\" data-t=\"Brockelmann\"><span class=\"loew\">Brockelm.</span></abbr><span class=\"loew\"> s. v.]</span>"
+    },
+    {
+     "id": "n2829p3",
+     "part": "addendum",
+     "by": "loew",
+     "text": "<b>Nachtrag:</b> [<i>sirus</i> auch nach Fraenkel völlig ausgeschlossen.]",
+     "html": "<b>Nachtrag:</b> <span class=\"loew\">[</span><i><span class=\"loew\">sirus</span></i><span class=\"loew\"> auch nach </span><abbr class=\"gab\" data-t=\"Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886\"><span class=\"loew\">Fraenkel</span></abbr><span class=\"loew\"> völlig ausgeschlossen.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [],
+   "abbr": {
+    "Sifra": "Sifre / Sifra (halachischer Midrasch)",
+    "Jahrb.": "Jahrbuch",
+    "Soph": "Sophocles, Greek Lexicon of the Roman and Byzantine periods, New-York 1888",
+    "L": "Levy, Neuhebräisches und Chaldäisches Wörterbuch",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "Lag.": "Lagarde (Targum ed. Lagarde)",
+    "Brockelm.": "Brockelmann",
+    "Fraenkel": "Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886"
+   }
+  },
+  {
+   "id": "n2830",
+   "anchor": "zithum",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זיתום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 10,
+   "loew": true,
+   "addendum": "loew",
+   "paras": [
+    {
+     "id": "n2830p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיתום</b> s. זיתום.",
+     "html": "<b>זיתום</b> s. <a class=\"dref\" data-q=\"זיתום\">זיתום</a>."
+    },
+    {
+     "id": "n2830p2",
+     "part": "addendum",
+     "by": "loew",
+     "text": "<b>Nachtrag:</b> [ܙܘܬܡܢ PSm 1114 Brockelm. 93 cerevisia.]",
+     "html": "<b>Nachtrag:</b> <span class=\"loew\">[ܙܘܬܡܢ </span><abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\"><span class=\"loew\">PSm</span></abbr><span class=\"loew\"> 1114 </span><abbr class=\"gab\" data-t=\"Brockelmann\"><span class=\"loew\">Brockelm.</span></abbr><span class=\"loew\"> 93 cerevisia.]</span>"
+    }
+   ],
+   "xref": [
+    {
+     "q": "זיתום",
+     "hom": [],
+     "to": [
+      "n2831"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "Brockelm.": "Brockelmann"
+   }
+  },
+  {
+   "id": "n2831",
+   "anchor": "zithum-2",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זיתום"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 40,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2831p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זיתום</b> <i>zīthōs</i>, <i>m.</i>, ζύθος lat. <i>zythum</i>, eine Art Bier. MPesach III, 1 וז׳ המצרי (Agg. auch זיתום), bP. 42ᵇ, jP. 29ᵈ₃₄ crmp. זיתים, ib. Z. 35 aram. זייתיה; bBerach 38ᵃ u bSabb 156ᵃ.",
+     "html": "<b>זיתום</b> <i>zīthōs</i>, <i>m.</i>, ζύθος lat. <i>zythum</i>, eine Art Bier. <abbr class=\"gab\" data-t=\"Mischna, Traktat Pesachim\">MPesach</abbr> <a class=\"dsrc\" data-sref=\"Mishnah Pesachim 3:1\">III, 1</a> וז׳ המצרי (<abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> auch זיתום), bP. 42ᵇ, jP. 29ᵈ₃₄ crmp. זיתים, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> Z. 35 aram. זייתיה; <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Berachoth\">bBerach</abbr> <a class=\"dsrc\" data-sref=\"Berakhot 38a\">38ᵃ</a> u <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Sabbath (Schabbat)\">bSabb</abbr> <a class=\"dsrc\" data-sref=\"Shabbat 156a\">156ᵃ</a>."
+    },
+    {
+     "id": "n2831p2",
+     "part": "note",
+     "by": "loew",
+     "text": "[Hehn⁶ 142 und 158! Schürer II, 38.]",
+     "html": "<span class=\"loew\">[Hehn⁶ 142 und 158! </span><abbr class=\"gab\" data-t=\"Schürer, E., Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, II 1886, I 1890\"><span class=\"loew\">Schürer</span></abbr><span class=\"loew\"> II, 38.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "III, 1",
+     "Mishnah Pesachim 3:1"
+    ],
+    [
+     "38ᵃ",
+     "Berakhot 38a"
+    ],
+    [
+     "156ᵃ",
+     "Shabbat 156a"
+    ]
+   ],
+   "abbr": {
+    "MPesach": "Mischna, Traktat Pesachim",
+    "Agg.": "Ausgaben",
+    "ib.": "ibidem (ebenda)",
+    "bBerach": "Babylonischer Talmud, Traktat Berachoth",
+    "bSabb": "Babylonischer Talmud, Traktat Sabbath (Schabbat)",
+    "Schürer": "Schürer, E., Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, II 1886, I 1890"
+   }
+  },
+  {
+   "id": "n2832",
+   "anchor": "ziithih",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זייתיה",
+    "זיתים"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 4,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2832p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זייתיה, זיתים</b> s. זיתום.",
+     "html": "<b>זייתיה, זיתים</b> s. <a class=\"dref\" data-q=\"זיתום\">זיתום</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זיתום",
+     "hom": [],
+     "to": [
+      "n2830",
+      "n2831"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2833",
+   "anchor": "zmurd",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זמורד"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2833p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זמורד</b> s. אזמורד.",
+     "html": "<b>זמורד</b> s. <a class=\"dref\" data-q=\"אזמורד\">אזמורד</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אזמורד",
+     "hom": [],
+     "to": [
+      "n0372"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2834",
+   "anchor": "zmi",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זמי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 67,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2834p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זמי</b> <i>Verb</i>, gebildet von זימיא: strafen, bestrafen. <i>Aram.</i> Trg j Dt XXII, 19 ויזמון. Ruth r zu I, 1 קנים להון יזמי להון l. מזמי, Jalk Prov § 959 crmp. מוטי, ebenso Pesikta 11ᵇ u. Jalk Ex § 386. Lev r c. 34, 12 מזדמיין (Ar., Agg. מתבעין, berichtige die Stelle nach Jalk Lev § 665).",
+     "html": "<b>זמי</b> <i>Verb</i>, gebildet von זימיא: strafen, bestrafen. <i><abbr class=\"gab\" data-t=\"aramäisch\">Aram.</abbr></i> <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> Dt <a class=\"dsrc\" data-sref=\"Deuteronomy 22:19\">XXII, 19</a> ויזמון. <abbr class=\"gab\" data-t=\"Ruth rabba\">Ruth r</abbr> zu I, 1 קנים להון יזמי להון l. מזמי, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 959\">Prov § 959</a> crmp. מוטי, ebenso <abbr class=\"gab\" data-t=\"Pesikta di Rab Kahana, ed. Buber, Lyck 1868\">Pesikta</abbr> 11ᵇ u. <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 386\">Ex § 386</a>. <abbr class=\"gab\" data-t=\"Leviticus rabba (Midrasch Rabba)\">Lev r c.</abbr> <a class=\"dsrc\" data-sref=\"Vayikra Rabbah 34\">34, 12</a> מזדמיין (<abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>., <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> מתבעין, berichtige die Stelle nach <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 665\">Lev § 665</a>)."
+    },
+    {
+     "id": "n2834p2",
+     "part": "note",
+     "by": "both",
+     "text": "Syr. ܙܡܝ PSm 1133. [Kohut in den Nachträgen S. 43 מזדמי.]",
+     "html": "<abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܙܡܝ <abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\">PSm</abbr> 1133. <span class=\"loew\">[Kohut in den Nachträgen S. 43 מזדמי.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "XXII, 19",
+     "Deuteronomy 22:19"
+    ],
+    [
+     "Prov § 959",
+     "Yalkut Shimoni on Nach 959"
+    ],
+    [
+     "Ex § 386",
+     "Yalkut Shimoni on Torah 386"
+    ],
+    [
+     "34, 12",
+     "Vayikra Rabbah 34"
+    ],
+    [
+     "Lev § 665",
+     "Yalkut Shimoni on Torah 665"
+    ]
+   ],
+   "abbr": {
+    "Aram.": "aramäisch",
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)",
+    "Ruth r": "Ruth rabba",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Pesikta": "Pesikta di Rab Kahana, ed. Buber, Lyck 1868",
+    "Lev r c.": "Leviticus rabba (Midrasch Rabba)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "Agg.": "Ausgaben",
+    "Syr.": "syrisch",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X"
+   }
+  },
+  {
+   "id": "n2835",
+   "anchor": "zmiun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זמיון",
+    "זמיונין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 5,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2835p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זמיון, זמיונין</b> s. זיטמא I.",
+     "html": "<b>זמיון, זמיונין</b> s. <a class=\"dref\" data-q=\"זיטמא\">זיטמא</a> I."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זיטמא",
+     "hom": [
+      "I"
+     ],
+     "to": [
+      "n2816"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2836",
+   "anchor": "zmith",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זמית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2836p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זמית</b> s. זומית.",
+     "html": "<b>זמית</b> s. <a class=\"dref\" data-q=\"זומית\">זומית</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זומית",
+     "hom": [],
+     "to": [
+      "n2786"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2837",
+   "anchor": "zmrgd",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זמרגד"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 201,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2837p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זמרגד</b> <i>zmargad</i>, <i>m.</i>, <i>pl.</i> זמרגדין, σμάραγδος 1) Smaragd, ein Edelstein. Trg Prov XXV, 12 מאני דז׳ (Levita, Agg. דזמרגדד), Trg j I Num XXXI, 50 ז׳ (Levita, Ar. זמרגדין, Agg. מעוכיא), j II Ex XXVIII, 19 זמרגדין; s. auch אזמרגד. 2) Name eines sonst unbekannten Landes. Trg Hiob I, 15 מלכת ז׳, ib. VI, 19 הליכתא דז׳, Trg j Gen X, 7, vgl. bBb 16ᵇ; Trg I Chr I, 9, 32 זמרגז. § 185 lies ebenfalls <i>zmargad</i>.",
+     "html": "<b>זמרגד</b> <i>zmargad</i>, <i>m.</i>, <i>pl.</i> זמרגדין, σμάραγδος 1) Smaragd, ein Edelstein. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Prov <a class=\"dsrc\" data-sref=\"Proverbs 25:12\">XXV, 12</a> מאני דז׳ (Levita, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> דזמרגדד), <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> I Num <a class=\"dsrc\" data-sref=\"Numbers 31:50\">XXXI, 50</a> ז׳ (Levita, <abbr class=\"gab\" data-t=\"Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)\">Ar</abbr>. זמרגדין, <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr> מעוכיא), j II Ex <a class=\"dsrc\" data-sref=\"Exodus 28:19\">XXVIII, 19</a> זמרגדין; s. auch <a class=\"dref\" data-q=\"אזמרגד\">אזמרגד</a>. 2) Name eines sonst unbekannten Landes. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> Hiob <a class=\"dsrc\" data-sref=\"Job 1:15\">I, 15</a> מלכת ז׳, <abbr class=\"gab\" data-t=\"ibidem (ebenda)\">ib.</abbr> VI, 19 הליכתא דז׳, <abbr class=\"gab\" data-t=\"Targum jeruschalmi I und II (Pentateuch-Ausgaben)\">Trg j</abbr> Gen <a class=\"dsrc\" data-sref=\"Genesis 10:7\">X, 7</a>, <abbr class=\"gab\" data-t=\"vergleiche\">vgl.</abbr> <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba bathra\">bBb</abbr> <a class=\"dsrc\" data-sref=\"Bava Batra 16b\">16ᵇ</a>; <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr> I Chr <a class=\"dsrc\" data-sref=\"I Chronicles 1:9\">I, 9</a>, <a class=\"dsrc\" data-sref=\"I Chronicles 1:32\">32</a> זמרגז. § 185 lies ebenfalls <i>zmargad</i>."
+    },
+    {
+     "id": "n2837p2",
+     "part": "note",
+     "by": "both",
+     "text": "Syr. ܙܡܪܓܕܐ PSm. 1138. [זמרגזין MV 313₉. 336₂₈. Genaueres über زمرّد Smaragd und زبرجد Beryll: Cl. Mullet, Essai sur la minéralogie arabe (Journ. As. 1868.) 64 ff! Garbe, die indischen Mineralien, Lpz. 1882, 76: „marakata, <i>Lehnwort</i> aus griech. σμάραγδος“ unter Berufung auf Schade, Altdeutsches WB² 1430. Lag gA 44.] Arab. زبرجد Fraenkel, S. 61. Ueber die Stellen sub 2) s. L. Trg. Wb. I, 225ᵃ, K. III, 301ᵇ u. Landau. Anders W. Bacher in Monatsschrift 1870 p. 188; P. Cassel, Aus Literatur u. Geschichte p. 14 des Textes; Epstein, REJ. XXIV, 94. Das Räthsel ist noch ungelöst. Ich vermuthe, dass Lilith, die Königin der Dämonen, auch als Königin der wilden Scythen galt; ein scythisches Volk <i>Smaragdi</i> kennt man aus Plin. h. n. 87, 5.",
+     "html": "<abbr class=\"gab\" data-t=\"syrisch\">Syr.</abbr> ܙܡܪܓܕܐ <abbr class=\"gab\" data-t=\"Payne Smith, Thesaurus Syriacus, Oxonii, I–X\">PSm</abbr>. 1138. <span class=\"loew\">[זמרגזין </span><abbr class=\"gab\" data-t=\"Machzor Vitry, Berlin 1893–1896\"><span class=\"loew\">MV</span></abbr><span class=\"loew\"> 313₉. 336₂₈. Genaueres über زمرّد Smaragd und زبرجد Beryll: Cl. Mullet, Essai sur la minéralogie arabe (Journ. As. 1868.) 64 ff! Garbe, die indischen Mineralien, Lpz. 1882, 76: „marakata, </span><i><span class=\"loew\">Lehnwort</span></i><span class=\"loew\"> aus griech. σμάραγδος“ unter Berufung auf Schade, Altdeutsches WB² 1430. Lag gA 44.]</span> <abbr class=\"gab\" data-t=\"arabisch\">Arab.</abbr> زبرجد <abbr class=\"gab\" data-t=\"Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886\">Fraenkel</abbr>, S. 61. Ueber die Stellen sub 2) s. L. <abbr class=\"gab\" data-t=\"Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)\">Trg</abbr>. <abbr class=\"gab\" data-t=\"Wörterbuch\">Wb.</abbr> I, 225ᵃ, <abbr class=\"gab\" data-t=\"Kohut (Aruch completum)\">K</abbr>. III, 301ᵇ u. <abbr class=\"gab\" data-t=\"Landau, M. J., Rabbinisch-aramäisch-deutsches Wörterbuch, Prag 1824\">Landau</abbr>. Anders W. Bacher in <abbr class=\"gab\" data-t=\"Monatsschrift für Geschichte und Wissenschaft des Judenthums\">Monatsschrift</abbr> 1870 p. 188; P. Cassel, Aus Literatur u. Geschichte p. 14 des Textes; Epstein, <abbr class=\"gab\" data-t=\"Revue des Études Juives, Paris\">REJ</abbr>. XXIV, 94. Das Räthsel ist noch ungelöst. Ich vermuthe, dass Lilith, die Königin der Dämonen, auch als Königin der wilden Scythen galt; ein scythisches Volk <i>Smaragdi</i> kennt man aus Plin. h. n. 87, 5."
+    }
+   ],
+   "xref": [
+    {
+     "q": "אזמרגד",
+     "hom": [],
+     "to": [
+      "n0374"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [
+    [
+     "XXV, 12",
+     "Proverbs 25:12"
+    ],
+    [
+     "XXXI, 50",
+     "Numbers 31:50"
+    ],
+    [
+     "XXVIII, 19",
+     "Exodus 28:19"
+    ],
+    [
+     "I, 15",
+     "Job 1:15"
+    ],
+    [
+     "X, 7",
+     "Genesis 10:7"
+    ],
+    [
+     "16ᵇ",
+     "Bava Batra 16b"
+    ],
+    [
+     "I, 9",
+     "I Chronicles 1:9"
+    ],
+    [
+     "32",
+     "I Chronicles 1:32"
+    ]
+   ],
+   "abbr": {
+    "Trg": "Targum: Onkelos, ed. Berliner; Jeruschalmi I und II (Pentateuch-Ausgaben); Targum ed. Lagarde (je nach Zusatz)",
+    "Agg.": "Ausgaben",
+    "Trg j": "Targum jeruschalmi I und II (Pentateuch-Ausgaben)",
+    "Ar": "Aruch completum, ed. A. Kohut, Wien und New-York (Wörterbuch des Nathan ben Jechiel)",
+    "ib.": "ibidem (ebenda)",
+    "vgl.": "vergleiche",
+    "bBb": "Babylonischer Talmud, Traktat Baba bathra",
+    "Syr.": "syrisch",
+    "PSm": "Payne Smith, Thesaurus Syriacus, Oxonii, I–X",
+    "MV": "Machzor Vitry, Berlin 1893–1896",
+    "Arab.": "arabisch",
+    "Fraenkel": "Fraenkel, S., Die aramäischen Fremdwörter im Arabischen, Leyden 1886",
+    "Wb.": "Wörterbuch",
+    "K": "Kohut (Aruch completum)",
+    "Landau": "Landau, M. J., Rabbinisch-aramäisch-deutsches Wörterbuch, Prag 1824",
+    "Monatsschrift": "Monatsschrift für Geschichte und Wissenschaft des Judenthums",
+    "REJ": "Revue des Études Juives, Paris"
+   }
+  },
+  {
+   "id": "n2838",
+   "anchor": "zmrgz",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זמרגז"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2838p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זמרגז</b> s. זמרגד.",
+     "html": "<b>זמרגז</b> s. <a class=\"dref\" data-q=\"זמרגד\">זמרגד</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זמרגד",
+     "hom": [],
+     "to": [
+      "n2837"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2839",
+   "anchor": "znbih",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זנביה"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 13,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2839p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זנביה</b> <i>zenobijā</i>, <i>n. pr.</i> der Königin von Palmyra: <i>Zenobia.</i> jTerum 46ᵇ₆₃ ז׳ מלכתא.",
+     "html": "<b>זנביה</b> <i>zenobijā</i>, <i>n. pr.</i> der Königin von Palmyra: <i>Zenobia.</i> <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth\">jTerum</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Terumot 8:4:5\">46ᵇ₆₃</a> ז׳ מלכתא."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "46ᵇ₆₃",
+     "Jerusalem Talmud Terumot 8:4:5"
+    ]
+   ],
+   "abbr": {
+    "jTerum": "Jerusalemer Talmud (Jeruschalmi), Traktat Terumoth"
+   }
+  },
+  {
+   "id": "n2840",
+   "anchor": "zngai",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זנגאי"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2840p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זנגאי</b> s. זינגאי.",
+     "html": "<b>זנגאי</b> s. <a class=\"dref\" data-q=\"זינגאי\">זינגאי</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זינגאי",
+     "hom": [],
+     "to": [
+      "n2823"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2841",
+   "anchor": "zetut",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זעטוט"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2841p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זעטוט</b> s. זאטוט.",
+     "html": "<b>זעטוט</b> s. <a class=\"dref\" data-q=\"זאטוט\">זאטוט</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זאטוט",
+     "hom": [],
+     "to": [
+      "n2762"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2842",
+   "anchor": "zpirin",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זפירין"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 73,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2842p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זפירין</b> <i>zeφirin</i>, <i>n. pr.</i> einer Stadt in Cilicien: Ζεφύριον. Sifre Num § 4 ר׳ עקיבא . . . בא לזפרונה, Sifre z. zu V, 10 zweim. זפרין, Num r c. 8, 9 זיפרין, Jalk Num § 701 crmp. כופרי; jAz 41ᵇ₅₉ זיפירין, jBk 7ᵃ₄₄ זופרין, bBk 113ᵃ זפירין.",
+     "html": "<b>זפירין</b> <i>zeφirin</i>, <i>n. pr.</i> einer Stadt in Cilicien: Ζεφύριον. <a class=\"dsrc\" data-sref=\"Sifrei Bamidbar 4\"><abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> Num § 4</a> ר׳ עקיבא . . . בא לזפרונה, <abbr class=\"gab\" data-t=\"Sifre / Sifra (halachischer Midrasch)\">Sifre</abbr> z. zu V, 10 zweim. זפרין, <abbr class=\"gab\" data-t=\"Numeri rabba (Midrasch Rabba)\">Num r c.</abbr> <a class=\"dsrc\" data-sref=\"Bamidbar Rabbah 8\">8, 9</a> זיפרין, <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Torah 701\">Num § 701</a> crmp. כופרי; <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara\">jAz</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Avodah Zarah 2:3:14\">41ᵇ₅₉</a> זיפירין, <abbr class=\"gab\" data-t=\"Jerusalemer Talmud (Jeruschalmi), Traktat Baba kamma\">jBk</abbr> <a class=\"dsrc\" data-sref=\"Jerusalem Talmud Bava Kamma 9:5:3\">7ᵃ₄₄</a> זופרין, <abbr class=\"gab\" data-t=\"Babylonischer Talmud, Traktat Baba kamma\">bBk</abbr> <a class=\"dsrc\" data-sref=\"Bava Kamma 113a\">113ᵃ</a> זפירין."
+    },
+    {
+     "id": "n2842p2",
+     "part": "note",
+     "by": "both",
+     "text": "Zunz, Ges. Schr. [I, 150] II, 236; Derenbourg p. 418 N. 1; Neubauer, Géogr. du Talmud. p. 391; Boettger, Lex. zu Joseph. Flavius p. 253.",
+     "html": "Zunz, Ges. Schr. <span class=\"loew\">[I, 150]</span> II, 236; <abbr class=\"gab\" data-t=\"Derenbourg, Essai sur l'histoire et la Géographie de la Palestine\">Derenbourg</abbr> p. 418 N. 1; Neubauer, Géogr. du Talmud. p. 391; Boettger, Lex. zu Joseph. Flavius p. 253."
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "Sifre Num § 4",
+     "Sifrei Bamidbar 4"
+    ],
+    [
+     "8, 9",
+     "Bamidbar Rabbah 8"
+    ],
+    [
+     "Num § 701",
+     "Yalkut Shimoni on Torah 701"
+    ],
+    [
+     "41ᵇ₅₉",
+     "Jerusalem Talmud Avodah Zarah 2:3:14"
+    ],
+    [
+     "7ᵃ₄₄",
+     "Jerusalem Talmud Bava Kamma 9:5:3"
+    ],
+    [
+     "113ᵃ",
+     "Bava Kamma 113a"
+    ]
+   ],
+   "abbr": {
+    "Sifre": "Sifre / Sifra (halachischer Midrasch)",
+    "Num r c.": "Numeri rabba (Midrasch Rabba)",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "jAz": "Jerusalemer Talmud (Jeruschalmi), Traktat Aboda Zara",
+    "jBk": "Jerusalemer Talmud (Jeruschalmi), Traktat Baba kamma",
+    "bBk": "Babylonischer Talmud, Traktat Baba kamma",
+    "Derenbourg": "Derenbourg, Essai sur l'histoire et la Géographie de la Palestine"
+   }
+  },
+  {
+   "id": "n2843",
+   "anchor": "zrbubith",
+   "kind": "entry",
+   "sign": "",
+   "heads": [
+    "זרבובית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 62,
+   "loew": true,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2843p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זרבובית</b> ist zu lesen in Pesikta r c. 35 p. 160ᵇ statt זרבוכית der Agg.: etwa σέφρος ein kleines geflügeltes Insekt; Jalk Dan § 1062 crmp. כביבית.",
+     "html": "<b>זרבובית</b> ist zu lesen in <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr> c. 35 p. 160ᵇ statt זרבוכית der <abbr class=\"gab\" data-t=\"Ausgaben\">Agg.</abbr>: etwa σέφρος ein kleines geflügeltes Insekt; <abbr class=\"gab\" data-t=\"Jalkut Schimeoni, ed. Venedig\">Jalk</abbr> <a class=\"dsrc\" data-sref=\"Yalkut Shimoni on Nach 1062\">Dan § 1062</a> crmp. כביבית."
+    },
+    {
+     "id": "n2843p2",
+     "part": "note",
+     "by": "both",
+     "text": "Güdemann in Lexidion zu Pesikta r. u. Fürst 114ᵇ. [Das Wort sieht gar nicht aus, als ob es aus dem Gr. entlehnt wäre; die Identification mit σέφρος ist jedenfalls zu verwerfen. Vgl. ארזבונית u. כרזובא.]",
+     "html": "Güdemann in Lexidion zu <abbr class=\"gab\" data-t=\"Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)\">Pesikta r</abbr>. u. <abbr class=\"gab\" data-t=\"Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890\">Fürst</abbr> 114ᵇ. <span class=\"loew\">[Das Wort sieht gar nicht aus, als ob es aus dem Gr. entlehnt wäre; die Identification mit σέφρος ist jedenfalls zu verwerfen. </span><abbr class=\"gab\" data-t=\"vergleiche\"><span class=\"loew\">Vgl.</span></abbr><span class=\"loew\"> ארזבונית u. כרזובא.]</span>"
+    }
+   ],
+   "xref": [],
+   "refs": [
+    [
+     "Dan § 1062",
+     "Yalkut Shimoni on Nach 1062"
+    ]
+   ],
+   "abbr": {
+    "Pesikta r": "Pesikta rabbathi, ed. M. Friedmann, Wien 1880 (selten Prag)",
+    "Agg.": "Ausgaben",
+    "Jalk": "Jalkut Schimeoni, ed. Venedig",
+    "Fürst": "Fürst, J., Glossarium Graeco-Hebraeum, Strassburg 1890",
+    "Vgl.": "vergleiche"
+   }
+  },
+  {
+   "id": "n2844",
+   "anchor": "zrbukith",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זרבוכית"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2844p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זרבוכית</b> s. זרבובית.",
+     "html": "<b>זרבוכית</b> s. <a class=\"dref\" data-q=\"זרבובית\">זרבובית</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זרבובית",
+     "hom": [],
+     "to": [
+      "n2843"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  },
+  {
+   "id": "n2845",
+   "anchor": "zriun",
+   "kind": "xref",
+   "sign": "",
+   "heads": [
+    "זריון"
+   ],
+   "hom": null,
+   "page": null,
+   "words": 3,
+   "loew": false,
+   "addendum": null,
+   "paras": [
+    {
+     "id": "n2845p1",
+     "part": "main",
+     "by": "krauss",
+     "text": "<b>זריון</b> s. זוריון.",
+     "html": "<b>זריון</b> s. <a class=\"dref\" data-q=\"זוריון\">זוריון</a>."
+    }
+   ],
+   "xref": [
+    {
+     "q": "זוריון",
+     "hom": [],
+     "to": [
+      "n2805"
+     ],
+     "how": "headword"
+    }
+   ],
+   "refs": [],
+   "abbr": {}
+  }
+ ]
+}

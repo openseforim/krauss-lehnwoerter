@@ -1,0 +1,12 @@
+__pycache__/
+*.py[oc]
+.venv
+logs/
+*.bak
+# the machine text of the scan, made by scripts/scan_text.py
+data/cache/
+# page images of the sample, made by scripts/build_sample.py
+docs/scans/
+# built pages; the sample is kept for the owner
+docs/*.html
+!docs/sample.html
