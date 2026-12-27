@@ -7,25 +7,18 @@ import html
 import json
 import re
 import sys
-from html.parser import HTMLParser
 
 import common as C
 import english as E
 from oskit import translit
+from oskit.german import FONTS, Check, on_text
 from oskit.oslib import HEAD_OWN_CSS
 
 sys.stdout.reconfigure(encoding="utf-8")
 HEB = re.compile(r"[\u0590-\u05ff][\u0590-\u05ff'׳״]*(?:(?: \.)* [\u05d0-\u05ff][\u0590-\u05ff'׳״]*)*")
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Syriac&family=Noto+Naskh+Arabic&display=swap">\n')
 SCAN = json.loads((C.ROOT / "data/scan.json").read_text("utf-8"))
 STARTS = {(x["para"], x["word"]): x for x in json.loads((C.ROOT / "data/pages.json").read_text("utf-8"))}
 USED: set[int] = set()
-
-
-def on_text(page: str, fn) -> str:
-    """fn on the text between the tags."""
-    return "".join(x if x.startswith("<") else fn(x) for x in re.split(r"(<[^>]+>)", page))
 
 
 def hebrew(page: str) -> str:
@@ -116,28 +109,6 @@ def beside(r: dict, links: dict) -> str:
     out = [f'<a href="/arukh/{u}"><i>Arukh</i>, <bdi class="heb" lang="he" dir="rtl">{h}</bdi></a>' for u, h, _ in links.get("arukh", [])]
     out += [f'<a href="/loew/{u}">Löw, <i>Flora</i>: {html.escape(t)}</a>' for u, t in links.get("loew", [])]
     return f'<p class="beside">The same word in: {" · ".join(out)}</p>\n' if out else ""
-
-
-class Check(HTMLParser):
-    """Every tag closed in order; ids unique; links inside the page have a target."""
-    VOID = {"meta", "link", "br", "input", "img", "hr"}
-
-    def __init__(self):
-        super().__init__()
-        self.open, self.ids, self.to, self.bad = [], [], [], []
-
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag not in self.VOID:
-            self.open.append(tag)
-        if "id" in a:
-            self.ids.append(a["id"])
-        if a.get("href", "").startswith("#"):
-            self.to.append(a["href"][1:])
-
-    def handle_endtag(self, tag):
-        if not self.open or self.open.pop() != tag:
-            self.bad.append(f"</{tag}> at {self.getpos()}")
 
 
 def scans() -> None:
